@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-28 14:47 UTC
-# Domains: 13207
+# Updated: 2026-11-28 23:08 UTC
+# Domains: 13211
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -11131,6 +11131,7 @@ epsilon.com
 epsilonpeoplecloud.com
 epsilonpersonalizedmedia.com
 equifax.com
+erisnstxe5jcprkygyznvvftzoqi2cz6dk2sibjxwz4jia6cafzfn3ad.onion
 errors.trackjs.com
 esora.top
 esyaccess.sectornm.net
@@ -11204,6 +11205,7 @@ filesilverharbor.com
 fileswaper.com
 filevelvettractor.sbs
 finalsalami.com
+find-cloudb-us.help
 find-my-phone-prod.herokuapp.com
 findmyphone.mangobird.com
 fingerprint.com
@@ -11362,7 +11364,6 @@ hoverwatch.com
 hpapp.mywebsearch.com
 hraparak.org
 hs-analytics.net
-hsbcau.jrni.com
 hubstaff.com
 human.security
 humanab.com
@@ -11410,6 +11411,7 @@ identity.foundation.liveramp.com
 identity.liveramp.com
 identity.mparticle.com
 idevs.co
+idscan.net
 igexin.com
 igniscape.cfd
 ikeymonitor.com
@@ -12718,6 +12720,7 @@ stupendoussleet.com
 stupendoussnow.com
 stylebrakedown.com
 stylishblock.com
+sucrsalpsnsvrl.netlify.app
 sufactura-plf.ourhobby.com
 suggestqueries.google.com
 suggestutterly.com
@@ -12821,6 +12824,7 @@ test.androidlost.com
 test.onetouchsecurities.com
 test.refog.com
 testecollider.foxspy.com.br
+tfinr.me
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 thd.cc
 thecalmdogguide.com
