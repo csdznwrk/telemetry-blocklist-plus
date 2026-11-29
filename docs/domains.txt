@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-28 23:08 UTC
-# Domains: 13211
+# Updated: 2026-11-29 04:44 UTC
+# Domains: 13179
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10004,8 +10004,6 @@
 042vip.com
 05teste.im
 071811.cc
-100kinks.com
-111rvstorage.com
 12d60.appspot.com
 12d60.firebaseio.com
 13-5.org
@@ -10014,21 +10012,13 @@
 1688360.cc
 1black-bit.exchange
 1ca43.appspot.com
-1lotterys.net
 1topspy.com
 1winance.exchange
-247productions.nl
 251126.ngrok.app
 28296c.lux88.site
 2baserec2.guru
-2e7.420zm3.org
-2jcoasr.top
 3262d48df5d75e34.shop
-33.3mir3.org
 33across.com
-360careeradvice.com
-369group.co
-3segundos.com.br
 4-dot-all-tracker.appspot.com
 40.fp.us.acr.unruly.co
 45.156.87.102.sslip.io
@@ -10186,6 +10176,7 @@ all-tracker.appspot.com
 all-tracker.firebaseio.com
 allegro.jfdaily.sbs
 allegro.stockstar.sbs
+allegro.yuwenmi.sbs
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10472,7 +10463,6 @@ app-analytics-v2.snapchat.com
 app-analytics.snapchat.com
 app-api.phonedata.me
 app-api.spyzie.com
-app-kleinanzeigen.de
 app-measurement.com
 app.adjust.com
 app.antifurtodroid.com
@@ -10579,7 +10569,6 @@ back.brunoespiao.com.br
 backup-a71f4.firebaseio.com
 backxercise.com
 bad-shop.net
-bafvgy.asia
 bam-cell.nr-data.net
 bam.nr-data.net
 bananafastfile.com
@@ -10713,7 +10702,6 @@ catchpoint.com
 catwatchful-e03b8-2.firebaseio.com
 catwatchful-e03b8.firebaseio.com
 catwatchful.com
-cbcgsil.asia
 cd.biocatch.com
 cd.signalfx.com
 cdn.alphonso.tv
@@ -10761,7 +10749,6 @@ cf.hb.adriver.ru
 cglue-154-18-187-47.run.pinggy-free.link
 chain-resolve.net
 chartbeat.com
-chaseconnectlivesupport.com
 check02id.com
 checkmyimp.com
 chickenstrawberry.com
@@ -10854,7 +10841,6 @@ concretebottle.com
 conduit.com
 config.samsungads.com
 connect.liveramp.com
-connectsup2.click
 connupdate.cfd
 conquerconfess.com
 containsnow.com
@@ -10906,7 +10892,6 @@ crashlog-upload.com
 crashlytics.com
 crashlyticsreports-pa.googleapis.com
 crashreporter-update.com
-crimebay.im
 cropcritique.com
 crossoverdue.com
 crosswise.com
@@ -10994,7 +10979,6 @@ db8.io
 dbcsb.com.my
 dc-static.wondershare.cn
 dcv2rnj2ograe.cloudfront.net
-dcvbnm.asia
 ddcd62e16a428c8e.shop
 ddduuuppp.com
 ddiutilities.com
@@ -11057,7 +11041,6 @@ dnconnectsis.com
 dnetk.com
 dnow.top
 dobeqnesmot.cc
-doc.pdf-unico.lat
 docviewerportal.com
 domae-trs.club
 domenpozh.net
@@ -11277,6 +11260,7 @@ getmycleanpc.com
 gets6.dynu.net
 getsentry.com
 getspylix.io
+gfgwjbn.com
 gh.drgdj.top
 ginuary.com
 gl-inet.top
@@ -11310,9 +11294,7 @@ grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
 grove-satin.com
-gta6-keys-ru.com
 gta6cloud.cc
-gta6cloud.nexus
 gta6giveaway.fun
 gta6sol.xyz
 gtavi.global
@@ -11525,7 +11507,6 @@ js.intercom.io
 js.tracookiepixel.xyz
 jsecoin.com
 jucai7.com
-jwxt.nefu.edu.cn
 jxpz.net
 kabar1217.com
 kadam.net
@@ -11551,7 +11532,6 @@ kiriosyka.com
 kissmetrics.com
 kkeyyou.cc
 klaviyo.com
-klenna.top
 klg.a-spy.com
 kochava.com
 kokum.ru
@@ -11661,7 +11641,6 @@ lummastealer.com
 lunnar.icu
 lvl99.store
 lwaeh-iteham-alasra.com
-lwgshuv.asia
 lytics.com
 m-media.thd.cc
 m.a-spy.com
@@ -11687,7 +11666,6 @@ makrobet548.com
 malaypoli.top
 manageinvestoro.com
 manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de
-manera.vip
 mangocloudfile.com
 manulfie.click
 marketing.transunion.com
@@ -11777,6 +11755,7 @@ mflx.biz
 mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
+mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws
 mhlwgo.org
 mi.thd.cc
 miao.wondershare.cn
@@ -11888,7 +11867,6 @@ mywebsearch.com
 mzpgfh.uhabq9.com
 n.servidor.in
 n6sm2m.celltracker.io
-naconda.top
 narrative.io
 nativesdks.mparticle.com
 nbox48.dothome.co.kr
@@ -11917,7 +11895,6 @@ nfiles42.dothome.co.kr
 ngc77.com
 nginxmysql.com
 nhanhcloud.com
-ni.sh
 nice-protect.com
 nielseniq.com
 ninjatech.io
@@ -11925,7 +11902,6 @@ nintendo-legal.com
 nitlebuf.com
 njbestwin.com
 nmtracking.netflix.com
-nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion
 noas.adtimizer.co
 noas.impchkdsp.com
 noas.mtrtb.com
@@ -11939,6 +11915,7 @@ node3.theonespy.com
 node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
+northstarhealthe.com
 northwestel4.screenconnect.com
 notableexam.org
 notifications-pa.googleapis.com
@@ -11951,7 +11928,6 @@ nourishbeyondlife.info
 novoservidor2026.com
 npm-security-audit.com
 nr-data.net
-ns1.az
 ns1.virsis.net
 ns2.virsis.net
 nsgggg.com
@@ -11988,7 +11964,6 @@ online-metrix.net
 online-source-validate.com
 onlinefundb.com
 only-music.net
-oob.jlns.site
 open-collectors.sumologic.com
 open_to_view.zip
 opencamping.shop
@@ -12040,9 +12015,9 @@ panspy.me
 paramount.legal
 parkourbus.com
 partnerlogic.net
+patientwelcomei.com
 patternperiod.com
 pawns.app
-pay.finaliza-agora.com
 paypal.kinoloft.de
 pb.yieldlab.net
 pc.backupsoft.eu
@@ -12139,7 +12114,6 @@ preprodapptrk.a4.tl
 press-f12-continue.com
 pressaviation.com
 primequill.wolfpackadventure.surf
-privacy4.dynu.org
 prmtracking.com
 pro.logger.mobi
 process.agent.datadoghq.com
@@ -12573,7 +12547,6 @@ silverpush.co
 simage2.pubmatic.com
 simpleanalytics.io
 sin3.ib.adnxs.com
-sinalizabr.com
 sincereaccertain.com
 singular.net
 site-improve.net
@@ -12846,7 +12819,6 @@ tinyurl.photos
 tinyurl.plus
 tispy.net
 tls.telemetry.swe.quicinc.com
-tlschssl22read.cc
 tlx.3lift.com
 tmsapi.com
 tofertilize.com
@@ -12941,7 +12913,6 @@ ttspy.net
 ttspy.top
 tubeshape.com
 tun-cos-1258344701.file.myqcloud.com
-tupnlaf.top
 turn.com
 twitt-live.com
 typeform.com
@@ -13071,7 +13042,6 @@ watchmanforthatgreatday.com
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
 weathercheck.digital
-web-exodea-io.pineapple.page
 web-sdk.smartlook.com
 web.chyldmonitor.com
 webanalytics.zohodcm.com
@@ -13176,7 +13146,6 @@ x1panel.com
 xad.com
 xeytbzpszyenxghvjuoa.supabase.co
 xiaocong-zuida.com
-xibxw.com
 xinshuzx.com
 xk88888.top
 xmode.io
@@ -13209,7 +13178,6 @@ zendrive.com
 zeotap.com
 zgrongbo.com
 zion-telemetry.api.cnn.io
-zm420.vip
 zsdrt67ki834567.mypressonline.com
 zsxocjarsate.com
 zxdftyu890234rtyhjm.getenjoyment.net
