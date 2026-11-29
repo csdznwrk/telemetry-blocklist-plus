@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-29 04:44 UTC
-# Domains: 13179
+# Updated: 2026-11-29 14:47 UTC
+# Domains: 13187
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10174,6 +10174,7 @@ aliluya-god.com
 all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
+allegro-lokalnie.bm521.cc
 allegro.jfdaily.sbs
 allegro.stockstar.sbs
 allegro.yuwenmi.sbs
@@ -10202,6 +10203,7 @@ analytics.algoepico.net
 analytics.amplitude.com
 analytics.bitrix.info
 analytics.cloudron.io
+analytics.csasecurityapp.com
 analytics.ext.go-tellm.com
 analytics.google.com
 analytics.htmedia.in
@@ -10484,6 +10486,7 @@ appdynamics.com
 appget29.tools
 appjiagu.com
 apple-mac-fix-hidden.medium.com
+apple-supportt.click
 apple-updates.online
 apple02cdn.com
 applefilevault.com
@@ -10613,6 +10616,7 @@ biglobe.myartsonline.com
 biklonasmain.net
 bilineate.top
 billing.umobix.com
+binancethperks.com
 bincdi.6kvses.com
 bincdi.birxpk.com
 biocatch.com
@@ -10946,6 +10950,7 @@ dainam.bot.cd
 damageconsider.com
 damoov.com
 dasdasdikasjdas.click
+dashboardkraken.com
 data-api.phonedata.me
 data-api.spyzie.com
 data-webwatcherdata-alb-1451089636.us-west-2.elb.amazonaws.com
@@ -11247,6 +11252,7 @@ g8f9d.com
 gamedb.shop
 gateway-ink.amazon.com
 gayhrd.top
+gcaa.com.gh
 gcdsdk.appsflyer.com
 gelora.org
 gemscocl.com
@@ -11993,6 +11999,7 @@ outlogic.io
 outlook3650.com
 ownseeking.com
 ownspy.com
+oxygentherap.com
 oz-cloud.com
 p2p.peer2profit.com
 pa2373.com
@@ -12340,6 +12347,7 @@ revealmobile.com
 revenuecat.com
 rhythmone.com
 richpush.co
+rivonela.shop
 rkbot.houtzkvaternik.workers.dev
 rl.dc.rubiconproject.com
 rlcdn.com
