@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-29 14:47 UTC
-# Domains: 13187
+# Updated: 2026-11-29 23:32 UTC
+# Domains: 13195
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10178,6 +10178,7 @@ allegro-lokalnie.bm521.cc
 allegro.jfdaily.sbs
 allegro.stockstar.sbs
 allegro.yuwenmi.sbs
+allegrolokalnie.aukcja-73819465.cfd
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10604,6 +10605,7 @@ bestinsurancevault.com
 beta-api.logger.mobi
 beta.logger.mobi
 beta.smstracker.com
+bf.st
 bf17671ydi.bf.dynatrace.com
 bgbmail-gov.dgfiprotocolbd.workers.dev
 bhimupiapp.in
@@ -11046,7 +11048,9 @@ dnconnectsis.com
 dnetk.com
 dnow.top
 dobeqnesmot.cc
+doctolib-dossier.bolt.host
 docviewerportal.com
+dofpod.com
 domae-trs.club
 domenpozh.net
 dotmetrics.net
@@ -11254,6 +11258,7 @@ gateway-ink.amazon.com
 gayhrd.top
 gcaa.com.gh
 gcdsdk.appsflyer.com
+gekkospy-new-production.up.railway.app
 gelora.org
 gemscocl.com
 genderconference.org
@@ -11589,6 +11594,7 @@ lessonhandle.com
 letmespy.com
 lever-analytics.com
 lg.conviva.com
+libragove.com
 library-update.com
 lifecircle-223805.firebaseio.com
 limefilescope.com
@@ -11735,6 +11741,7 @@ mediasncr.com
 mediation.adnxs.com
 medica-tradefair.co
 megapush.com
+melhores-descontos.com
 member157.metaagencypartner.com
 mentaorb.com
 merio.top
@@ -13043,6 +13050,7 @@ volasim.com
 vscode-extension-update.net
 vys.me
 wallet-security-check.net
+wallet.trezor.io.258660e1-client.id
 wallpapersengine.com
 walmartconnect.com
 wasm.web.mine.tf
