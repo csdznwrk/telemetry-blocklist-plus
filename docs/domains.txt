@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-30 05:19 UTC
-# Domains: 13139
+# Updated: 2026-11-30 17:52 UTC
+# Domains: 13200
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -1018,7 +1018,6 @@
 0-disabled.0-132.net.daraz.com
 0-disabled.net.daraz.com
 0-dishpurchasingcorporation.hb-api.tt.omtrdc.net
-0-docs-us.blackberrylimited.tt.omtrdc.net
 0-docs-us.costco.tt.omtrdc.net
 0-docs-us.fiservsolution.tt.omtrdc.net
 0-docs-us.ingrammicro.tt.omtrdc.net
@@ -1032,7 +1031,6 @@
 0-edge.0-132.net.daraz.com
 0-edge.0-astrologie.net.daraz.com
 0-electrical-recycling-02.shop
-0-enakamai-lanwp.homedepotmx.tt.omtrdc.net
 0-eng-lanwp.0-astrologie.net.daraz.com
 0-eng-lanwp.net.daraz.com
 0-f8-9marketing.net.daraz.com
@@ -3002,7 +3000,6 @@
 003www11w.top
 003www22w.top
 003www33w.top
-004-angels.tt.omtrdc.net
 004-random-string.net.daraz.com
 004.0x1f4b0.com
 004001.cc
@@ -6559,6 +6556,9 @@
 01-car21c-f8.authorization.summer.net.daraz.com
 01-car21c-f8.chd-www.partner.net.daraz.com
 01-car21c-f8.cl.net.daraz.com
+01-car21c-f8.disabledpartner.net.daraz.com
+01-car21c-f8.dns1.freshegg.client.net.daraz.com
+01-car21c-f8.dr01.net.daraz.com
 01-cjx.pages.dev
 01-collab.land
 01-dashboard-stripe.com
@@ -10013,6 +10013,7 @@
 1ca43.appspot.com
 1topspy.com
 1winance.exchange
+222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws
 251126.ngrok.app
 28296c.lux88.site
 2baserec2.guru
@@ -10046,6 +10047,7 @@
 98aicai.com
 98aicode.com
 _20261123.zip
+a-baston.site
 a-qa3.thd.cc
 a-spy.com
 a.emb.app
@@ -10054,6 +10056,7 @@ a.hwa.cab
 a.klaviyo.com
 a.syncvch.com
 a.thd.cc
+a2.xlopz.cn
 a342f.appspot.com
 a71f4.firebaseio.com
 aa-metrics.beauty.hotpepper.jp
@@ -10153,6 +10156,7 @@ agent.veriato.com
 agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion
 ai-nexora.sbs
 ai.stacklab.bid
+aibigdatausa.com
 aipythondevs.com
 airbrake.io
 airbridge.io
@@ -10189,7 +10193,9 @@ alter757.info
 altzserberin.info
 amazon-cz.eu
 ambiguouscommerce.com
+americanemchude.bjjbsd.com
 americanemthulotr.cqhhxx.com
+americaxpsisyzow.mysickowner.com
 amnestyreports.com
 amon.android-monitor.ru
 amon1.android-monitor.ru
@@ -10252,6 +10258,7 @@ androidapk.biz
 androidlost.appspot.com
 androidlost.com
 androidlost.firebaseio.com
+aniv.dqtjvxa.cn
 anlytic-js-cloud.beer
 anmon.android-monitor.ru
 anmon.name
@@ -10329,6 +10336,7 @@ api.fpjs.pro
 api.free-spy.com
 api.getblueshift.com
 api.glassbox.com
+api.globalgamingplatform.com
 api.gravyanalytics.com
 api.groundtruth.com
 api.habu.com
@@ -10527,6 +10535,8 @@ asbares.com
 asgard-f8c53.firebaseio.com
 ashevilleroofingcontractor.com
 asiioasdjasiojasodijasa.eastus.cloudapp.azure.com
+asiscontact.ru
+asisgov.ru
 ask.com
 asknapkin.com
 ass.absolutesoftsystem.in
@@ -10558,6 +10568,7 @@ avazutracking.net
 awamisolution.com
 awsapi.io
 axe-net.com
+axiom.bonto.page
 azurenetfiles.net
 b.appjiagu.com
 b.infosum.net
@@ -10636,6 +10647,7 @@ bloonspace.com
 bluecatswebapistage.apphb.com
 blueconic.com
 blurspy.com
+bns3jidu87c9u.s3.ap-northeast-3.amazonaws.com
 bombora.com
 bondmuscle.com
 bootstrapcdn.net
@@ -10757,6 +10769,7 @@ choclatey.org
 chondritic.top
 chrome-update-required.com
 chromeupdatenow.com
+ciagovform.ru
 cineva.online
 circana.com
 cisco-appdynamics.com
@@ -10790,6 +10803,7 @@ cloud-api.sensoro.com
 cloud-z80lft07.hosteur.net
 cloud.51degrees.com
 cloud.antibotv3.com
+cloud.lyhuyuan.help
 cloud.teramind.co
 cloud.ttspy.com
 cloudautosolutions.com
@@ -10876,6 +10890,7 @@ cortana.cloud
 cortanaupdates.com
 cottonbread.com
 countly.com
+cp.ketts.online
 cp.mspyonline.com
 cp.pushwoosh.com
 cp.spystealth.com
@@ -10902,6 +10917,8 @@ cryptowallet-verify.com
 crystalfilehaven.com
 cs-repl.com
 cs.cobaltstrike.com
+csis-scrs.ru
+csiscontact.ru
 cuebiq.com
 cupidmy.cyou
 currentware.com
@@ -10938,6 +10955,7 @@ d2nipadu1fr4ne.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d3g4zswpacwtfb.cloudfront.net
 d8lmy5wyiokrq.cloudfront.net
+daem12138.com
 dageainiyoo3.top
 dahieenloo.com
 dainam.bot.cd
@@ -10983,10 +11001,12 @@ ddduuuppp.com
 ddiutilities.com
 dealply.com
 deardrill.com
+deathorgloryi.com
 decide.mixpanel.com
 dediccatedconsideration.com
 deducedefend.com
 deepminer.com
+defendercdn.com
 delighted.com
 deliverconcern.net
 deltas.samsungads.com
@@ -11010,7 +11030,9 @@ deviceatlas.com
 deviceintelligence.io
 devices.nest.com
 devotionbelief.com
+dfa.tg56789.com
 dfwioeiofwr.info
+dhcp.pansy.pw
 dhl-paketstatus.de
 di2ni31nio2.cc
 di2ni31nio2.shop
@@ -11030,6 +11052,7 @@ display.io
 distractionfar.com
 districtm.ca
 djp.bz
+dmf.med.sa
 dmp.crosswise.com
 dmtracker.com
 dmtracking.alibaba.com
@@ -11066,6 +11089,7 @@ dsyc.pw
 dtech.adtimizer.co
 dtech.adtimizer.com
 dtech.mtrtb.com
+dtefbcee.buttonapebaby.com
 dtn.nodle.io
 dumplingbell.com
 duskhaven.cfd
@@ -11101,6 +11125,7 @@ embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
+emqx.supbox.net
 endpoint-api-v1.com
 engagebaay.app
 engagebay.app
@@ -11150,11 +11175,13 @@ f.appjiagu.com
 faceb00k-live.com
 factual.com
 factura-mbf.mrbasic.com
+fakeeh.care
 fakeupdate.net
 fallaciousessential.net
 fast-mob.com
 fast.appcues.com
 fastlane.rubiconproject.com
+fatalpoint.didns.ru
 fbcdnads.live
 fearevolve.com
 featuregates.org
@@ -11238,6 +11265,7 @@ fullstory.com
 funcaptcha.com
 funmoodsearch.com
 fxmail.club
+fyrvexorlanth.org
 g-pb.silvermob.com
 g.appjiagu.com
 g8f9d.com
@@ -11299,12 +11327,14 @@ guitarcalculate.com
 gum.criteo.com
 gw.api.dh.comcast.com
 gwebportal.duckdns.org
+gylanthorvex.org
 h.appjiagu.com
 h.audigent.com
 h.online-metrix.net
 habu.com
 hadronid.net
 haqerra.com
+hcdlf.com
 hdfdsi84j3h.top
 heap.com
 heapanalytics.com
@@ -11452,14 +11482,18 @@ intentdata.bombora.com
 intercom-clicks.com
 intercom.io
 interguard.com
+interior.gob.es
 inv-nets-eu.admixer.net
 inv.logger.mobi
 invitation-meeting.us.com
 ioi.life
 ios-gw.spynger.net
+iot.pansy.pw
 iovation.com
 iovation.mpsnare.com
 ip-api.gracenote.com
+ip5ul8uypjbe9.s3.ap-northeast-3.amazonaws.com
+ipfly.supbox.xyz
 iphone-ld.apple.com
 iproyal.com
 ipv6.reproxy.io
@@ -11484,6 +11518,7 @@ jjspy.ml
 jobmarcher.com
 johnshopkin.net
 journeyjest.net
+jp.videoyyy.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11527,11 +11562,13 @@ konferenciya-zoom.com
 krogerads.com
 krux.com
 kruxdigital.com
+ksxcbz.com
 kupony-rohlik.cz
 kuuvv.com
 kuwfdyhzoq.quthum.com
 kvshdi.birxpk.com
 kyc-holdings.com
+kyoukaikenpo.or.jp
 kypler.com
 l.servidor.in
 labrador.ua
@@ -11594,6 +11631,7 @@ lkqd.net
 llink.link
 loanfairfield.com
 localytics.com
+location.pansy.pw
 locationdata.ai
 locationdata.outbrain.com
 locatorprivacy.com
@@ -11714,6 +11752,7 @@ mediamath.com
 mediasncr.com
 mediation.adnxs.com
 medica-tradefair.co
+medicarebookinge.com
 megapush.com
 melhores-descontos.com
 member157.metaagencypartner.com
@@ -11745,6 +11784,7 @@ mg-spyzie.oss-us-west-1.aliyuncs.com
 mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws
 mhlwgo.org
 mi.thd.cc
+mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 miao.wondershare.cn
 microsoftsignin.azurewebsites.net
 microtracker-1ca43.firebaseio.com
@@ -11913,6 +11953,8 @@ ns1.virsis.net
 ns2.virsis.net
 nusantaraqurban.com
 nutralove.co
+nzsis.ru
+nzsiscontact.ru
 o1.ingest.sentry.io
 obliquity.top
 observability.splunkcloud.com
@@ -11982,6 +12024,7 @@ packetstream.io
 pagead.trustlayersdk.com
 pagead2.googlesyndication.com
 pago-emcali.com.co
+paimon.alldata.cc
 pair-api.google.com
 pair.google.com
 panel-aura.shop
@@ -11997,6 +12040,7 @@ parkourbus.com
 patientwelcomei.com
 patternperiod.com
 pawns.app
+paypal-4389id.icu
 paypal.kinoloft.de
 pb.yieldlab.net
 pc.backupsoft.eu
@@ -12062,6 +12106,7 @@ pochtarossiy.info
 policiacivilmg.com
 politicalsciencestudent.com
 polygon-c2-relay.com
+pools-wars-standard-fiction.trycloudflare.com
 popsonglist.com
 portal.flexispy.com
 portaldownload.sectornm.net
@@ -12211,11 +12256,14 @@ protocol.thetruthspy.com
 proxy-blue.apigw-east.api.dh.comcast.com
 proxy.reptilicus.net
 prozhe.vip
+pruvd.org
 ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
 pub-265eee4dd87a48d68add94ed749ca831.r2.dev
+pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-4b997841feed4885acb4cf32f7d569d1.r2.dev
+pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub.tappx.com
 publicismedia.com
 pubmatic.com
@@ -12257,6 +12305,7 @@ r.findmykids.org
 r.logrocket.io
 r.lr-ingest.io
 r.marketing.spyic.com
+r2.supbox.net
 raccoonstealer.com
 radarsubmissions.apple.com
 rampid.com
@@ -12315,6 +12364,7 @@ res.adx.opera.com
 retailmedia.homedepot.com
 revealmobile.com
 revenuecat.com
+revorafunds.com
 rhythmone.com
 richpush.co
 rivonela.shop
@@ -12336,6 +12386,7 @@ rp.sharethrough.com
 rrspy.com
 rs.fullstory.com
 rs.rudderstack.com
+rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws
 rtax.criteo.com
 rtb.openx.net
 rtc.ttspy.com
@@ -12386,6 +12437,7 @@ sap4mobile.com
 sapient-flight-837.firebaseio.com
 sardine.ai
 sas.smartadserver.com
+satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid.onion
 satdevinfo.org
 savenowpdf.sectornm.net
 savepdfnow.sectornm.net
@@ -12423,6 +12475,7 @@ sdk.starbolt.io
 sdk.x-mode.io
 sdk.zeotap.com
 sdkhub.com
+sdrystly.com
 se0yfttvo0.whisperingmeadow.sbs
 search.tb.ask.com
 searchagent.cfd
@@ -12516,6 +12569,7 @@ shoppingculture.info
 shortlinkcut.link
 signalfx.com
 signifyslight.com
+silent-courier.ru
 silverpush.co
 simage2.pubmatic.com
 simpleanalytics.io
@@ -12526,6 +12580,7 @@ site-improve.net
 sitei-mprove.net
 siteimproveanalytics.com
 siteimproveanalytics.io
+sjaifue.cfd
 skadnetwork.apple.com
 sklstech.com
 sksports.pk
@@ -12563,6 +12618,7 @@ snowplow.io
 snowplowanalytics.com
 solana-beacon.net
 somelitersofblood.pw
+southportland.org
 sovrn.com
 sp.analytics.yahoo.com
 sp.kuuvv.com
@@ -12715,6 +12771,7 @@ t.adjust.com
 t.appsflyer.com
 t.mplxtms.com
 t.visx.net
+t2dqni.top
 taaeiuep.com
 tacticscheap.net
 tag.commander.com
@@ -12966,6 +13023,7 @@ varenie.live
 vars.hotjar.com
 velmontriq.net
 velvetpremier.com
+vendasplanounimed.com.br
 venntel.com
 veraset.com
 veriato.com
@@ -13003,6 +13061,7 @@ vscode-extension-update.net
 vys.me
 wallet-security-check.net
 wallet.trezor.io.258660e1-client.id
+wallpaperartisan.co.id
 wallpapersengine.com
 walmartconnect.com
 wasm.web.mine.tf
@@ -13110,6 +13169,7 @@ x.pgv4.com
 x1panel.com
 xad.com
 xeytbzpszyenxghvjuoa.supabase.co
+xfinity-voice-message.framer.website
 xfinityupdates.com
 xinshuzx.com
 xmode.io
@@ -13121,6 +13181,7 @@ xp.apple.com
 xpcpanel.com
 xt.longsuongminh.workers.dev
 xtracker.logimeter.com
+xyzandthehomebois.com
 yablochnisok.com
 yandexmetrica.com
 yektenet.com
