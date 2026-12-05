@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-05 14:56 UTC
-# Domains: 13599
+# Updated: 2026-12-05 23:38 UTC
+# Domains: 13616
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10324,12 +10324,14 @@ antiaginbsgbank.com
 antibotv3.com
 antitheft-88554.firebaseio.com
 antperspective.com
+anythinggdm.com
 aouhewo.cfd
 aovivo.foxspy.com.br
 ap.api.fpjs.io
 ap.ask.com
 ap.lijit.com
 aperturebelt.com
+apexrpzz.com
 api-01.moengage.com
 api-02.moengage.com
 api-03.moengage.com
@@ -10744,6 +10746,7 @@ braze.eu
 breadgroomer.com
 bricsstsarderzs.com
 bridge-api-production-ykwzd2.laravel.cloud
+bridgertonvalley.com
 brightdata.com
 brightmountainmedia.com
 brilliant-flame-585.firebaseio.com
@@ -11202,6 +11205,7 @@ download.webwatcherdata.com
 downloads.refog.com
 dpr.mountmykey.com
 drawbridge.com
+dressesmania.com
 driftfuturedev.surf
 drive-surge.com
 drivertuner.com
@@ -11267,6 +11271,7 @@ enrolmall.com
 enterprise.cerberusapp.com
 enverus.mountmykey.com
 envio19-11.duckdns.org
+eprime-clients-privileges.com
 eprime-remboursements.com
 epsilon.com
 epsilonpeoplecloud.com
@@ -11303,6 +11308,7 @@ exapi-us-east.rubiconproject.com
 exapi-us-west.rubiconproject.com
 exhibitexpanse.com
 expertglobal.org
+exrmm.com
 extremetracking.com
 eyeota.com
 eyezy.com
@@ -11460,6 +11466,7 @@ grid-push.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
+growfuturedev.surf
 gskill.cfd
 gskill.com
 gta6cloud.nexus
@@ -11489,6 +11496,7 @@ hdfdsi84j3h.top
 he1d58ol.onlinewebshop.net
 heap.com
 heapanalytics.com
+hekrondal.sbs
 hellospy.com
 help.12ok.cn
 help.paydayloansconroetx.com
@@ -11822,6 +11830,7 @@ location.pansy.pw
 locationdata.ai
 locationdata.outbrain.com
 locatorprivacy.com
+lockmsp.com
 log-config.samsungacr.com
 log-ingestion.samsungacr.com
 log.flurry.com
@@ -11842,6 +11851,7 @@ logs.browser-intake-datadoghq.com
 logs.roborock.com
 logs.starbolt.io
 logx.optimizely.com
+lolololololpopop.com
 lomonosovlo.ru
 lorvexanthar.org
 lotame.com
@@ -11993,6 +12003,7 @@ microsoftrecover.com
 microsoftreset.com
 microtracker-1ca43.firebaseio.com
 mijn.overheid.nl.berichtenbox.bc1q67q5svx0t8r3vl4fy26qeycfv0tz58508ltvk7.querenciagrill.com.br
+milecon.eu.pythonanywhere.com
 mindspark.com
 minergates.com
 minero.cc
@@ -12292,6 +12303,7 @@ paraqon28.com
 parkourbus.com
 passkeyhelpdesk.com
 passkeyportal.com
+paste.c-net.org
 patientwelcomei.com
 patternperiod.com
 pawns.app
@@ -12675,6 +12687,7 @@ revealmobile.com
 revenuecat.com
 revorafunds.com
 revvity.mountmykey.com
+rfdty.j3.ink
 rhythmone.com
 richpush.co
 rivonela.shop
@@ -13202,6 +13215,7 @@ tispy.net
 tlx.3lift.com
 tmsapi.com
 tookps.net
+top.service-host.icu
 topzaloha.cz
 total-slovenia-news.net
 towerdata.com
@@ -13399,6 +13413,7 @@ ventacase.it
 veraset.com
 veriato.com
 verify-captcha-human.com
+verify.yalesymposia.com
 verisk.com
 veriskmarketing.com
 version.ydns.eu
@@ -13431,6 +13446,7 @@ vizio.com
 vkur.se
 vkur1.se
 vodafone.supportassistances.com
+vodafoner.top
 volasim.com
 volt.mountmykey.com
 vscode-extension-update.net
@@ -13594,6 +13610,7 @@ zeframllc.com
 zendrive.com
 zenith.guide
 zeotap.com
+zequasa.kozow.com
 zhz-binance.com.cn
 zion-telemetry.api.cnn.io
 zmodrelay.com
