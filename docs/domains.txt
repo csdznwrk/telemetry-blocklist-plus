@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-05 23:38 UTC
-# Domains: 13616
+# Updated: 2026-12-06 04:57 UTC
+# Domains: 13605
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10210,12 +10210,9 @@ all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
 allegro-lokalnie.52gao3828f.cc
-allegro-lokalnie.bm521.cc
 allegro.dbbdbdd.sbs
-allegro.yuwenmi.sbs
 allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.93lk38rezerwacja.top
-allegrolokalnie.aukcja-73819465.cfd
 allegrolokalnie.aukcja112.shop
 allegrolokalnie.bbdbw.shop
 allegrolokalnie.dk-oferta8047.sbs
@@ -10553,7 +10550,6 @@ appcues.com
 appdynamics.com
 appjiagu.com
 apple-mac-fix-hidden.medium.com
-apple-supportt.click
 apple-updates.online
 applefilevault.com
 application.com
@@ -10686,7 +10682,6 @@ bentley.mountmykey.com
 best-spy-apps.com
 bestbuy.narrative.io
 bestcarent.org
-bestinsurancevault.com
 beta-api.logger.mobi
 beta.logger.mobi
 beta.smstracker.com
@@ -10703,7 +10698,6 @@ billieca.com
 billing.umobix.com
 billingopenai.com
 billtrust.mountmykey.com
-binancethperks.com
 binancezhongwenguanwangdd.org.cn
 bincdi.6kvses.com
 bincdi.birxpk.com
@@ -10798,6 +10792,7 @@ call-in.co
 call.eu.com
 calmbase.org
 cambridgemobiletelematicsdata.com
+campaignbuildery.com
 cantor.mountmykey.com
 capcha-cloudflareflash.com
 capcha-cloudflash.com
@@ -11087,7 +11082,6 @@ dahieenloo.com
 damageconsider.com
 damoov.com
 dasdasdikasjdas.click
-dashboardkraken.com
 data-api.phonedata.me
 data-api.spyzie.com
 data-webwatcherdata-alb-1451089636.us-west-2.elb.amazonaws.com
@@ -11192,8 +11186,6 @@ dmw.bz
 dmw.cc
 dnetk.com
 dobeqnesmot.cc
-doctolib-dossier.bolt.host
-dofpod.com
 domenpozh.net
 doocsf.nyc3.digitaloceanspaces.com
 dordola.com
@@ -11278,9 +11270,9 @@ epsilonpeoplecloud.com
 epsilonpersonalizedmedia.com
 equifax.com
 er.zgzj.eu.cc
-erfds.eu.cc
 ergomedplc.mountmykey.com
 errors.trackjs.com
+etruscaia.it
 ett.eulerian.net
 eu.api.fpjs.io
 eu.i.posthog.com
@@ -11417,7 +11409,6 @@ gamedb.shop
 gamesec.live
 gateway-ink.amazon.com
 gcdsdk.appsflyer.com
-gekkospy-new-production.up.railway.app
 gelora.org
 genderconference.org
 generalatlantic.mountmykey.com
@@ -11428,7 +11419,6 @@ getmspy.net
 getmycleanpc.com
 getsentry.com
 getspylix.io
-gfgwjbn.com
 gglchrome.com.cn
 ggv.ernalin.cn
 ggv.gzxuanjuyi.pw
@@ -11515,6 +11505,7 @@ hjazfioe.surf
 hlk.criteo.com
 hlmtry.com
 hms.mountmykey.com
+hnsdjt.com
 home.paydayloansplantationfl.com
 home.paydayloanssaginawmi.com
 homearea.googleapis.com
@@ -11800,7 +11791,6 @@ letmespy.com
 lever-analytics.com
 lg.conviva.com
 libgyjka.top
-libragove.com
 library-update.com
 lifecircle-223805.firebaseio.com
 lifestylevaluepoint.info
@@ -11824,6 +11814,7 @@ livesmeet.us
 livesmeets.us
 lkqd.net
 llink.link
+lmitchseelllaw.com
 loanfairfield.com
 localytics.com
 location.pansy.pw
@@ -11960,7 +11951,6 @@ mediation.adnxs.com
 medica-tradefair.co
 medicarebookinge.com
 megapush.com
-melhores-descontos.com
 mellstroy190.fun
 mendix.mountmykey.com
 mentaorb.com
@@ -12193,7 +12183,6 @@ node3.theonespy.com
 node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
-northstarhealthe.com
 notableexam.org
 note-access-nj2w.rob-c2d.workers.dev
 notifications-pa.googleapis.com
@@ -12279,7 +12268,6 @@ outlook3650.com
 owainbox-review.info
 ownseeking.com
 ownspy.com
-oxygentherap.com
 p2p.peer2profit.com
 pa2373.com
 package.mrec24.com
@@ -12690,9 +12678,9 @@ revvity.mountmykey.com
 rfdty.j3.ink
 rhythmone.com
 richpush.co
-rivonela.shop
 rl.dc.rubiconproject.com
 rlcdn.com
+rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws
 rncdn1.com
 roblocl.pro
 roblots.xyz
@@ -13053,6 +13041,7 @@ strapi.msafely.com
 strapi.spyphone.cc
 strapi.spyx.com
 stream.launchdarkly.com
+stroke120.com
 stryker.mountmykey.com
 studio11-7e288.firebaseio.com
 stupendoussleet.com
@@ -13452,10 +13441,10 @@ volt.mountmykey.com
 vscode-extension-update.net
 vulkan591.fun
 vys.me
+w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com
 wageworks.mountmykey.com
 walkerdunlop.mountmykey.com
 wallet-security-check.net
-wallet.trezor.io.258660e1-client.id
 wallpaperartisan.co.id
 walmartconnect.com
 wasm.web.mine.tf
