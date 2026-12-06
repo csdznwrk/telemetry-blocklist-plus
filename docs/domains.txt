@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-06 14:55 UTC
-# Domains: 13613
+# Updated: 2026-12-06 23:45 UTC
+# Domains: 13625
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10018,6 +10018,7 @@
 1f46k.sbs
 1h70pym3.s3.us-east-1.amazonaws.com
 1topspy.com
+2027-dataleaks.at
 222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws
 22ok.cn
 2baserec2.guru
@@ -10127,6 +10128,7 @@ adjustnetwork.com
 adlooxtracking.com
 admin.flexispy.com
 admin.mtrtb.com
+adorefashionaccessories.com
 ads-game-187f4.firebaseapp.com
 ads-impressions.com
 ads-monitor.xyz
@@ -11280,6 +11282,7 @@ equifax.com
 er.zgzj.eu.cc
 ergomedplc.mountmykey.com
 errors.trackjs.com
+estiahealth.com.au
 etruscaia.it
 ett.eulerian.net
 eu.api.fpjs.io
@@ -11372,6 +11375,7 @@ flexible-networks.com
 flexibleelevator.com
 flexispy.com
 flibbertigibbet.top
+florabrocuisine.com
 flower.snoopza.com
 fls.amazon.com
 flurry.com
@@ -11391,6 +11395,7 @@ forecastgarden.com
 foreverspy.com
 forms.visme.co
 fortegra.mountmykey.com
+forticlient-vpn.org
 fortna.mountmykey.com
 forum.exploit.in
 forum.reptilicus.net
@@ -11761,6 +11766,7 @@ kruxdigital.com
 ksxcbz.com
 kupony-rohlik.cz
 kuuvv.com
+kuvvaitsecure.com
 kvshdi.birxpk.com
 kyc-holdings.com
 kypler.com
@@ -11801,6 +11807,7 @@ lg.conviva.com
 libgyjka.top
 library-update.com
 lifecircle-223805.firebaseio.com
+lifestance.com
 lifestylevaluepoint.info
 limefilescope.com
 link-flux.com
@@ -12068,6 +12075,7 @@ mtoolapp.net
 mtpak.acoustic.com
 mtracker.fortess.net
 mtrtb.com
+mu.tl1ic.shop
 mubuai.net
 multiaccsroblox.icu
 multiblox.pages.dev
@@ -12209,6 +12217,7 @@ ns1.virsis.net
 ns2.virsis.net
 nusantaraqurban.com
 nutralove.co
+nycers.org
 nzsis.ru
 nzsiscontact.ru
 o1.ingest.sentry.io
@@ -12605,6 +12614,7 @@ rapid.thomsonreuters.com
 rapidfilevault4.sbs
 rapix.cc
 rasef22.com
+ratedbronzecrafts.com
 ravenjs.com
 raw-link-brothers-returned.trycloudflare.com
 raygun.com
@@ -12770,6 +12780,7 @@ satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid.onion
 saylyapp.org
 sb.scorecardresearch.com
 sc-analytics.appspot.com
+scanmalware.com
 scientiamobile.com
 scif.roku.com
 scmbank.shop
@@ -12903,6 +12914,7 @@ shvjwgs.com
 sierrapacificmortgage.mountmykey.com
 signalfx.com
 signifyslight.com
+signsafe.xyz
 silent-courier.ru
 silent-shadow-gazelle.bouwtekeningen-den-haag.com
 silverpush.co
