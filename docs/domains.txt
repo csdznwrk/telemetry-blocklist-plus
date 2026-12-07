@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-07 05:22 UTC
-# Domains: 13556
+# Updated: 2026-12-07 17:57 UTC
+# Domains: 13591
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10163,6 +10163,7 @@ advertising.walmart.com
 advertracker.com
 adx.opera.com
 adx.petal-ads.com
+aeon.dawtwlb.cn
 affiliatetracking.com
 affiliatetracking.net
 afftracking.justanswer.com
@@ -10302,6 +10303,7 @@ androidlost.appspot.com
 androidlost.com
 androidlost.firebaseio.com
 angelogordon.mountmykey.com
+aniv.dlnnbbz.cn
 anlytic-js-cloud.beer
 anmon.android-monitor.ru
 anmon.name
@@ -10506,6 +10508,7 @@ apispyhuman.com
 apitest.awarenesstechnologies.com
 apiupdate.com
 apiv4.alter757.info
+apk-virtualt.com
 apk.mtf.re
 apk01.spytoapp.com
 apk02.spytoapp.com
@@ -10592,6 +10595,7 @@ artexko.com
 artextex1.com
 arvax.xyz
 asbares.com
+ascendcorp.com
 asembia.mountmykey.com
 asgamehub.com
 asgard-f8c53.firebaseio.com
@@ -10625,6 +10629,7 @@ authorization-cdn-press-enter.info
 auto-forward.com
 autoforward-8433d.firebaseio.com
 avazutracking.net
+averyhealthcare.co.uk
 awamisolution.com
 awholdings.mountmykey.com
 awl.mountmykey.com
@@ -10704,6 +10709,7 @@ biodesix.mountmykey.com
 bioduro.mountmykey.com
 birraalbaron.it
 birxpk.com
+biryanispeciald.com
 biryanisspecirald.com
 bit-ly.site
 biteblob.com
@@ -11039,6 +11045,7 @@ cvspharmacy.com
 cyberdriftmatrix8.cyou
 cyberdriftmatrix9.cyou
 cyberleakgta6.net
+cyberpolice.gov.ua
 cyberprotector.online
 cyprusnet.tk
 d-app-apk.com
@@ -11171,6 +11178,8 @@ dmw.bz
 dmw.cc
 dnetk.com
 dobeqnesmot.cc
+docbolotov.ru
+docsend.biz
 domenpozh.net
 doocsf.nyc3.digitaloceanspaces.com
 dordola.com
@@ -11400,6 +11409,7 @@ get.snoopza.com
 getfeedback.com
 getmspy.net
 getmycleanpc.com
+getnewdomains.shop
 getsentry.com
 getspylix.io
 gglchrome.com.cn
@@ -11420,6 +11430,7 @@ goatsandals.com
 golfconcert.com
 google-analytics.com
 google-zpnoyy.onyxcaotings.com
+google.nextstepweb.org
 googleanalytics.com
 googlecloudservices.com
 googletagmanager.com
@@ -11559,6 +11570,7 @@ identity.liveramp.com
 identity.mparticle.com
 idevs.co
 idpassgoogle.com
+idscan.net
 idtdna.mountmykey.com
 igexin.com
 ikeymonitor.com
@@ -11586,6 +11598,7 @@ incognia.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion
+index.md
 indivior.mountmykey.com
 indoprogress.co
 infinoas.mtrtb.com
@@ -11677,6 +11690,7 @@ johnshopkin.net
 jondymuesuc.com
 jonwrtjdynw.com
 journeyjest.net
+jpolskn.top
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11699,6 +11713,7 @@ key-logger-90fff.firebaseio.com
 keyadapter.com
 keylogger-pro-us.imonitorsoft.com
 keylogger-software-org.imonitorsoft.com
+kfqtmr.com
 kghbghjg.xyz
 kickidler.com
 kidlogger.net
@@ -11708,6 +11723,7 @@ kidsguard-6c6a9.firebaseio.com
 kidsguard.com
 kidsguard.pro
 kidsshield.net
+kiingxross.com
 killi.io
 kinesis.us-east-1.amazonaws.com
 kipo123.duckdns.org
@@ -11768,6 +11784,7 @@ lessonhandle.com
 letmespy.com
 lever-analytics.com
 lg.conviva.com
+lhttps-www--roblox.com
 libgyjka.top
 library-update.com
 lifecircle-223805.firebaseio.com
@@ -11779,6 +11796,7 @@ linkedin-jobs.com
 linkedinns.net
 linkmob.org
 links.iterable.com
+linuxpenguinst.com
 lioiamcount.com
 liokida.com
 listaib004.ygto.com
@@ -11838,6 +11856,7 @@ lupin.mountmykey.com
 lvl99.store
 lwaeh-iteham-alasra.com
 lycamobile.supportassistances.com
+lyhdyzj.com
 lytics.com
 m-media.thd.cc
 m.114kolaybet.com
@@ -12016,6 +12035,7 @@ mostbet508.fun
 motorolasolutions.com
 mparticle.com
 mpmetrics.kochava.com
+mpmjs.com
 mpsnare.com
 mpsnare.iesnare.com
 mrec24.com
@@ -12143,6 +12163,7 @@ nimbuskeep.com
 ninjatech.io
 nitlebuf.com
 njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws
+njfrnjnruf.top
 nmtracking.netflix.com
 noas.adtimizer.co
 noas.impchkdsp.com
@@ -12192,6 +12213,7 @@ office.hw.cab
 officialpinco770.com
 oficiospolicia.com
 ogymoggy.firebaseio.com
+ojo7nnjskoaamfqvhv5lsffc5m0vbteg.lambda-url.ap-northeast-1.on.aws
 okobot-update.com
 okobot.net
 okwin.college
@@ -12265,6 +12287,7 @@ passkeyhelpdesk.com
 passkeyportal.com
 paste.c-net.org
 patternperiod.com
+pattwhitney.com
 pawns.app
 payoneer.mountmykey.com
 pb.yieldlab.net
@@ -12357,6 +12380,7 @@ powerium.net
 pp.andreeamunteanu.com
 ppv2.mtrtb.com
 pqv2.mtrtb.com
+prakashjadhav7473.duckdns.org
 prawnbasket.com
 pre.hifive.net.au
 prebid-server.rubiconproject.com
@@ -12542,6 +12566,7 @@ qbot-c2.net
 qdfzmy.com
 qrptnfjltch.com
 qs3vpyl0n71uzgwv.s3.ap-northeast-1.amazonaws.com
+quanbiwang.com
 quanly24h.net
 quantcount.com
 quantserve.com
@@ -12645,6 +12670,7 @@ richpush.co
 rl.dc.rubiconproject.com
 rlcdn.com
 rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws
+rmkindfsurance.com
 rncdn1.com
 roblocl.pro
 roblots.xyz
@@ -13295,6 +13321,7 @@ un-asia.co
 un.evaspy.com
 unacast.com
 unagi.amazon.com
+undoc.sbs
 unidentifiedanalytics.web.app
 unifiedcollector.pyze.com
 unisafe-a342f.firebaseio.com
@@ -13440,6 +13467,7 @@ westwindcapital.trade
 wethnc067.xyz
 wf-capital.trade
 where-is-my-children.firebase.io
+whi-holdings.co.jp
 whiteops.com
 whoint.co
 widget.criteo.com
@@ -13531,8 +13559,10 @@ xnspy.com
 xp.apple.com
 xpcpanel.com
 xtracker.logimeter.com
+y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion
 yablochnisok.com
 yandexmetrica.com
+ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion
 yektenet.com
 yeni-safak.com
 yieldmo.com
@@ -13541,9 +13571,12 @@ ynlvcj.com
 yourawakenin.com
 youtubecard.com
 youtubee.life
+yozlzngp2et4.lv117wvkvj8ix.workers.dev
+yzgszx.com
 z-na.amazon-adsystem.com
 zabbxsoftware.com
 zantracker.com
+zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion
 zcombinator.co
 zdalnakontrola.pl
 zeframllc.com
@@ -13555,6 +13588,8 @@ zhz-binance.com.cn
 zion-telemetry.api.cnn.io
 zmodrelay.com
 zoom03z.us
+zqjkx.com
 zsdrt67ki834567.mypressonline.com
 zsxocjarsate.com
 zu.adsaosjai.cfd
+zyiac.cc
