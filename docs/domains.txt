@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-06 23:45 UTC
-# Domains: 13625
+# Updated: 2026-12-07 05:22 UTC
+# Domains: 13556
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10019,7 +10019,6 @@
 1h70pym3.s3.us-east-1.amazonaws.com
 1topspy.com
 2027-dataleaks.at
-222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws
 22ok.cn
 2baserec2.guru
 2okx.cn
@@ -10064,7 +10063,6 @@
 98aicai.com
 98aicode.com
 9okx.cn
-a-baston.site
 a-qa3.thd.cc
 a-spy.com
 a.emb.app
@@ -10073,7 +10071,6 @@ a.hwa.cab
 a.klaviyo.com
 a.syncvch.com
 a.thd.cc
-a2.xlopz.cn
 a2d.pw
 a342f.appspot.com
 a71f4.firebaseio.com
@@ -10216,13 +10213,10 @@ allegro.dbbdbdd.sbs
 allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.93lk38rezerwacja.top
 allegrolokalnie.aukcja112.shop
-allegrolokalnie.bbdbw.shop
 allegrolokalnie.dk-oferta8047.sbs
 allegrolokalnie.id-vjfh8fh2f.rest
 allegrolokalnie.jesienne-okazj385389.cfd
-allegrolokalnie.oferta-4902.sbs
 allegrolokalnie.oferty.lat
-allegrolokalnie.oplackoszyk.sbs
 allegrolokalnie.pl-124387a76.sbs
 allegrolokalnie.pl-ogloszezenie1248911.shop
 allegrolokalnie.prod24.top
@@ -10240,9 +10234,7 @@ amazon-cz.eu
 ambest.mountmykey.com
 ambiguouscommerce.com
 ameriben.mountmykey.com
-americanemchude.bjjbsd.com
 americasnexparesafesocryd.613cgr-download.cyou
-americaxpsisyzow.mysickowner.com
 amerihome.mountmykey.com
 amherst.mountmykey.com
 amnestyreports.com
@@ -10310,7 +10302,6 @@ androidlost.appspot.com
 androidlost.com
 androidlost.firebaseio.com
 angelogordon.mountmykey.com
-aniv.dqtjvxa.cn
 anlytic-js-cloud.beer
 anmon.android-monitor.ru
 anmon.name
@@ -10393,7 +10384,6 @@ api.fpjs.pro
 api.free-spy.com
 api.getblueshift.com
 api.glassbox.com
-api.globalgamingplatform.com
 api.gravyanalytics.com
 api.groundtruth.com
 api.habu.com
@@ -10607,8 +10597,6 @@ asgamehub.com
 asgard-f8c53.firebaseio.com
 ashevilleroofingcontractor.com
 ashwick.cc
-asiscontact.ru
-asisgov.ru
 ask.com
 ask.shurimaster.com
 asknapkin.com
@@ -10636,14 +10624,12 @@ authentication.liveramp.com
 authorization-cdn-press-enter.info
 auto-forward.com
 autoforward-8433d.firebaseio.com
-automateplanl.com
 avazutracking.net
 awamisolution.com
 awholdings.mountmykey.com
 awl.mountmykey.com
 awsapi.io
 axe-net.com
-axiom.bonto.page
 axisbankcreditcards.com
 axway.mountmykey.com
 azino777-784.fun
@@ -10737,7 +10723,6 @@ bluecatswebapistage.apphb.com
 blueconic.com
 blueprism.mountmykey.com
 blurspy.com
-bns3jidu87c9u.s3.ap-northeast-3.amazonaws.com
 bold-surf-424f.abdullahscofield34.workers.dev
 bombora.com
 bondmuscle.com
@@ -10786,7 +10771,6 @@ c.appjiagu.com
 c0cc.cc
 c1.panspy.com
 c85grt98sd.com
-cabinet-substitute-moves-ringtones.trycloudflare.com
 cabinet.ecohouse-eg.com
 cabinet.gps-monitor.uz
 cabinet.kfnm.ru
@@ -10850,7 +10834,6 @@ cdn2.gracenote.com
 cdnmobile.io
 cdp.mixpanel.com
 cdphp.mountmykey.com
-cedarbrook.space
 cell-phones-tracker.net
 cell-tracker-green.firebaseio.com
 cell-tracker-updated.firebaseio.com
@@ -10883,7 +10866,6 @@ chrome-update-required.com
 chromesex64.oss-cn-hongkong.aliyuncs.com
 chromeupdatenow.com
 ci1.binance-web.com
-ciagovform.ru
 cinchhomeservices.mountmykey.com
 circana.com
 cisco-appdynamics.com
@@ -10915,7 +10897,6 @@ closetmeat.com
 cloud-api.sensoro.com
 cloud.51degrees.com
 cloud.antibotv3.com
-cloud.lyhuyuan.help
 cloud.marduk.ee
 cloud.qindhysbzx.asia
 cloud.teramind.co
@@ -11017,7 +10998,6 @@ corvel.mountmykey.com
 corza.mountmykey.com
 cottonbread.com
 countly.com
-cp.ketts.online
 cp.mspyonline.com
 cp.pushwoosh.com
 cp.spystealth.com
@@ -11046,8 +11026,6 @@ cryptowallet-verify.com
 crystalfilehaven.com
 cs-repl.com
 cs.cobaltstrike.com
-csis-scrs.ru
-csiscontact.ru
 cslbehring.mountmykey.com
 cspstattistic.com
 ctl.it-bd.com
@@ -11087,7 +11065,6 @@ d2nipadu1fr4ne.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d3g4zswpacwtfb.cloudfront.net
 d8lmy5wyiokrq.cloudfront.net
-daem12138.com
 dahieenloo.com
 damageconsider.com
 damoov.com
@@ -11129,14 +11106,12 @@ ddduuuppp.com
 ddiutilities.com
 dealply.com
 deardrill.com
-deathorgloryi.com
 decide.mixpanel.com
 deck-luck.com
 deckview.online
 dediccatedconsideration.com
 deducedefend.com
 deepminer.com
-defendercdn.com
 delighted.com
 deliverconcern.net
 delself.sh
@@ -11145,6 +11120,7 @@ deltautilities.mountmykey.com
 densefoot.com
 desireeclipse.com
 desktime.com
+destin.co.uk
 detaincharity.net
 deterdiffusion.com
 deutz-diagnose.de
@@ -11163,7 +11139,6 @@ deviceatlas.com
 deviceintelligence.io
 devices.nest.com
 devotionbelief.com
-dfa.tg56789.com
 dfwioeiofwr.info
 dhcp.pansy.pw
 diagnostics.apple.com
@@ -11221,7 +11196,6 @@ drummerjourney.com
 dtech.adtimizer.co
 dtech.adtimizer.com
 dtech.mtrtb.com
-dtefbcee.buttonapebaby.com
 dtn.nodle.io
 dumplingbell.com
 dw-arabic.com
@@ -11254,14 +11228,12 @@ elcore-api.azurewebsites.net
 electric-prime.com
 elifluousscintillam.com
 elitewealthdaily.com
-elloryai.com
 elwqelwqele.duckdns.org
 em.awsapi.io
 embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
-emqx.supbox.net
 emvenio.mountmykey.com
 endpoint-api-v1.com
 engagebaay.app
@@ -11274,7 +11246,6 @@ enterprise.cerberusapp.com
 enverus.mountmykey.com
 envio19-11.duckdns.org
 eprime-clients-privileges.com
-eprime-remboursements.com
 epsilon.com
 epsilonpeoplecloud.com
 epsilonpersonalizedmedia.com
@@ -11327,11 +11298,11 @@ fallaciousessential.net
 fast-mob.com
 fast.appcues.com
 fastlane.rubiconproject.com
-fatalpoint.didns.ru
 fbcdnads.live
 fcdnbovres.cc
 fearevolve.com
 featuregates.org
+fedex-jp.com
 feedbackws.apple.com
 fileautumncastle.com
 filecedarcanvas.com
@@ -11413,7 +11384,6 @@ ftp.info-taxi.info
 fullstory.com
 funcaptcha.com
 funmoodsearch.com
-fyrvexorlanth.org
 g-pb.silvermob.com
 g.appjiagu.com
 g5k.xyz
@@ -11436,7 +11406,6 @@ gglchrome.com.cn
 ggv.ernalin.cn
 ggv.gzxuanjuyi.pw
 ginuary.com
-githublabs.com
 glassbox.com
 glassworm-update.com
 glassworm.net
@@ -11481,7 +11450,6 @@ guitarcalculate.com
 gum.criteo.com
 gw.api.dh.comcast.com
 gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com
-gylanthorvex.org
 h.appjiagu.com
 h.audigent.com
 h.online-metrix.net
@@ -11494,7 +11462,6 @@ happycamperevents.com
 haqerra.com
 harmonycares.mountmykey.com
 hawaiiislando.com
-hcdlf.com
 hdfdsi84j3h.top
 he1d58ol.onlinewebshop.net
 heap.com
@@ -11676,8 +11643,6 @@ iot.pansy.pw
 iovation.com
 iovation.mpsnare.com
 ip-api.gracenote.com
-ip5ul8uypjbe9.s3.ap-northeast-3.amazonaws.com
-ipfly.supbox.xyz
 iphone-ld.apple.com
 iproyal.com
 ipsen.mountmykey.com
@@ -11712,7 +11677,6 @@ johnshopkin.net
 jondymuesuc.com
 jonwrtjdynw.com
 journeyjest.net
-jp.videoyyy.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11739,6 +11703,7 @@ kghbghjg.xyz
 kickidler.com
 kidlogger.net
 kidone.xyz
+kidscollage128.live
 kidsguard-6c6a9.firebaseio.com
 kidsguard.com
 kidsguard.pro
@@ -11763,7 +11728,6 @@ krogerads.com
 kroll.mountmykey.com
 krux.com
 kruxdigital.com
-ksxcbz.com
 kupony-rohlik.cz
 kuuvv.com
 kuvvaitsecure.com
@@ -11815,7 +11779,6 @@ linkedin-jobs.com
 linkedinns.net
 linkmob.org
 links.iterable.com
-linuxpenguinst.com
 lioiamcount.com
 liokida.com
 listaib004.ygto.com
@@ -11832,7 +11795,6 @@ llink.link
 lmitchseelllaw.com
 loanfairfield.com
 localytics.com
-location.pansy.pw
 locationdata.ai
 locationdata.outbrain.com
 locatorprivacy.com
@@ -11964,7 +11926,6 @@ mediamath.com
 mediasncr.com
 mediation.adnxs.com
 medica-tradefair.co
-medicarebookinge.com
 megapush.com
 mellstroy190.fun
 mendix.mountmykey.com
@@ -11998,9 +11959,7 @@ mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
 mgic.mountmykey.com
-mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws
 mi.thd.cc
-mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 miao.wondershare.cn
 microsoft.a.pinggy.link
 microsoft365-notification.com
@@ -12016,6 +11975,7 @@ minio-api.ultra-cl-test.robcospa.com
 minspy.com
 minstagram.net
 mintrack.vip
+mirkendell.cfd
 mitchell.mountmykey.com
 mitwjnxqvkf.net
 mitxcqvwnhj.com
@@ -12192,7 +12152,6 @@ noas.trakking.co
 nobrob.xyz
 noc-service-streamer.com
 node-api.theonespy.com
-node.elloryai.com
 node1.theonespy.com
 node2.theonespy.com
 node3.theonespy.com
@@ -12218,8 +12177,6 @@ ns2.virsis.net
 nusantaraqurban.com
 nutralove.co
 nycers.org
-nzsis.ru
-nzsiscontact.ru
 o1.ingest.sentry.io
 obliquity.top
 observability.splunkcloud.com
@@ -12246,7 +12203,6 @@ omnirbx.cc
 onclick.io
 onclicka.com
 onegeekworld.com
-onepagerviewu.com
 onesignal.com
 onespy-in-196211.firebaseio.com
 onetoken.ink
@@ -12292,7 +12248,6 @@ package2.mrec24.com
 packetstream.io
 pagead.trustlayersdk.com
 pagead2.googlesyndication.com
-paimon.alldata.cc
 pair-api.google.com
 pair.google.com
 panel-aura.shop
@@ -12309,11 +12264,9 @@ parkourbus.com
 passkeyhelpdesk.com
 passkeyportal.com
 paste.c-net.org
-patientwelcomei.com
 patternperiod.com
 pawns.app
 payoneer.mountmykey.com
-paypal-4389id.icu
 pb.yieldlab.net
 pc.backupsoft.eu
 pc.brunoespiao.com.br
@@ -12385,6 +12338,7 @@ plausible.io
 play-store-3bb64.firebaseio.com
 playintegrity.googleapis.com
 plex.aibora.org
+plotzytv.eu.cc
 pochtarossiy.info
 pokerdom515.fun
 pokerdom773.fun
@@ -12392,7 +12346,6 @@ policiacivilmg.com
 politicalsciencestudent.com
 polygon-c2-relay.com
 polyhub.pro
-pools-wars-standard-fiction.trycloudflare.com
 popsonglist.com
 porsche-recruits.com
 portal.flexispy.com
@@ -12428,6 +12381,7 @@ pressaviation.com
 price-yea-doctors-oxygen.trycloudflare.com
 primelending.mountmykey.com
 primestreamingtv.com
+privatel11ayer.com
 prmtracking.com
 pro.logger.mobi
 process.agent.datadoghq.com
@@ -12551,14 +12505,11 @@ protocol.thetruthspy.com
 proxy-blue.apigw-east.api.dh.comcast.com
 proxy.reptilicus.net
 prozhe.vip
-pruvd.org
 ps97mailer.logger.mobi
 psd.markets
 psy.flise-mesteren.dk
 psznaoehteeh.com
-pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-7cbef238df104d05b99f75e357cec794.r2.dev
-pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub.tappx.com
 publicconsultinggroup.mountmykey.com
 publicismedia.com
@@ -12577,7 +12528,6 @@ pushnotificationads.net
 pushpaganda.com
 pushsubscribe.com
 pushwoosh.com
-pwnc0rd.lol
 pwnforums.st
 px.ads.linkedin.com
 pxi.pub
@@ -12590,7 +12540,6 @@ qakbot-update.com
 qakbot.net
 qbot-c2.net
 qdfzmy.com
-qhzhusu.com
 qrptnfjltch.com
 qs3vpyl0n71uzgwv.s3.ap-northeast-1.amazonaws.com
 quanly24h.net
@@ -12604,7 +12553,6 @@ r.findmykids.org
 r.logrocket.io
 r.lr-ingest.io
 r.marketing.spyic.com
-r2.supbox.net
 raccoonstealer.com
 radarsubmissions.apple.com
 rainbowlodges.com
@@ -12616,7 +12564,6 @@ rapix.cc
 rasef22.com
 ratedbronzecrafts.com
 ravenjs.com
-raw-link-brothers-returned.trycloudflare.com
 raygun.com
 rbsg9jsad.com
 rbtlnk.net
@@ -12691,7 +12638,6 @@ retailmedia.homedepot.com
 returnpro.mountmykey.com
 revealmobile.com
 revenuecat.com
-revorafunds.com
 revvity.mountmykey.com
 rfdty.j3.ink
 rhythmone.com
@@ -12726,7 +12672,6 @@ rp.sharethrough.com
 rrspy.com
 rs.fullstory.com
 rs.rudderstack.com
-rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws
 rtax.criteo.com
 rtb.openx.net
 rtc.ttspy.com
@@ -12776,7 +12721,6 @@ sap4mobile.com
 sapient-flight-837.firebaseio.com
 sardine.ai
 sas.smartadserver.com
-satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid.onion
 saylyapp.org
 sb.scorecardresearch.com
 sc-analytics.appspot.com
@@ -12813,7 +12757,6 @@ sdk.starbolt.io
 sdk.x-mode.io
 sdk.zeotap.com
 sdkhub.com
-sdrystly.com
 search.tb.ask.com
 searchagent.cfd
 searchservice.cfd
@@ -12905,7 +12848,6 @@ shareitwork.com
 sharethere.net
 sharethrough.com
 shc24dl22v.com
-sheikhzayedroads.com
 shengsws.com
 sherathis.com
 shoppingculture.info
@@ -12915,7 +12857,6 @@ sierrapacificmortgage.mountmykey.com
 signalfx.com
 signifyslight.com
 signsafe.xyz
-silent-courier.ru
 silent-shadow-gazelle.bouwtekeningen-den-haag.com
 silverpush.co
 simage2.pubmatic.com
@@ -12928,7 +12869,6 @@ site-improve.net
 sitei-mprove.net
 siteimproveanalytics.com
 siteimproveanalytics.io
-sjaifue.cfd
 skadnetwork.apple.com
 sklstech.com
 sky-borders.com
@@ -13132,7 +13072,6 @@ t.adjust.com
 t.appsflyer.com
 t.mplxtms.com
 t.visx.net
-t2dqni.top
 taaeiuep.com
 taconic.mountmykey.com
 tacticscheap.net
@@ -13296,7 +13235,6 @@ transmitsecurity.com
 transunion.com
 treace.mountmykey.com
 treasuredata.com
-treasurer-dietary-designed-conversation.trycloudflare.com
 triplelift.com
 trk.dtignite.com
 trk.jampp.com
@@ -13329,7 +13267,6 @@ u1.panspy.com
 ua.brunoespiao.com.br
 ua.evaspy.com
 ua.tispy.net
-uadudb5mnnjuro3eetszwl7nr40mqujn.lambda-url.ap-northeast-1.on.aws
 ub.evaspy.com
 uc.evaspy.com
 ucnze366kjlfj36slyyx5kef3i0fokfe.lambda-url.ap-northeast-1.on.aws
@@ -13414,9 +13351,7 @@ vars.hotjar.com
 vcred-lb.club
 velera.mountmykey.com
 velmontriq.net
-veltosentodaxidavopentovarofexotavo.click
 velvetpremier.com
-vendasplanounimed.com.br
 venntel.com
 ventacase.it
 veraset.com
@@ -13465,7 +13400,6 @@ w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com
 wageworks.mountmykey.com
 walkerdunlop.mountmykey.com
 wallet-security-check.net
-wallpaperartisan.co.id
 walmartconnect.com
 wasm.web.mine.tf
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
@@ -13588,8 +13522,6 @@ x1panel.com
 xad.com
 xaeh524vk4253rx27tg4pbok2i0gjbrm.lambda-url.ap-northeast-1.on.aws
 xerispharma.mountmykey.com
-xfinity-voice-message.framer.website
-xfinityupdates.com
 xmode.io
 xmrig.com
 xmyevq.birxpk.com
@@ -13599,7 +13531,6 @@ xnspy.com
 xp.apple.com
 xpcpanel.com
 xtracker.logimeter.com
-xyzandthehomebois.com
 yablochnisok.com
 yandexmetrica.com
 yektenet.com
