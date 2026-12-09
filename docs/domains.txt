@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-09 03:04 UTC
-# Domains: 13505
+# Updated: 2026-12-09 19:44 UTC
+# Domains: 13535
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10024,6 +10024,7 @@
 3okx.cn
 4-dot-all-tracker.appspot.com
 40.fp.us.acr.unruly.co
+4cyte.com.au
 4info.com
 4okx.cn
 51degrees.com
@@ -10211,6 +10212,7 @@ alvogen.mountmykey.com
 amazon-cz.eu
 ambest.mountmykey.com
 ambiguouscommerce.com
+ambinbykiggg.shop
 ameriben.mountmykey.com
 amerihome.mountmykey.com
 amherst.mountmykey.com
@@ -10287,6 +10289,7 @@ anmon.ru
 anmon.su
 anmon1.android-monitor.ru
 anondrop.net
+anthropic-console.com
 antiaginbsgbank.com
 antibotv3.com
 antitheft-88554.firebaseio.com
@@ -10309,6 +10312,7 @@ api-js.mixpanel.com
 api-project-285519687053.firebaseio.com
 api-project-999803017449.firebaseio.com
 api-spotlight-ause2c.smoot.apple.com
+api.aavcareer.ink
 api.activtrak.com
 api.adbrix.io
 api.adsquare.com
@@ -10577,6 +10581,7 @@ asgard-f8c53.firebaseio.com
 ashevilleroofingcontractor.com
 ask.com
 asknapkin.com
+asl2.liguria.it
 aspentech.mountmykey.com
 ass.absolutesoftsystem.in
 asset.bk128.com
@@ -10665,6 +10670,7 @@ bidder.criteo.com
 bidder.sharethrough.com
 bidmachine.io
 bidswitch.net
+bikini-lee-adventure-bedroom.trycloudflare.com
 bilineate.top
 billieca.com
 billing.umobix.com
@@ -10699,6 +10705,7 @@ bluecatswebapistage.apphb.com
 blueconic.com
 blueprism.mountmykey.com
 blurspy.com
+bombaygoldanddiamonds.com
 bombora.com
 bondmuscle.com
 bootstrapcdn.net
@@ -10809,6 +10816,7 @@ cdn2.gracenote.com
 cdnmobile.io
 cdp.mixpanel.com
 cdphp.mountmykey.com
+cduserly.com
 cell-phones-tracker.net
 cell-tracker-green.firebaseio.com
 cell-tracker-updated.firebaseio.com
@@ -10868,6 +10876,7 @@ clientmetrics-pa.googleapis.com
 clientreport.info
 clientsdk.launchdarkly.com
 clocktok.cfd
+cloflare-codes.beer
 closetmeat.com
 cloud-api.sensoro.com
 cloud-nsa.centralus.cloudapp.azure.com
@@ -10876,6 +10885,7 @@ cloud.antibotv3.com
 cloud.teramind.co
 cloud.ttspy.com
 cloudautosolutions.com
+cloudcap.ink
 cloudfilebridge.com
 cloudflare-verify.click
 cloudfunctions.net
@@ -10998,6 +11008,7 @@ cs-repl.com
 cs.cobaltstrike.com
 cslbehring.mountmykey.com
 cuebiq.com
+culpablecommuting.info
 currentware.com
 cushiondrum.com
 customer.io
@@ -11132,6 +11143,7 @@ distractionfar.com
 districtm.ca
 djp.bz
 dkgwpqxvfnr.com
+dl.deployreport.io
 dmatter.mountmykey.com
 dmp.crosswise.com
 dmtracker.com
@@ -11207,6 +11219,7 @@ embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
+employeecapture.com
 emvenio.mountmykey.com
 endpoint-api-v1.com
 engagebaay.app
@@ -11274,6 +11287,7 @@ failproxy.space
 fakeupdate.net
 fallaciousessential.net
 familywall.com
+fang57.com
 fast-mob.com
 fast.appcues.com
 fastlane.rubiconproject.com
@@ -11283,6 +11297,7 @@ fearevolve.com
 featuregates.org
 fedex-jp.com
 feedbackws.apple.com
+feilong365.com
 fileautumncastle.com
 filecedarcanvas.com
 filecedarwallet.online
@@ -11550,6 +11565,7 @@ ih3byxdnpxjarft.onlinewebshop.net
 ikeymonitor.com
 ikeymonitor.fr
 ikm.awsapi.io
+illustror.ink
 im.brunoespiao.com.br
 im.theonespy.com
 image6.pubmatic.com
@@ -11567,6 +11583,7 @@ impetus.mountmykey.com
 in.treasuredata.com
 inappevent.appsflyer.com
 inapps.appsflyersdk.com
+incident-hamilton-transmission-actors.trycloudflare.com
 incognia.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
@@ -11809,6 +11826,7 @@ lolololololpopop.com
 loofns.com
 lorpet.gamer.gd
 lorvexanthar.org
+los-upgrading-gilbert-lone.trycloudflare.com
 lotame.com
 lovelybake.googlecloudservices.com
 loverman.net
@@ -11845,6 +11863,7 @@ magicupdate.cfd
 maglook.eu
 mail.mobistealth.com
 mail.paypay-card.610gm-kaiyun.cyou
+mail.paypay-card.610rp-kaiyun.cyou
 mail.spymasterpro.com
 mangocloudfile.com
 manlivep.org
@@ -11951,6 +11970,7 @@ microsoft365-notification.com
 microsoftrecover.com
 microsoftreset.com
 microtracker-1ca43.firebaseio.com
+mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com
 milecon.eu.pythonanywhere.com
 mindspark.com
 mineiicancry10june2026w2limilims.blogspot.com
@@ -12073,6 +12093,7 @@ mycloud.wisemo.com
 mycloud1.wisemo.com
 mydsp.io
 mydwnd.com
+myguardstep.click
 myipinfo.io
 mylead-tracking.tracknow.info
 myweb3id.io
@@ -12104,6 +12125,7 @@ new.androidlost.com
 new.corelabs.at
 new.corelabs.vg
 newbuesirnesskit.com
+newforlom.click
 newmarket.mountmykey.com
 newrelic.com
 nexs.my
@@ -12357,6 +12379,7 @@ press-f12-continue.com
 pressaviation.com
 price-yea-doctors-oxygen.trycloudflare.com
 prime-factu-11.com
+prime-facture-traitement.com
 primelending.mountmykey.com
 primestreamingtv.com
 privatel11ayer.com
@@ -12737,6 +12760,7 @@ sdkhub.com
 search.tb.ask.com
 searchagent.cfd
 searchservice.cfd
+searchtag.top
 secondclone-2d312.firebaseio.com
 secure.adnxs.com
 securebackuponline.net
@@ -12846,6 +12870,7 @@ sklstech.com
 sky-borders.com
 sl360-7ba65.firebaseio.com
 slotbid.a-mo.net
+smallyu.us.ci
 smartadserver.com
 smartback-12d60.appspot.com
 smartback-12d60.firebaseio.com
@@ -12988,6 +13013,7 @@ sun.win
 sunsetpotential.com
 sunwinhay.com
 superfish.com
+supertosano.com
 supewormgpt84a.mysynology.net
 support.mtoolapp.biz
 support.phoneparental.com
@@ -13114,6 +13140,8 @@ tinyurl.photos
 tinyurl.plus
 tispy.net
 tlx.3lift.com
+tmessages2.firebaseio.com
+tmob-delivery365.pages.dev
 tmsapi.com
 tookps.net
 top.service-host.icu
@@ -13211,6 +13239,7 @@ ttspy.top
 tubeshape.com
 tun-cos-1258344701.file.myqcloud.com
 tungstenautomation.mountmykey.com
+turfchokehold.info
 turn.com
 twitt-live.com
 twosigma.mountmykey.com
@@ -13500,6 +13529,7 @@ zeotap.com
 zequasa.kozow.com
 zhz-binance.com.cn
 zion-telemetry.api.cnn.io
+ziticawamego.fun
 zmodrelay.com
 zqjkx.com
 zsdrt67ki834567.mypressonline.com
