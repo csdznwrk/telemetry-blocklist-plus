@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-12 21:19 UTC
-# Domains: 13684
+# Updated: 2026-12-13 10:55 UTC
+# Domains: 13679
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10011,7 +10011,6 @@
 1ca43.appspot.com
 1topspy.com
 1wtz.com
-2027-dataleaks.at
 2baserec2.guru
 2kky2l5dvu.onlinewebshop.net
 3262d48df5d75e34.shop
@@ -10028,7 +10027,6 @@
 6kvses.com
 77tracking.com
 7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws
-7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion
 83dd4.appspot.com
 84-51.com
 888317.xyz
@@ -10068,6 +10066,7 @@ account.logger.mobi
 account.refog.com
 account.trackerplus.ru
 accounts.wondershare.cn
+accucratetruck.com
 acdn.adnxs.com
 acoustic.com
 acr-us-prd.samsungcloud.tv
@@ -10178,6 +10177,7 @@ aliexpress.mail-verify-center.com
 all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
+allegrolokalne.nebulaoffers.sbs
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10383,6 +10383,7 @@ api.nailproxy.space
 api.narrative.io
 api.near.co
 api.nielseniq.com
+api.nvalt-manager.com
 api.ogymogy.com
 api.onesignal.com
 api.packetstream.io
@@ -10530,19 +10531,13 @@ arkoselabs.com
 armenpress.net
 armenpress.org
 armlur.org
+armorrush.com
 armradio.org
 armtimes.net
 armtimes.org
 armydevice.shop
-artex-1.com
-artex.best
-artex.homes
-artex.lol
-artexchecker.asia
-artexcore1.com
-artexko.com
-artextex1.com
 arvax.xyz
+asajg.com
 asbares.com
 asda.mail-verify-center.com
 asgard-f8c53.firebaseio.com
@@ -10699,7 +10694,6 @@ braze.eu
 breached.st
 breadgroomer.com
 bricsstandarde.com
-bridge-api-production-ykwzd2.laravel.cloud
 brightdata.com
 brightmountainmedia.com
 brilliant-flame-585.firebaseio.com
@@ -11153,6 +11147,7 @@ drivertuner.com
 driverupdate.net
 drivesplash.com
 drivesurge.net
+drivewindows.com
 droimon20.ru
 drpbx-update.net
 druid.mtrtb.com
@@ -11216,7 +11211,6 @@ equifax.com
 erfgvse.eu.cc
 errors.trackjs.com
 estv.mail-verify-center.com
-etruscaia.it
 etsy.mail-verify-center.com
 ett.eulerian.net
 etwjnkga.gamer.gd
@@ -11344,7 +11338,6 @@ fonts-gstatic.net
 footlocker.mail-verify-center.com
 forecastgarden.com
 foreverspy.com
-forticlient-vpn.org
 forum.reptilicus.net
 foursquare.com
 fpjscdn.net
@@ -11638,7 +11631,6 @@ hjazfioe.surf
 hlk.criteo.com
 hm.mail-verify-center.com
 hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws
-hnsdjt.com
 hof0fa9i.onlinewebshop.net
 hogantyading.com
 homearea.googleapis.com
@@ -11715,7 +11707,6 @@ identity.foundation.liveramp.com
 identity.liveramp.com
 identity.mparticle.com
 idevs.co
-idpassgoogle.com
 igexin.com
 ih3byxdnpxjarft.onlinewebshop.net
 ihealthnmnlink.com
@@ -11835,6 +11826,7 @@ js.cookie-sync.xyz
 js.intercom.io
 js.tracookiepixel.xyz
 jsecoin.com
+jssdny.com
 justeat.mail-verify-center.com
 juyuankj99.com
 kadam.net
@@ -11890,7 +11882,6 @@ kruxdigital.com
 kucoin.mail-verify-center.com
 kupony-rohlik.cz
 kuuvv.com
-kuvvaitsecure.com
 kvshdi.birxpk.com
 kyc-holdings.com
 kypler.com
@@ -11955,6 +11946,7 @@ llink.link
 lloyds.mail-verify-center.com
 lmitchseelllaw.com
 lnternacionalhome.online
+loanfairfield.com
 localauthoritymethod.com
 localytics.com
 locationdata.ai
@@ -12024,6 +12016,8 @@ mail.mobistealth.com
 mail.paypay-card.610gm-kaiyun.cyou
 mail.paypay-card.610rp-kaiyun.cyou
 mail.spymasterpro.com
+mailgoogle.app
+malwrhunterteamvisualcreates3.s3.us-east-1.amazonaws.com
 mangocloudfile.com
 manulfie.click
 marketing.transunion.com
@@ -12199,7 +12193,6 @@ mtoolapp.net
 mtpak.acoustic.com
 mtracker.fortess.net
 mtrtb.com
-mu.tl1ic.shop
 mufg.mail-verify-center.com
 multiroblox.cc
 mushroompalm.com
@@ -12373,6 +12366,7 @@ optout.uidapi.com
 optus.mail-verify-center.com
 orangesmartfile.com
 orders-amazon-com.advancedfences.com
+orientethanol.com
 orthb.adtelligent.com
 orthb.pulsepoint.com
 osesgy-unmissions.org
@@ -12466,6 +12460,7 @@ pingspacespot.com
 pipe.thd.cc
 piwiks.com
 pixel.eyeota.com
+pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws
 placed.com
 plasticbells.com
 platc-tester.com
@@ -12747,6 +12742,7 @@ retailmedia.homedepot.com
 revealmobile.com
 revenuecat.com
 revenueie.mail-verify-center.com
+rewardsrebtelpoint.com
 rheinmetall-automotive.screenconnect.com
 rhythmone.com
 richpush.co
@@ -12754,7 +12750,6 @@ rkm-20260817-3684.zip
 rkm-20261202-5700.zip
 rl.dc.rubiconproject.com
 rlcdn.com
-rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws
 rmkindfsurance.com
 rncdn1.com
 rockalab.com
@@ -12977,7 +12972,6 @@ shortlinkcut.link
 shwab-insured.agstoreindia.com
 signalfx.com
 signifyslight.com
-signsafe.xyz
 sii.mail-verify-center.com
 silverpush.co
 simage2.pubmatic.com
@@ -13131,7 +13125,6 @@ strapi.spyphone.cc
 strapi.spyx.com
 stream.launchdarkly.com
 strineofpeacec.com
-stroke120.com
 studio11-7e288.firebaseio.com
 stupendoussleet.com
 stupendoussnow.com
@@ -13432,6 +13425,7 @@ update-browser-now.com
 update-service-7e59f.firebaseio.com
 update.dealply.com
 updatebrowser.net
+upensx.com
 upload.weiguanai.cn
 uq.evaspy.com
 ur.brunoespiao.com.br
@@ -13463,6 +13457,7 @@ uu03webzoom.us
 uxcam.com
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
 validate.appsflyersdk.com
+valmet.com
 vanguard.mail-verify-center.com
 varenie.live
 vars.hotjar.com
@@ -13505,6 +13500,7 @@ virtualfasditagent.com
 virtualsheetmusic.com
 visit.tealiumiq.com
 visitortrack.net
+visualcreates3.s3.us-east-1.amazonaws.com
 vizio.com
 vkur.se
 vkur1.se
@@ -13512,7 +13508,6 @@ volasim.com
 vpn-magren.digital
 vscode-extension-update.net
 vys.me
-w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com
 waitrose.mail-verify-center.com
 wallet-security-check.net
 walmartca.mail-verify-center.com
