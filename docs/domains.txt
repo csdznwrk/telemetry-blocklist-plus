@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-13 10:55 UTC
-# Domains: 13679
+# Updated: 2026-12-14 02:58 UTC
+# Domains: 13663
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10098,7 +10098,6 @@ admin.flexispy.com
 admin.mtrtb.com
 admins-booking.vercel.app
 ador.n3ws.net
-adorefashionaccessories.com
 ads-game-187f4.firebaseapp.com
 ads-impressions.com
 ads-monitor.xyz
@@ -10136,7 +10135,6 @@ advertracker.com
 adx.opera.com
 adx.petal-ads.com
 aeat.mail-verify-center.com
-aeon.dawtwlb.cn
 affiliatetracking.com
 affiliatetracking.net
 afftracking.justanswer.com
@@ -10152,12 +10150,15 @@ agent.teramind.co
 agent.timedoctor.com
 agent.veriato.com
 agoda.mail-verify-center.com
+ai-girlfriends.lat
+ai-girlfriends.sbs
 ai-nexora.sbs
 aiprofitsystem.sbs
 aipythondevs.com
 airbnb.mail-verify-center.com
 airbrake.io
 airbridge.io
+airc.cn
 airfrance.mail-verify-center.com
 airship.com
 aistylesdvagent.com
@@ -10188,6 +10189,8 @@ alphonso.tv
 alter757.info
 altzserberin.info
 amazon-cz.eu
+amazon-promo.one
+ambcrypto.com
 ambiguouscommerce.com
 ambinbykiggg.shop
 americanair.mail-verify-center.com
@@ -10255,7 +10258,6 @@ androidapk.biz
 androidlost.appspot.com
 androidlost.com
 androidlost.firebaseio.com
-aniv.dlnnbbz.cn
 anlytic-js-cloud.beer
 anmon.android-monitor.ru
 anmon.name
@@ -10545,8 +10547,10 @@ ashevilleroofingcontractor.com
 ask.com
 asknapkin.com
 asos.mail-verify-center.com
+asrqd.com
 ass.absolutesoftsystem.in
 asset.bk128.com
+assetmaplewood.com
 assoc-amazon.com
 assurance-career-coordinated-cohen.trycloudflare.com
 aswpush.com
@@ -10608,6 +10612,7 @@ bbva.mail-verify-center.com
 bbvaar.mail-verify-center.com
 bbvaes.mail-verify-center.com
 bcp.crwdcntrl.net
+bcznp.com
 bd-mainserver.herokuapp.com
 bd.api.iqiyi.com
 beachvibesnow.com
@@ -10651,6 +10656,7 @@ bit-ly.site
 bit2me.mail-verify-center.com
 bitcoinmagazinepolicy.com
 bitfinex.mail-verify-center.com
+bitfliyer.digital
 bitflyer.mail-verify-center.com
 bitget.mail-verify-center.com
 bithumb.mail-verify-center.com
@@ -10665,12 +10671,12 @@ bitstamp.mail-verify-center.com
 bizarreclassify.com
 bk128.com
 blacklivesmatters.info
+bleakmidnight.com
 blockc2.io
 blockchain.mail-verify-center.com
 blockroster.net
 blog.ikeymonitor.com
 bloomingdales.mail-verify-center.com
-bloxshade.vip
 bluecatswebapistage.apphb.com
 blueconic.com
 bluewallet.mail-verify-center.com
@@ -10750,6 +10756,7 @@ canadiantire.mail-verify-center.com
 capitalone.mail-verify-center.com
 carboniferous.top
 card.zzshu.pro
+cardapioweb.com
 cartoondrop.net
 casalemedia.com
 castle.io
@@ -10807,7 +10814,6 @@ check02id.com
 checkmyimp.com
 chickenstrawberry.com
 chidianfan.si
-china11.eyy2026.cn
 chinatax.mail-verify-center.com
 choclatey.org
 chondritic.top
@@ -11021,6 +11027,7 @@ danske.mail-verify-center.com
 darkforums.ru
 darty.mail-verify-center.com
 dasdasdikasjdas.click
+dashboard.gsresponder.live
 data-api.phonedata.me
 data-api.spyzie.com
 data-webwatcherdata-alb-1451089636.us-west-2.elb.amazonaws.com
@@ -11126,10 +11133,8 @@ dmw.cc
 dnb.mail-verify-center.com
 dnetk.com
 dobeqnesmot.cc
-docbolotov.ru
 docs-drive-share.cfd
 docs-drive-view.cfd
-docsend.biz
 documentmanagement.marinagriffin.co.uk
 documentmanagement.se-grp.net
 dollar.mail-verify-center.com
@@ -11188,6 +11193,7 @@ einformatiks.com
 elcore-api.azurewebsites.net
 elcorteingles.mail-verify-center.com
 electric-prime.com
+elgonwilzliams.com
 elifluousscintillam.com
 em.awsapi.io
 emailpaseoquilin.cl
@@ -11210,6 +11216,7 @@ epsilonpersonalizedmedia.com
 equifax.com
 erfgvse.eu.cc
 errors.trackjs.com
+ertyhj.com
 estv.mail-verify-center.com
 etsy.mail-verify-center.com
 ett.eulerian.net
@@ -11241,6 +11248,7 @@ exapi-apac.rubiconproject.com
 exapi-eu.rubiconproject.com
 exapi-us-east.rubiconproject.com
 exapi-us-west.rubiconproject.com
+exauxtv.eu.cc
 exchange-distrubution.danadexam.ir
 exhibitexpanse.com
 exodus.mail-verify-center.com
@@ -11249,7 +11257,6 @@ extremetracking.com
 eyeota.com
 eyezy.com
 eyezyapp.thd.cc
-eyy2026.cn
 ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd.onion
 f.appjiagu.com
 faceb00k-live.com
@@ -11265,7 +11272,6 @@ fbcdnads.live
 fbr.mail-verify-center.com
 fearevolve.com
 featuregates.org
-fedex-jp.com
 fedex.mail-verify-center.com
 feedbackws.apple.com
 feilong365.com
@@ -11311,13 +11317,13 @@ firebaseinstallations.googleapis.com
 firebaselogging-pa.googleapis.com
 firebaseremoteconfig.googleapis.com
 fireworkanalytics.com
+flair-airlines.com
 flexible-networks.com
 flexibleelevator.com
 flexispy.com
 flibbertigibbet.top
 flipkart.mail-verify-center.com
 flippingscriptelaine.xyz
-florabrocuisine.com
 flower.snoopza.com
 flowwpipe.com
 fls.amazon.com
@@ -11331,6 +11337,7 @@ flushdata4.hellospy.com
 flushdata5.hellospy.com
 flushdbd.maxxspy.com
 flybuys.mail-verify-center.com
+flyflair.com
 foamdirection.com
 fogdatascience.com
 fonemonitor.vip
@@ -11345,6 +11352,7 @@ fptls.com
 fra.saasgw.appdynamics.com
 france-24.news
 freemobilespy.net
+freescanonline.com
 freespyapp.com
 freewheel.tv
 freshgardenhours.live
@@ -11362,7 +11370,6 @@ gateway-ink.amazon.com
 gcdsdk.appsflyer.com
 gdnkdl.eu.cc
 gdt.mail-verify-center.com
-gearstechlow.blob.core.windows.net
 gelora.org
 gemini.mail-verify-center.com
 genderconference.org
@@ -11371,7 +11378,6 @@ get.snoopza.com
 getfeedback.com
 getmspy.net
 getmycleanpc.com
-getnewdomains.shop
 getsentry.com
 getspylix.io
 gewl6qnbql597.s3.ap-northeast-1.amazonaws.com
@@ -11580,9 +11586,9 @@ gmslb.net
 go.urbanairship.com
 goatsandals.com
 goibibo.mail-verify-center.com
+goldsolana.shop
 golfconcert.com
 google-analytics.com
-google.nextstepweb.org
 googleanalytics.com
 googletagmanager.com
 googletagservices.com
@@ -11598,7 +11604,6 @@ grid-push.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
-gskill.cfd
 gthost.com
 guestspy.com
 guitarcalculate.com
@@ -11786,6 +11791,7 @@ inv.logger.mobi
 inv2026121010651.zip
 ioi.life
 ios-gw.spynger.net
+iosusclient.icu
 iovation.com
 iovation.mpsnare.com
 ip-api.gracenote.com
@@ -11818,7 +11824,6 @@ jobmarcher.com
 johnlewis.mail-verify-center.com
 johnshopkin.net
 journeyjest.net
-jpolskn.top
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11839,21 +11844,17 @@ kenoratravels.com
 keplr.mail-verify-center.com
 key-logger-90fff.firebaseio.com
 keyadapter.com
-keyauth.win
 keybank.mail-verify-center.com
 keylogger-pro-us.imonitorsoft.com
 keylogger-software-org.imonitorsoft.com
 kf5wyd35.onlinewebshop.net
-kfqtmr.com
 kickidler.com
 kidlogger.net
 kidone.xyz
-kidscollage128.live
 kidsguard-6c6a9.firebaseio.com
 kidsguard.com
 kidsguard.pro
 kidsshield.net
-kiingxross.com
 kilkiksdeda.com
 killi.io
 kinesis.us-east-1.amazonaws.com
@@ -11868,6 +11869,7 @@ kmart.mail-verify-center.com
 kmweiquan.com
 knal2wa.com
 kochava.com
+kodaimatsuda.com
 kohls.mail-verify-center.com
 kokum.ru
 komodia.com
@@ -11914,7 +11916,6 @@ lessonhandle.com
 letmespy.com
 lever-analytics.com
 lg.conviva.com
-lhttps-www--roblox.com
 library-update.com
 lichun168.com
 lifecircle-223805.firebaseio.com
@@ -11945,6 +11946,7 @@ lkqd.net
 llink.link
 lloyds.mail-verify-center.com
 lmitchseelllaw.com
+lnpoct.ba9kgc.icu
 lnternacionalhome.online
 loanfairfield.com
 localauthoritymethod.com
@@ -11991,9 +11993,9 @@ lumma5b6r.com
 lummac2.com
 lummastealer.com
 lunexx.live
+luxurygoodweb.com
 lvl99.store
 lwaeh-iteham-alasra.com
-lyhdyzj.com
 lytics.com
 m-media.thd.cc
 m.a-spy.com
@@ -12120,7 +12122,6 @@ mflx.biz
 mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
-mgmagaji.com
 mi.thd.cc
 miao.wondershare.cn
 microtracker-1ca43.firebaseio.com
@@ -12135,7 +12136,6 @@ ministryofsound2026.digital
 minspy.com
 minstagram.net
 mintrack.vip
-mirkendell.cfd
 mixpanel.com
 mizuho.mail-verify-center.com
 mlite-app.livekit.cloud
@@ -12174,7 +12174,6 @@ moyanpro.com
 mparticle.com
 mpktyugka.it.com
 mpmetrics.kochava.com
-mpmjs.com
 mpsnare.com
 mpsnare.iesnare.com
 mrec24.com
@@ -12194,9 +12193,9 @@ mtpak.acoustic.com
 mtracker.fortess.net
 mtrtb.com
 mufg.mail-verify-center.com
-multiroblox.cc
 mushroompalm.com
 mushub.cfd
+musordrop.bar
 muun.mail-verify-center.com
 mxspy.com
 my-spy-a9c92.firebaseio.com
@@ -12234,6 +12233,7 @@ mydwnd.com
 myetherwallet.mail-verify-center.com
 mygov.mail-verify-center.com
 myguardstep.click
+myhentaicomics.com
 myipinfo.io
 mylead-tracking.tracknow.info
 myntra.mail-verify-center.com
@@ -12283,7 +12283,6 @@ nike.mail-verify-center.com
 ninjatech.io
 nishpay-help.freehosting.dev
 nitlebuf.com
-njfrnjnruf.top
 nmtracking.netflix.com
 noas.adtimizer.co
 noas.impchkdsp.com
@@ -12292,6 +12291,7 @@ noas.powerium.net
 noas.trakking.co
 noc-service-streamer.com
 node-api.theonespy.com
+node.elloryai.com
 node1.theonespy.com
 node2.theonespy.com
 node3.theonespy.com
@@ -12334,13 +12334,11 @@ office.hw.cab
 oficiospolicia.com
 ogymoggy.firebaseio.com
 ojnfndv.com
-ojo7nnjskoaamfqvhv5lsffc5m0vbteg.lambda-url.ap-northeast-1.on.aws
 okobot-update.com
 okobot.net
 okx.mail-verify-center.com
 ollama-ko.com
 olurdaolurdediler.shop
-omnirbx.cc
 onclick.io
 onclicka.com
 onegeekworld.com
@@ -12403,7 +12401,6 @@ panspy.me
 paofu.one
 parkourbus.com
 patternperiod.com
-pattwhitney.com
 pawns.app
 paypal.mail-verify-center.com
 pb.yieldlab.net
@@ -12469,7 +12466,6 @@ platform.lkqd.net
 plausible.io
 play-store-3bb64.firebaseio.com
 playintegrity.googleapis.com
-plotzytv.eu.cc
 pnc.mail-verify-center.com
 pochtarossiy.info
 policiacivilmg.com
@@ -12509,7 +12505,7 @@ press-f12-continue.com
 pressaviation.com
 prime-factu-11.com
 prime-facture-traitement.com
-privatel11ayer.com
+prime-restitution.com
 prmtracking.com
 pro.logger.mobi
 process.agent.datadoghq.com
@@ -12626,6 +12622,7 @@ protocol.ispyoo.com
 protocol.mxspy.com
 protocol.systemserviceprovider.com
 protocol.thetruthspy.com
+protrack.neeco.com
 proxy-blue.apigw-east.api.dh.comcast.com
 proxy.reptilicus.net
 prozhe.vip
@@ -12655,6 +12652,7 @@ pushwoosh.com
 px.ads.linkedin.com
 pxi.pub
 pxl-mailtracker.com
+python.zip
 q12z.net
 q95294fs.beget.tech
 qa-analytics.com
@@ -12666,7 +12664,6 @@ qantas.mail-verify-center.com
 qatar.mail-verify-center.com
 qaveldgainatm.biz
 qbot-c2.net
-quanbiwang.com
 quanly24h.net
 quantcount.com
 quantserve.com
@@ -12689,12 +12686,9 @@ rapid.thomsonreuters.com
 rapidfilevault4.sbs
 rasef22.com
 rat.cloudbridgeworks.com
-ratedbronzecrafts.com
 ravenjs.com
 raygun.com
 rbtlnk.net
-rbxmulti.app
-rbxnity.com
 rc-api.lifecircle.app
 rcomlogin.com
 rdth.mail-verify-center.com
@@ -12750,14 +12744,12 @@ rkm-20260817-3684.zip
 rkm-20261202-5700.zip
 rl.dc.rubiconproject.com
 rlcdn.com
-rmkindfsurance.com
 rncdn1.com
 rockalab.com
 roku.conviva.com
 rollbar.com
 rollstrech.com
 romancedrum.com
-romulti.app
 roots.mail-verify-center.com
 roundel.com
 royalmail.mail-verify-center.com
@@ -12788,6 +12780,7 @@ rum.browser-intake-datadoghq.com
 runaki-support.appspot.com
 rustadmin.czh-productions.site
 ryanair.mail-verify-center.com
+ryboahaima.com
 ryfotukhjiohfhgkfg.xyz
 s.adx.opera.com
 s.amazon-adsystem.com
@@ -13408,7 +13401,6 @@ un-asia.co
 un.evaspy.com
 unacast.com
 unagi.amazon.com
-undoc.sbs
 unicredit.mail-verify-center.com
 unidentifiedanalytics.web.app
 unifiedcollector.pyze.com
@@ -13644,12 +13636,10 @@ xpcpanel.com
 xtracker.logimeter.com
 xycmd.com
 xyj121.com
-y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion
 y91edu.com
 yablochnisok.com
 yandexmetrica.com
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws
-ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion
 yektenet.com
 yeni-safak.com
 yfcnamcdu.com
@@ -13657,16 +13647,13 @@ yieldmo.com
 ymetrica1.com
 youtubecard.com
 youtubee.life
-yozlzngp2et4.lv117wvkvj8ix.workers.dev
 yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws
 yuhbvfd.eu.cc
-yzgszx.com
 z-na.amazon-adsystem.com
 zabbxsoftware.com
 zalando.mail-verify-center.com
 zantracker.com
 zara.mail-verify-center.com
-zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion
 zcombinator.co
 zdalnakontrola.pl
 zdazs.com
@@ -13675,9 +13662,6 @@ zeotap.com
 zerion.mail-verify-center.com
 zion-telemetry.api.cnn.io
 ziticawamego.fun
-zqjkx.com
 zsxocjarsate.com
-zycryth.ahxyxc.asia
-zyiac.cc
 zzdswm.com
 zzshu.cc
