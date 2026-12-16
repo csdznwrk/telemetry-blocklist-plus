@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-16 10:39 UTC
-# Domains: 13562
+# Updated: 2026-12-16 20:37 UTC
+# Domains: 13600
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10076,6 +10076,7 @@ acr.unruly.co
 action.metaffiliation.com
 actioniq.com
 activtrak.com
+acwapower.com
 ad.ad-stir.com
 ad.centrum.cz
 ad.crwdcntrl.net
@@ -10126,6 +10127,7 @@ adv45.volasim.com
 adv50.volasim.com
 advan.us
 advanresearch.com
+advantech.com
 advertising.cvs.com
 advertising.kroger.com
 advertising.walgreens.com
@@ -10163,6 +10165,7 @@ airship.com
 aistylesdvagent.com
 ajuda.spylive360.com
 akedo.gg
+akingump.secureappsettings.com
 alarum.com
 alarum.io
 albertsonsmediagroup.com
@@ -10180,6 +10183,7 @@ all-tracker.firebaseio.com
 allegro.kfkfkfk.sbs
 allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
+allegrolokalnie.o98041.sbs
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10470,6 +10474,7 @@ apk04.spytoapp.com
 apk7.biz
 apm.elastic.co
 apm.instana.io
+apollo.legal-setup.com
 apollospy.com
 app-analytics-v2.snapchat.com
 app-analytics.snapchat.com
@@ -10580,6 +10585,7 @@ avciemlak.net
 awamisolution.com
 awsapi.io
 axe-net.com
+axinn.secureappsettings.com
 azurenetfiles.net
 azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion
 b.000445.com
@@ -10594,6 +10600,8 @@ back.brunoespiao.com.br
 backup-a71f4.firebaseio.com
 backxercise.com
 bad-shop.net
+bahri.sa
+baincapital.legal-setup.com
 bam-cell.nr-data.net
 bam.nr-data.net
 bananafastfile.com
@@ -10649,6 +10657,7 @@ bincdi.6kvses.com
 bincdi.birxpk.com
 bingx.mail-verify-center.com
 biocatch.com
+biolab.jo
 birchhillsresort.com
 birxpk.com
 biryanispeciald.com
@@ -10670,7 +10679,9 @@ bitso.mail-verify-center.com
 bitstamp.mail-verify-center.com
 bizarreclassify.com
 bk128.com
+bki-soft.com
 blacklivesmatters.info
+blackstone.legal-setup.com
 bleakmidnight.com
 bllunstore.shop
 blockc2.io
@@ -10722,9 +10733,11 @@ bt.myweb3id.io
 bt.platc-tester.com
 btmob.net
 bugsnag.com
+buhdoc.com
 bukalapak.mail-verify-center.com
 bullinsurancea.com
 buywineonlinecanada.ca
+bx.legal-setup.com
 bybit.mail-verify-center.com
 bypassbirch.com
 bypasscalculate.com
@@ -10758,6 +10771,7 @@ cancel-renew-sub.com
 capitalone.mail-verify-center.com
 carboniferous.top
 cardapioweb.com
+carltonfields.secureappsettings.com
 cartoondrop.net
 casalemedia.com
 casdqadca.ccwu.cc
@@ -10974,6 +10988,7 @@ crashlog-upload.com
 crashlytics.com
 crashlyticsreports-pa.googleapis.com
 crashreporter-update.com
+cravath.secureappsettings.com
 creditagricole.mail-verify-center.com
 creditsuisse.mail-verify-center.com
 cropcritique.com
@@ -11028,6 +11043,7 @@ daili.n3ws.net
 damageconsider.com
 damoov.com
 danske.mail-verify-center.com
+darkforums.ru
 darty.mail-verify-center.com
 dasdasdikasjdas.click
 dashboard.gsresponder.live
@@ -11286,6 +11302,7 @@ fast.appcues.com
 fastlane.rubiconproject.com
 fbcdnads.live
 fbr.mail-verify-center.com
+fbtgibbons.secureappsettings.com
 fearevolve.com
 featuregates.org
 fedex.mail-verify-center.com
@@ -11355,6 +11372,7 @@ flyflair.com
 fnz.de
 foamdirection.com
 fogdatascience.com
+foley.secureappsettings.com
 fonemonitor.vip
 fonts-gstatic.net
 footlocker.mail-verify-center.com
@@ -11409,6 +11427,7 @@ getsentry.com
 getspylix.io
 gewl6qnbql597.s3.ap-northeast-1.amazonaws.com
 ginuary.com
+githubsecure.com
 glassbox.com
 glassworm-update.com
 glassworm.net
@@ -11450,6 +11469,7 @@ gxyrvmd.cfd
 h.appjiagu.com
 h.audigent.com
 h.online-metrix.net
+h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com
 habu.com
 hadronid.net
 hana.mail-verify-center.com
@@ -11755,6 +11775,7 @@ leafconfuse.net
 leanplum.com
 ledger.mail-verify-center.com
 ledgerlivehelpdesk.com
+legal-setup.com
 lemonfilewave.com
 lenovo-setup.tk
 lessonhandle.com
@@ -11773,6 +11794,7 @@ linkedin-jobs.com
 linkedin-verificatio-oknf.bolt.host
 linkedinns.net
 linkmob.org
+links.githubsecure.com
 links.iterable.com
 linkt.mail-verify-center.com
 linuxpenguinst.com
@@ -11936,6 +11958,7 @@ mediasncr.com
 mediation.adnxs.com
 medibank.mail-verify-center.com
 medica-tradefair.co
+medvyplaty.com
 megabizarro.net
 megapush.com
 mentaorb.com
@@ -12031,6 +12054,7 @@ monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
 monzo.mail-verify-center.com
+morganlewis.legal-setup.com
 morganstanley.mail-verify-center.com
 morrisons.mail-verify-center.com
 motorolasolutions.com
@@ -12041,6 +12065,7 @@ mpmetrics.kochava.com
 mpsnare.com
 mpsnare.iesnare.com
 mrec24.com
+mrmoney-docs.com
 mrswd.wo87sf.com
 msafe.xyz
 mscloud.cfd
@@ -12205,6 +12230,7 @@ oficiospolicia.com
 ogymoggy.firebaseio.com
 okobot-update.com
 okobot.net
+okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
 okta-otp.com
 okx.mail-verify-center.com
 ollama-ko.com
@@ -12276,8 +12302,10 @@ parkourbus.com
 passkey-enroll.com
 passkeycare.com
 patternperiod.com
+paulhastings.secureappsettings.com
 pawns.app
 pay.hub.la
+payfort.com
 paypal.mail-verify-center.com
 pb.yieldlab.net
 pc.backupsoft.eu
@@ -12298,6 +12326,7 @@ peer2profit.com
 peercon.org
 pendo.io
 penlink.com
+pennmutual.secureappsettings.com
 penslice.com
 peoplecloud.epsilon.com
 pepperdominate.com
@@ -12503,6 +12532,7 @@ prozhe.vip
 ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
+pt-relay.himatinoorcikiw.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 pub-0f00789f1c724b34be97398aa1db8e64.r2.dev
 pub.tappx.com
@@ -12541,6 +12571,7 @@ qatar.mail-verify-center.com
 qaveldgainatm.biz
 qbot-c2.net
 qd.scriptcachehub.com
+qdyzkj.com
 qomirel.shop
 quanly24h.net
 quantcount.com
@@ -12643,6 +12674,7 @@ rp.dedrone.com.ua
 rp.labrador.ua
 rp.liquidblue.com.ua
 rp.sharethrough.com
+rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws
 rrspy.com
 rs.fullstory.com
 rs.rudderstack.com
@@ -12692,6 +12724,7 @@ sagawa-expg6b.club
 sagawa-expigl.club
 sagawa-expiin.club
 sagawa-expntc.club
+salarisanatate.com
 salmonpride.net
 salvador.ba.gov.br
 samba.tv
@@ -12757,6 +12790,7 @@ sears.mail-verify-center.com
 seb.mail-verify-center.com
 secondclone-2d312.firebaseio.com
 secure.adnxs.com
+secureappsettings.com
 securebackuponline.net
 securemetrics.apple.com
 securemetrics.apple.com.cn
@@ -12848,6 +12882,8 @@ shinhan.mail-verify-center.com
 shopee.mail-verify-center.com
 shopify.mail-verify-center.com
 shortlinkcut.link
+shumaker.secureappsettings.com
+sidley.secureappsettings.com
 signalfx.com
 signifyslight.com
 sii.mail-verify-center.com
@@ -13028,6 +13064,7 @@ surveygizmobeacon.s3.amazonaws.com
 surveymonkey.com
 surveys.medallia.com
 svlogin.asia
+swatantradisha.com
 swrve.com
 swscan.apple.com
 syd.saasgw.appdynamics.com
@@ -13344,6 +13381,7 @@ uu01webzoom.us
 uu03webzoom.us
 uxcam.com
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
+vale.com
 validate.appsflyersdk.com
 valmet.com
 vamosplas.skin
