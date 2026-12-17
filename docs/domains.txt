@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-17 03:58 UTC
-# Domains: 13533
+# Updated: 2026-12-17 12:07 UTC
+# Domains: 13555
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10164,6 +10164,7 @@ alarum.com
 alarum.io
 albertsonsmediagroup.com
 alby.mail-verify-center.com
+aldogroup.com
 alert.bk128.com
 alert.xiz4me.com
 alex.a2z.com
@@ -10323,6 +10324,7 @@ api.datashim.com
 api.delighted.com
 api.desktime.com
 api.deviceatlas.com
+api.e-tax-nta-go.live
 api.embrace.io
 api.eu.amplitude.com
 api.eu.getblueshift.com
@@ -10519,6 +10521,7 @@ aps18file.securebackuponline.net
 aps2.spyhuman.com
 aps22.spyhuman.com
 aqaf.net
+aqexypartg4ce3t9.s3.ap-northeast-3.amazonaws.com
 archer.westeurope.cloudapp.azure.com
 archives-prime.com
 argos.mail-verify-center.com
@@ -10831,6 +10834,7 @@ circana.com
 cisco-appdynamics.com
 citecivilization.com
 citizens.mail-verify-center.com
+citrusfor.icu
 claudecodedoc.squarespace.com
 cleanmymacos.org
 clear.thomsonreuters.com
@@ -10945,6 +10949,7 @@ core.mqtt.iot-prod.xfinity.com
 core.uidapi.com
 coremetrics.com
 corn-cob.com
+corporate.ford.com
 cortana.cloud
 cortanaupdates.com
 costco.mail-verify-center.com
@@ -10990,11 +10995,13 @@ cushiondrum.com
 customer.io
 cuturl.app
 cuturl.space
+cvshealth.com
 cvspharmacy.com
 cyberdriftmatrix8.cyou
 cyberdriftmatrix9.cyou
 cyberprotector.online
 cyprusnet.tk
+czccwj.com
 d-app-apk.com
 d.amazon-adsystem.com
 d.appjiagu.com
@@ -11013,6 +11020,7 @@ d1gslyvqtipqvi.cloudfront.net
 d1x4e580sn23dn.cloudfront.net
 d23625plpxg1yn.cloudfront.net
 d24lo6rmha82nf.cloudfront.net
+d2ce2gk9c44c73fcuo6g.onrender.com
 d2epnp0vokbtl7.cloudfront.net
 d2f4zpg1mgzwov.cloudfront.net
 d2nipadu1fr4ne.cloudfront.net
@@ -11107,6 +11115,7 @@ devotionbelief.com
 dfwioeiofwr.info
 dgfip.mail-verify-center.com
 dgjunlin.com
+dhfnsedd.eu.cc
 dhl.mail-verify-center.com
 diablo-net.top
 diablon.xyz
@@ -11431,12 +11440,14 @@ gravy.ai
 gravyanalytics.com
 grayhornet.com
 grid-push.com
+grifols.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
 guestspy.com
 guitarcalculate.com
 gum.criteo.com
+guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl
 gw.api.dh.comcast.com
 gxyrvmd.cfd
 h.appjiagu.com
@@ -11465,6 +11476,7 @@ herokuapp.appodeal.com
 hesenexinvest.com
 hetq.org
 highstermobi.com
+highview-partners.com
 hilocake.info
 hippocratic.top
 hivinest.online
@@ -11662,6 +11674,7 @@ journeyjest.net
 jp.mocwyl.com
 jp.ntago-jp.cyou
 jpjp.gwingspassaic.com
+jqchinatea.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11716,6 +11729,8 @@ krogerads.com
 krux.com
 kruxdigital.com
 kucoin.mail-verify-center.com
+kuhl.bigbullmarketing.com
+kuhl.com
 kupony-rohlik.cz
 kuuvv.com
 kvshdi.birxpk.com
@@ -12111,6 +12126,7 @@ nec-reforms-cottage-norman.trycloudflare.com
 neihite.cc
 nelsonmullins.com
 nemospy.com
+neodumpsters.sfo3.digitaloceanspaces.com
 neswnsssn.click
 net-echo.com
 netbank.mail-verify-center.com
@@ -12121,6 +12137,7 @@ netspy-7b8ec.firebaseio.com
 new-zone.club
 new.androidlost.com
 newbuesirnesskit.com
+newimaceformen.com
 newrelic.com
 nexs.my
 nexsnield.com
@@ -12362,6 +12379,7 @@ press-f12-continue.com
 pressaviation.com
 preventivecompass.com
 prime-restitution.com
+prims-facturations.com
 prmtracking.com
 pro.logger.mobi
 process.agent.datadoghq.com
@@ -12530,6 +12548,7 @@ quantummetric.com
 querylight.net
 qwqerrqwr2145qw.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws
+qzmxui.com
 r.findmykids.org
 r.logrocket.io
 r.lr-ingest.io
@@ -12592,6 +12611,7 @@ reproxy.net
 reptilicus.net
 requestfundwin.xyz
 res.adx.opera.com
+resourcer.club
 retailmedia.homedepot.com
 revealmobile.com
 revenuecat.com
@@ -13036,6 +13056,7 @@ sync.lijit.com
 sync.tapad.com
 sync.xiz4me.com
 syncdatavault.com
+syncm.eu.cc
 synctds.com
 system-reporter.app
 szd-psi.vercel.app
@@ -13258,6 +13279,7 @@ ui.evaspy.com
 uid2.prebid.org
 uj.evaspy.com
 uk.evaspy.com
+ukrineis.great-site.net
 ukropter-rebolatory-ua.site
 ul.evaspy.com
 ulta.mail-verify-center.com
