@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-18 17:08 UTC
-# Domains: 13319
+# Updated: 2026-12-18 21:26 UTC
+# Domains: 13323
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10149,6 +10149,7 @@ ai-girlfriends.lat
 ai-girlfriends.sbs
 ai-nexora.sbs
 ai.lofy.cloud
+aidkit.org
 aipythondevs.com
 airbrake.io
 airbridge.io
@@ -11389,6 +11390,7 @@ homearea.googleapis.com
 homelygrill.com
 honeybadger.io
 honeygain.com
+honolulu.gov
 hornetax-go-kr.wuaze.com
 hostilefauna.com
 hotjar.com
@@ -12923,6 +12925,7 @@ theodoi24h.com
 thetruth-db94a.firebaseio.com
 thetruthspy.com
 thiefguardbd.com
+thiverval-grignon.com
 threatmetrix.com
 thriddata.com
 tidalscreen.com
@@ -13314,6 +13317,7 @@ zcombinator.co
 zdalnakontrola.pl
 zendrive.com
 zeotap.com
+zh.ch
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
 zoorm-lives.info
