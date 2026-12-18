@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-18 11:48 UTC
-# Domains: 13312
+# Updated: 2026-12-18 17:08 UTC
+# Domains: 13319
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10239,7 +10239,6 @@ analytics.trackview.net
 analytics.wyze.com
 analytics.xelondigital.com
 analytics.yahoo.com
-analyticsapi.happypancake.net
 and.info-taxi.info
 andmon.name
 android-api.umobix.com
@@ -10542,6 +10541,7 @@ assetmaplewood.com
 assoc-amazon.com
 aswpush.com
 asyncrat.com
+atacar.sh
 atatus.com
 atomicstealer.com
 ats.rlcdn.com
@@ -10690,6 +10690,7 @@ byte-buff.com
 c-phone.ru
 c.amazon-adsystem.com
 c.appjiagu.com
+c05.45-39-198-18.sslip.io
 c0cc.cc
 c1.panspy.com
 c2.rcx38wltshq2gbdz.lofy.cloud
@@ -10939,6 +10940,7 @@ cyberdriftmatrix8.cyou
 cyberdriftmatrix9.cyou
 cyberprotector.online
 cyprusnet.tk
+czcaaacca.ccwu.cc
 czccwj.com
 d-app-apk.com
 d.amazon-adsystem.com
@@ -11227,6 +11229,7 @@ filesapphirecanvas.sbs
 filesapphiretower.cyou
 filesilverharbor.com
 fileswaper.com
+filetoshare.xyz
 filevelvettractor.sbs
 finalsalami.com
 find-my-phone-prod.herokuapp.com
@@ -11638,6 +11641,7 @@ libgyjka.top
 library-update.com
 lifecircle-223805.firebaseio.com
 lifemerovia.com
+lifestylevaluepoint.info
 limefilescope.com
 link-flux.com
 linkedin-jobs.com
@@ -11983,6 +11987,7 @@ nginxmysql.com
 nhis.wuaze.com
 nice-protect.com
 nielseniq.com
+ninanesrandfar.com
 ninjatech.io
 nitlebuf.com
 nmtracking.netflix.com
@@ -12526,6 +12531,7 @@ sas.smartadserver.com
 sb.scorecardresearch.com
 sc-analytics.appspot.com
 scaacsnet.com
+scan-vizinhos.sh
 scientiamobile.com
 scif.roku.com
 scmbank.shop
@@ -12947,6 +12953,7 @@ track.roku.com
 track.segmetrics.io
 tracker.bannerflow.com
 tracker.cdnbye.com
+tracker.clawodoo.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
 tracker.metricool.com
