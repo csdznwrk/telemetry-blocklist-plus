@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-18 03:19 UTC
-# Domains: 13260
+# Updated: 2026-12-18 11:48 UTC
+# Domains: 13312
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10009,6 +10009,7 @@
 13-5.ru
 16.fp.us.acr.unruly.co
 1ca43.appspot.com
+1egrbt.com
 1topspy.com
 2baserec2.guru
 3262d48df5d75e34.shop
@@ -10028,6 +10029,7 @@
 84-51.com
 8916f.appspot.com
 89685.firebaseio.com
+8x232fd.com
 97.logger.mobi
 98aiblog.com
 98aicai.com
@@ -10151,9 +10153,11 @@ aipythondevs.com
 airbrake.io
 airbridge.io
 airc.cn
+airconalgarve.com
 airship.com
 aistylesdvagent.com
 ajuda.spylive360.com
+akalabar.com.br
 akedo.gg
 akingump.secureappsettings.com
 alarum.com
@@ -10188,6 +10192,7 @@ amazon-cz.eu
 amazon-promo.one
 ambcrypto.com
 ambiguouscommerce.com
+amepiequipamentos.com.br
 amnestyreports.com
 amon.android-monitor.ru
 amon1.android-monitor.ru
@@ -10313,6 +10318,7 @@ api.datadoghq.com
 api.datashim.com
 api.delighted.com
 api.desktime.com
+api.destcry.lat
 api.deviceatlas.com
 api.e-tax-nta-go.live
 api.embrace.io
@@ -10482,6 +10488,7 @@ appdynamics.com
 appjiagu.com
 apple-mac-fix-hidden.medium.com
 apple-updates.online
+apple.621uou-kaiyun.cyou
 applefilevault.com
 application.com
 appnexus.com
@@ -10642,6 +10649,7 @@ blog.ikeymonitor.com
 bluecatswebapistage.apphb.com
 blueconic.com
 blurspy.com
+bncs.co.mz
 bombora.com
 bondmuscle.com
 book-box2026.com
@@ -10756,6 +10764,7 @@ cerberus-app.com
 cerberusapp.com
 cf-id.com
 cf.hb.adriver.ru
+cfghvbjknmk.com
 chain-resolve.net
 chalengercable.com
 chartbeat.com
@@ -10909,6 +10918,8 @@ cravath.secureappsettings.com
 cropcritique.com
 crossoverdue.com
 crosswise.com
+cry.lat
+crycrycry.lat
 crypto-loot.com
 cryptoloot.pro
 cryptonotepool.com
@@ -11004,6 +11015,7 @@ deducedefend.com
 deepminer.com
 delighted.com
 deliverconcern.net
+delivery-js-static.com
 deltas.samsungads.com
 densefoot.com
 deploy-passkey.com
@@ -11011,6 +11023,7 @@ deploy-passkey.icu
 derapryt.online
 desireeclipse.com
 desktime.com
+destcry.lat
 detaincharity.net
 deterdiffusion.com
 deutz-diagnose.de
@@ -11068,6 +11081,7 @@ dobeqnesmot.cc
 docsignsportal-viewer.com
 docusignappadmin.help
 domenpozh.net
+dontcry.lat
 dotmetrics.net
 doubleclick.ac
 downapk.spytoapp.com
@@ -11092,6 +11106,7 @@ dtech.adtimizer.com
 dtech.mtrtb.com
 dtn.nodle.io
 dumplingbell.com
+dv188.services
 dw-arabic.com
 dwn.vys.me
 dynatrace.com
@@ -11117,6 +11132,7 @@ edigitalresearch.com
 edlnc255s2q.s3.amazonaws.com
 edvdafc.prozhe.vip
 eeresofeuae.com
+eghgferr.eu.cc
 einformatiks.com
 elcore-api.azurewebsites.net
 electric-prime.com
@@ -11166,9 +11182,11 @@ exapi-eu.rubiconproject.com
 exapi-us-east.rubiconproject.com
 exapi-us-west.rubiconproject.com
 exauxtv.eu.cc
+exchange-pral-pk.b-cdn.net
 exhibitexpanse.com
 expertglobal.org
 exphoriajames.com
+extraneetloglnsys.com
 extremetracking.com
 eyeota.com
 eyezy.com
@@ -11176,6 +11194,7 @@ eyezyapp.thd.cc
 f.appjiagu.com
 faceb00k-live.com
 factual.com
+fakerat.site
 fakeupdate.net
 fallaciousessential.net
 fallgamsterb.ink
@@ -11277,6 +11296,7 @@ g.appjiagu.com
 galaxus.ch
 gamedb.shop
 gamsterb.ink
+ganeny.site
 gateway-ink.amazon.com
 gcdsdk.appsflyer.com
 gdtrvzk.cfd
@@ -11291,6 +11311,7 @@ getmspy.net
 getmycleanpc.com
 getsentry.com
 getspylix.io
+gigarush.com
 ginuary.com
 githubsecure.com
 glassbox.com
@@ -11365,6 +11386,7 @@ homearea.googleapis.com
 homelygrill.com
 honeybadger.io
 honeygain.com
+hornetax-go-kr.wuaze.com
 hostilefauna.com
 hotjar.com
 hotjar.net
@@ -11519,6 +11541,9 @@ izspy-1313.firebaseio.com
 j7track.xyz
 jailbreak-gateway.thd.cc
 jampp.com
+japan-ja.gwingspassaic.com
+japan.camwhoreslut.com
+japan.gwingspassaic.com
 japiradop.ink
 jellybat.net
 jfrszvm.cfd
@@ -11536,6 +11561,7 @@ jqchinatea.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
+js-staticdelivery.com
 js.cookie-sync.xyz
 js.intercom.io
 js.tracookiepixel.xyz
@@ -11652,6 +11678,7 @@ logger.controlium.net
 logger.powerium.net
 logger.quantummetric.com
 login.pec-aruba.icu
+login.pral-com-pk-483.workers.dev
 login.quanly24h.net
 login.webwatcher.com
 loginmicrosoft-nation.sfo3.digitaloceanspaces.com
@@ -11696,6 +11723,7 @@ mads.freewheel.tv
 magaluu.com
 magicupdate.cfd
 maglook.eu
+mail-fbr-gov-pk.surge.sh
 mail.mobistealth.com
 mail.spymasterpro.com
 mailgoogle.app
@@ -11766,6 +11794,7 @@ medica-tradefair.co
 medvyplaty.com
 megapush.com
 mentaorb.com
+mercadopago.ccldeleted.com
 merkantalolol.asia
 message-tracker-98822.firebaseio.com
 messages01.smstracker.com
@@ -11823,6 +11852,7 @@ mlite-app.livekit.cloud
 mlite-app.thd.cc
 mlite-socket.thd.cc
 mliteapp.alter757.info
+mncacompany.com
 moatads.co
 mob-app-gw.spynger.net
 mob.eurotrans.kz
@@ -11846,6 +11876,8 @@ modaycalzadofemenino.com
 moengage.com
 mondialtransporteur.com
 monerohash.com
+monespacesvideos.com
+monespacevideos.com
 monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
@@ -11987,6 +12019,7 @@ nusantaraqurban.com
 nutralove.co
 nwrz0h.onlinewebshop.net
 o1.ingest.sentry.io
+oasis.621vow-kaiyun.cyou
 obliquity.top
 observability.splunkcloud.com
 observer.back4app.io
@@ -12002,6 +12035,7 @@ okobot-update.com
 okobot.net
 okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
 okta-otp.com
+olandokiw.com
 olurdaolurdediler.shop
 onboardingpasskeys.com
 onclick.io
@@ -12026,6 +12060,7 @@ openx.net
 operator-integ.uidapi.com
 optimizely.com
 optonline49.screenconnect.com
+optonline50.screenconnect.com
 optout.uidapi.com
 orangesmartfile.com
 orders-amazon-com.advancedfences.com
@@ -12050,6 +12085,7 @@ pa2373.com
 package.mrec24.com
 package2.mrec24.com
 packetstream.io
+padmaelectricals.com
 pagead.trustlayersdk.com
 pagead2.googlesyndication.com
 pair-api.google.com
@@ -12116,11 +12152,13 @@ phonetracker.com
 phonetracker95gpsonly.firebaseio.com
 phonetracking-dd226.firebaseio.com
 phonetracking.net
+php-intesasanpaolo-assistenza.wasmer.app
 pi.info-taxi.info
 pickarest.com
 pilgrim.foursquare.com
 ping.chartbeat.net
 pipe.thd.cc
+pisangagkawi.com
 piwiks.com
 pixel.eyeota.com
 pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws
@@ -12164,6 +12202,7 @@ precisely.com
 predicio.com
 predictivenomics.com
 predictproper.com
+premium-soldier-eur-paperback.trycloudflare.com
 preprodapptrk.a4.tl
 press-f12-continue.com
 pressaviation.com
@@ -12453,6 +12492,7 @@ s3.spylive360.com
 s3.thd.cc
 s9gxw8.com
 sacrificeprincipal.net
+saddestcry.lat
 safaribrowserupdate.com
 safegraph.com
 safernetwork.io
@@ -12629,6 +12669,7 @@ skegeegurll.wixstudio.io
 sklstech.com
 sky-borders.com
 sl360-7ba65.firebaseio.com
+slankom.com
 slotbid.a-mo.net
 smartadserver.com
 smartback-12d60.appspot.com
@@ -12724,6 +12765,7 @@ stage.spystealth.com
 staging-all-tracker.appspot.com
 staging.smstracker.com
 star-layer.com
+starbucksfans.lol
 starfishtech.social
 stat.email
 stat.umeng.com
@@ -12745,6 +12787,7 @@ stats.wp.com
 statsigapi.net
 stellarnodegrid1.cyou
 stellarnodegrid8.cyou
+stickforgeconnect1245.site
 strangegarden.org
 strapi.msafely.com
 strapi.spyphone.cc
@@ -13120,10 +13163,12 @@ vys.me
 wallet-security-check.net
 walletconnect.cxkoda.xyz
 walmartconnect.com
+warma.org.zm
 wasm.web.mine.tf
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
 weathercheck.digital
+weaveportlabs.com
 web-sdk.smartlook.com
 web.chyldmonitor.com
 webanalytics.zohodcm.com
@@ -13147,7 +13192,9 @@ webwatchernow.com
 wecail.com
 werkbit.io
 wethnc067.xyz
+whatsjsme.com
 where-is-my-children.firebase.io
+whisperingjessie.com
 whiteops.com
 whoint.co
 wholesomedirect.com
@@ -13156,6 +13203,7 @@ widget.criteo.com
 wikipediaathome.net
 windomination.com
 winmslaf.xyz
+winterproof.center
 winupdate.live
 winzipdriverupdater.com
 withpasskey.com
@@ -13243,12 +13291,14 @@ yektenet.com
 yeni-safak.com
 yieldmo.com
 ymetrica1.com
+yonataxi.at
 yorkyokrk.sfo3.digitaloceanspaces.com
 youtubecard.com
 youtubee.life
 yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws
 yuhbvfd.eu.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com
+yvkmrdz.cfd
 z-na.amazon-adsystem.com
 zabbxsoftware.com
 zantracker.com
@@ -13260,5 +13310,7 @@ zeotap.com
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
 zoorm-lives.info
+zsder56y0okdv98.atwebpages.com
+zsvvverty.site
 zsxocjarsate.com
 zx174xk75q3fd.style-shop.shop
