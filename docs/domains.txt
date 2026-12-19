@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-19 03:13 UTC
-# Domains: 13298
+# Updated: 2026-12-19 11:15 UTC
+# Domains: 13331
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10053,6 +10053,7 @@ aax-fe-sin.amazon-adsystem.com
 aax-us-east.amazon-adsystem.com
 aax.amazon-adsystem.com
 abdosensixpack.com
+abehraznia.com
 absolutesoftsystem.in
 ac480.firebaseio.com
 account.cellphone-remote-tracker.com
@@ -10070,6 +10071,7 @@ acr.unruly.co
 action.metaffiliation.com
 actioniq.com
 activtrak.com
+actuarylife.com
 acwapower.com
 ad.ad-stir.com
 ad.centrum.cz
@@ -10626,6 +10628,7 @@ biocatch.com
 biolab.jo
 birxpk.com
 bit-ly.site
+bitacoradealquimia.com
 bitfliyer.digital
 bitly.bz
 bitly.tel
@@ -10644,6 +10647,7 @@ blog.ikeymonitor.com
 bluecatswebapistage.apphb.com
 blueconic.com
 blurspy.com
+bnbcpa.com
 bncs.co.mz
 bombora.com
 bondmuscle.com
@@ -10653,6 +10657,7 @@ branch.io
 braze.com
 braze.eu
 breadgroomer.com
+brightandswift.com
 brightdata.com
 brightmountainmedia.com
 brilliant-flame-585.firebaseio.com
@@ -10717,6 +10722,7 @@ catwatchful-e03b8-2.firebaseio.com
 catwatchful-e03b8.firebaseio.com
 catwatchful.com
 cbsnews.date
+cbumshop.com
 cd.biocatch.com
 cd.signalfx.com
 cdn-gmail.com
@@ -10777,6 +10783,7 @@ cik08-cos.7moor-fs2.com
 circana.com
 cisco-appdynamics.com
 citecivilization.com
+citifiedsports.com
 citrusfor.icu
 claudecodedoc.squarespace.com
 cleanmymacos.org
@@ -11303,6 +11310,7 @@ gearstechlow.blob.core.windows.net
 gelora.org
 genderconference.org
 generator-qrcode.online
+gentle-dew-e922.avsecurity.workers.dev
 georgejiy339-creator.github.io
 get.snoopza.com
 getfeedback.com
@@ -11335,12 +11343,15 @@ googlplay.store
 gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion
 gormandize.top
 gotruemotion.com
+gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
 gqxz42l5sfskbyvs3wag3hsqgu0gtwgt.lambda-url.ap-northeast-3.on.aws
 gracenote.com
 grafana.net
 gravy.ai
 gravyanalytics.com
 grayhornet.com
+green-hill-f815.litle1750.workers.dev
+green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 grid-push.com
 grifols.com
 grillmasterchef.com
@@ -11688,6 +11699,7 @@ logs.browser-intake-datadoghq.com
 logs.roborock.com
 logs.starbolt.io
 logx.optimizely.com
+loomvibez.com
 lotame.com
 loverman.net
 lr-ingest.io
@@ -11722,6 +11734,7 @@ magicupdate.cfd
 maglook.eu
 mail-fbr-gov-pk.surge.sh
 mail.mobistealth.com
+mail.sabineriverbook.com
 mail.spymasterpro.com
 mangocloudfile.com
 manulfie.click
@@ -11815,6 +11828,7 @@ mflx.biz
 mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
+mgajajw7zqj-14f.11dortooll22-a30.workers.dev
 mgrmpinnacle.com
 mi.thd.cc
 miao.wondershare.cn
@@ -11878,6 +11892,7 @@ monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
 morganlewis.legal-setup.com
+mortgageandcapitalfinance.com.au
 motorolasolutions.com
 mparticle.com
 mpmetrics.kochava.com
@@ -11939,6 +11954,7 @@ mydwnd.com
 myhentaicomics.com
 myipinfo.io
 mylead-tracking.tracknow.info
+mymobilephysio.com.au
 mypasskeyenroll.com
 myweb3id.io
 mywebsearch.com
@@ -11997,6 +12013,7 @@ node3.theonespy.com
 node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
+noomihealthstore.com
 notableexam.org
 notifications-pa.googleapis.com
 notify.bugsnag.com
@@ -12034,6 +12051,7 @@ okta-otp.com
 olandokiw.com
 olurdaolurdediler.shop
 onboardingpasskeys.com
+onceuponatime1381.com
 onclick.io
 onclicka.com
 onegeekworld.com
@@ -12100,6 +12118,7 @@ paramount.centralus.cloudapp.azure.com
 parkourbus.com
 passkey-enroll.com
 passkeycare.com
+patient-recipe-e9ce.wertooo174.workers.dev
 patternperiod.com
 paulhastings.secureappsettings.com
 pawns.app
@@ -12215,6 +12234,7 @@ project-323448153542050953.firebaseio.com
 project-7991479181228723357.firebaseio.com
 propellerads.com
 prospybubble.com
+prostartfinancialconsulting.com
 protect47.org
 protocol-a.copy9.com
 protocol-a.exactspy.com
@@ -12485,6 +12505,8 @@ s2s.adjust.com
 s3.spylive360.com
 s3.thd.cc
 s9gxw8.com
+sabineriverbook.com
+sabineriverbook.wesferguson.net
 sacrificeprincipal.net
 saddestcry.lat
 safaribrowserupdate.com
@@ -12525,6 +12547,7 @@ scorecardresearch.com
 scoreparade.com
 screentimelabs.appspot.com
 scribe.logs.roku.com
+sdccomps.co.uk
 sdk-b.apptornado.com
 sdk.appbrain.com
 sdk.applause.com
@@ -12623,6 +12646,7 @@ setupmail-a910.icloudappe.com
 setupmail-a915.icloudappe.com
 setupmail-a920.icloudappe.com
 setupmail.icloudappe.com
+sevupdates.info
 sextracker.com
 shadow-logs.com
 shadow-spy.com
@@ -12702,6 +12726,7 @@ spinbox.techtracker.com
 spinbox.versiontracker.com
 split.io
 spongefruit.com
+sportosurfy.info
 spotx.tv
 spotxchange.com
 spy-datacenter.com
@@ -12793,6 +12818,7 @@ suggestutterly.com
 summer.vpzfup.asia
 sumologic.com
 sunsetpotential.com
+superaredu.com
 superfish.com
 support-konto-netflix.com
 support.mtoolapp.biz
@@ -12896,6 +12922,7 @@ test.androidlost.com
 test.onetouchsecurities.com
 test.refog.com
 testecollider.foxspy.com.br
+testmacher.de
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 tg.deviceauthorize.com
 thd.cc
@@ -13017,6 +13044,7 @@ tubeshape.com
 tun-cos-1258344701.file.myqcloud.com
 turn.com
 twitt-live.com
+twomanracewear.com
 typeform.com
 u1.panspy.com
 u120433946.ct.sendgrid.net
@@ -13026,6 +13054,7 @@ ua.tispy.net
 ub.evaspy.com
 uc.evaspy.com
 ud.evaspy.com
+udupafoundation.com
 ue.brunoespiao.com.br
 ue.evaspy.com
 ue.maglook.eu
@@ -13068,6 +13097,7 @@ updateversion.online
 updateversion.site
 updpkg.net
 upensx.com
+upgettyto.info
 upgrade-passkey.com
 upload.weiguanai.cn
 uq.evaspy.com
@@ -13117,6 +13147,7 @@ verve.com
 vervegroup.com
 vesteldefnce.io
 via.intercom.io
+viasmonline.com
 vidar-panel.shop
 vidar2.cfd
 vidarstealer.com
@@ -13142,6 +13173,7 @@ vizio.com
 vkur.se
 vkur1.se
 vkywndhumm.al0yoga.com
+vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 volasim.com
 vpn.estore.ua
 vscode-extension-update.net
@@ -13292,6 +13324,7 @@ zcombinator.co
 zdalnakontrola.pl
 zendrive.com
 zeotap.com
+zephyraircon.com
 zh.ch
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
