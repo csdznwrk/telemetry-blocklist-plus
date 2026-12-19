@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-19 16:17 UTC
-# Domains: 13341
+# Updated: 2026-12-19 20:44 UTC
+# Domains: 13309
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10011,6 +10011,7 @@
 1ca43.appspot.com
 1egrbt.com
 1topspy.com
+24357.6skw.com
 2baserec2.guru
 3262d48df5d75e34.shop
 33across.com
@@ -10072,7 +10073,6 @@ action.metaffiliation.com
 actioniq.com
 activtrak.com
 actuarylife.com
-acwapower.com
 ad.ad-stir.com
 ad.centrum.cz
 ad.crwdcntrl.net
@@ -10121,7 +10121,6 @@ adv45.volasim.com
 adv50.volasim.com
 advan.us
 advanresearch.com
-advantech.com
 advertising.cvs.com
 advertising.kroger.com
 advertising.walgreens.com
@@ -10129,7 +10128,6 @@ advertising.walmart.com
 advertracker.com
 adx.opera.com
 adx.petal-ads.com
-aecid.es
 affiliatetracking.com
 affiliatetracking.net
 affordablefindings.info
@@ -10151,7 +10149,6 @@ ai-girlfriends.lat
 ai-girlfriends.sbs
 ai-nexora.sbs
 ai.lofy.cloud
-aidkit.org
 aipythondevs.com
 airbrake.io
 airbridge.io
@@ -10166,7 +10163,6 @@ akingump.secureappsettings.com
 alarum.com
 alarum.io
 albertsonsmediagroup.com
-aldogroup.com
 alert.bk128.com
 alert.xiz4me.com
 alex.a2z.com
@@ -10542,7 +10538,6 @@ assetmaplewood.com
 assoc-amazon.com
 aswpush.com
 asyncrat.com
-atacar.sh
 atatus.com
 atomicstealer.com
 ats.rlcdn.com
@@ -10557,6 +10552,7 @@ auth-code-check.info
 auth.split.io
 authenticated-traffic-solution.rlcdn.com
 authentication.liveramp.com
+authmail8781.net
 authorization-cdn-press-enter.info
 auto-forward.com
 autodiscover.dilex.be
@@ -10580,12 +10576,10 @@ back.brunoespiao.com.br
 backup-a71f4.firebaseio.com
 backxercise.com
 bad-shop.net
-bahri.sa
 baincapital.legal-setup.com
 bam-cell.nr-data.net
 bam.nr-data.net
 bananafastfile.com
-bancosantacruz.com
 barclayshelpdeskchat.com
 baremetrics.com
 bark-android-media.s3.amazonaws.com
@@ -10627,7 +10621,6 @@ billing.umobix.com
 bincdi.6kvses.com
 bincdi.birxpk.com
 biocatch.com
-biolab.jo
 birxpk.com
 bit-ly.site
 bitacoradealquimia.com
@@ -10640,6 +10633,7 @@ bizarreclassify.com
 bk128.com
 bki-soft.com
 blacklivesmatters.info
+blackon.rest
 blackstone.legal-setup.com
 bleakmidnight.com
 bllunstore.shop
@@ -10753,6 +10747,7 @@ cdn.segment.io
 cdn.signalfx.com
 cdn.silverpush.co
 cdn2.gracenote.com
+cdnbox7258.com
 cdnmobile.io
 cdp.mixpanel.com
 cell-phones-tracker.net
@@ -10898,7 +10893,6 @@ core.mqtt.iot-prod.xfinity.com
 core.uidapi.com
 coremetrics.com
 corn-cob.com
-corporate.ford.com
 cortana.cloud
 cortanaupdates.com
 cottonbread.com
@@ -10941,7 +10935,6 @@ cushiondrum.com
 customer.io
 cuturl.app
 cuturl.space
-cvshealth.com
 cvspharmacy.com
 cyberdriftmatrix8.cyou
 cyberdriftmatrix9.cyou
@@ -11064,7 +11057,6 @@ diagnostics.apple.com
 digitalendpoint.com
 digitalenvoy.net
 digitalturbine.com
-digitec.ch
 dis.criteo.com
 discover-tech.io
 discovertech-alb-100966113.us-east-1.elb.amazonaws.com
@@ -11097,7 +11089,6 @@ downapk.spytoapp.com
 download.webwatcherdata.com
 downloads-outlook.com
 downloads.refog.com
-dpaste.com
 drawbridge.com
 drive-surge.com
 drivertuner.com
@@ -11128,7 +11119,6 @@ eaeasarra.com
 eaglespy.com.br
 earnapp.com
 earth2trust.com
-eastgreenwichri.com
 easydoc.info
 easyloggerbeta.azurewebsites.net
 easyphonetrack.com
@@ -11185,7 +11175,6 @@ events.myweb3id.io
 events.platc-tester.com
 events.segment.io
 events.split.io
-events.teams.microsoft.com
 evt17.com
 exapi-apac.rubiconproject.com
 exapi-eu.rubiconproject.com
@@ -11272,8 +11261,6 @@ flushdata3.hellospy.com
 flushdata4.hellospy.com
 flushdata5.hellospy.com
 flushdbd.maxxspy.com
-flyflair.com
-fnz.de
 foamdirection.com
 fogdatascience.com
 foley.secureappsettings.com
@@ -11305,7 +11292,6 @@ funcaptcha.com
 funmoodsearch.com
 g-pb.silvermob.com
 g.appjiagu.com
-galaxus.ch
 gamedb.shop
 gamsterb.ink
 ganeny.site
@@ -11359,7 +11345,6 @@ grayhornet.com
 green-hill-f815.litle1750.workers.dev
 green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 grid-push.com
-grifols.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
@@ -11375,8 +11360,8 @@ h.online-metrix.net
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com
 habu.com
 hadronid.net
-hanssak.co.kr
 haqerra.com
+hawaiiprize.com
 hclsdr.duckdns.org
 hdfdsi84j3h.top
 heap.com
@@ -11403,7 +11388,6 @@ homearea.googleapis.com
 homelygrill.com
 honeybadger.io
 honeygain.com
-honolulu.gov
 hornetax-go-kr.wuaze.com
 hostilefauna.com
 hotjar.com
@@ -11419,14 +11403,12 @@ hubstaff.com
 human.security
 humanab.com
 humanity.com
-hunt.io
 hurgadatour.shop
 hw.cab
 hwa.cab
 hwm.cab
 hws.icu
 hww.cab
-hypernotepad.com
 hypertracker.com
 hz-service.thd.cc
 hz7.thd.cc
@@ -11468,6 +11450,7 @@ identity.mparticle.com
 idevs.co
 ig-gaming.mom
 igexin.com
+igszb.icu
 ikeymonitor.com
 ikeymonitor.fr
 ikm.awsapi.io
@@ -11541,7 +11524,6 @@ iosusclient.icu
 iovation.com
 iovation.mpsnare.com
 ip-api.gracenote.com
-ipdeny.com
 iphone-ld.apple.com
 iproyal.com
 ipv6.reproxy.io
@@ -11619,7 +11601,6 @@ krogerads.com
 krux.com
 kruxdigital.com
 kuhl.bigbullmarketing.com
-kuhl.com
 kupony-rohlik.cz
 kuuvv.com
 kvshdi.birxpk.com
@@ -11838,7 +11819,6 @@ mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
 mgajajw7zqj-14f.11dortooll22-a30.workers.dev
-mgrmpinnacle.com
 mi.thd.cc
 miao.wondershare.cn
 micniwth.com
@@ -11973,6 +11953,7 @@ n6sm2m.celltracker.io
 nanoribar.ink
 narrative.io
 nativesdks.mparticle.com
+nbnb.fadada.me
 ncsolutions.com
 near.co
 near.com
@@ -11980,7 +11961,6 @@ nearintelligence.com
 neatspy.vip
 nec-reforms-cottage-norman.trycloudflare.com
 neihite.cc
-nelsonmullins.com
 nemospy.com
 neodumpsters.sfo3.digitaloceanspaces.com
 neswnsssn.click
@@ -12034,9 +12014,7 @@ npm-security-audit.com
 nr-data.net
 ns1.virsis.net
 ns2.virsis.net
-nshealth.ca
 numiszmaticom.com
-nurse.com
 nusantaraqurban.com
 nutralove.co
 nwrz0h.onlinewebshop.net
@@ -12131,8 +12109,6 @@ patient-recipe-e9ce.wertooo174.workers.dev
 patternperiod.com
 paulhastings.secureappsettings.com
 pawns.app
-pay.hub.la
-payfort.com
 pb.yieldlab.net
 pc.backupsoft.eu
 pc.brunoespiao.com.br
@@ -12199,7 +12175,6 @@ policiacivilmg.com
 politicalsciencestudent.com
 politicsurvey.com
 polygon-c2-relay.com
-polygon.api.onfinality.io
 popsonglist.com
 portal-apps1.mywire.org
 portal.flexispy.com
@@ -12424,7 +12399,6 @@ rebrandly.site
 rec.hw.cab
 recognition.acxiom.com
 recorder.smartlook.com
-redacted.com
 redhouzsespace.com
 redline-stealer.com
 refog.com
@@ -12438,7 +12412,6 @@ registermypasskey.com
 reimage.com
 relay1.trackview.net
 relevantech.com
-relias.com
 remerge.io
 remindmewhere.app
 remotecommands.com
@@ -12502,7 +12475,6 @@ rum-ingest.us1.signalfx.com
 rum.aliyuncs.com
 rum.browser-intake-datadoghq.com
 runaki-support.appspot.com
-ryboahaima.com
 s.adx.opera.com
 s.amazon-adsystem.com
 s.appjiagu.com
@@ -12531,7 +12503,6 @@ sagawa-expqnf.club
 sagawa-expxgh.club
 salarisanatate.com
 salmonpride.net
-salvador.ba.gov.br
 samba.tv
 sambaanalytics.com
 samsung.conviva.com
@@ -12547,7 +12518,6 @@ sas.smartadserver.com
 sb.scorecardresearch.com
 sc-analytics.appspot.com
 scaacsnet.com
-scan-vizinhos.sh
 scientiamobile.com
 scif.roku.com
 scmbank.shop
@@ -12868,6 +12838,7 @@ sync.lijit.com
 sync.tapad.com
 sync.xiz4me.com
 syncdatavault.com
+syncjob4080.com
 syncm.eu.cc
 synctds.com
 system-reporter.app
@@ -12942,7 +12913,6 @@ theodoi24h.com
 thetruth-db94a.firebaseio.com
 thetruthspy.com
 thiefguardbd.com
-thiverval-grignon.com
 threatmetrix.com
 thriddata.com
 tidalscreen.com
@@ -13140,7 +13110,6 @@ uu01webzoom.us
 uu03webzoom.us
 uxcam.com
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
-vale.com
 validate.appsflyersdk.com
 vamosplas.skin
 varenie.live
@@ -13193,7 +13162,6 @@ vys.me
 wallet-security-check.net
 walletconnect.cxkoda.xyz
 walmartconnect.com
-warma.org.zm
 wasm.web.mine.tf
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
@@ -13215,6 +13183,7 @@ webs-update.com
 webseoanalytics.com
 webservicesdb.mobiispy.com
 webtrackerplus.com
+webupdate6281.net
 webwatcher-child-app.firebaseio.com
 webwatcherdata.com
 webwatchernow.com
@@ -13335,7 +13304,6 @@ zdalnakontrola.pl
 zendrive.com
 zeotap.com
 zephyraircon.com
-zh.ch
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
 zoorm-lives.info
