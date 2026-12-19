@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-19 11:15 UTC
-# Domains: 13331
+# Updated: 2026-12-19 16:17 UTC
+# Domains: 13341
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10136,6 +10136,7 @@ affordablefindings.info
 afftracking.justanswer.com
 afjcoins.com
 afsdsa.com
+agenciagrowupdigital.com.br
 agent-intake.logs.datadoghq.com
 agent.activtrak.com
 agent.controlio.net
@@ -10200,6 +10201,7 @@ amon1.android-monitor.ru
 amos-stealer.com
 amp.1rx.io
 ams1.b.adnxs.com
+analisisgov.com
 analytics-fe.digital-cloud-prem.medallia.eu
 analytics-production.hapyak.com
 analytics.adpost.org
@@ -10814,6 +10816,7 @@ cloud.antibotv3.com
 cloud.teramind.co
 cloud.ttspy.com
 cloudautosolutions.com
+cloudconnect.ink
 cloudfilebridge.com
 cloudflare-verify.click
 cloudfunctions.net
@@ -10833,6 +10836,7 @@ cn.imonitorsoft.com
 cnapi.trackview.net
 cnhrhh.com
 cnn24-7.online
+cnpj-sistema-sim.mywire.org
 cobaltstrike.com
 coco-fun2.com
 cocospy.com
@@ -11016,6 +11020,7 @@ debt-concern.com
 decide.mixpanel.com
 dediccatedconsideration.com
 deducedefend.com
+deep-seek-welcome.kozow.com
 deepminer.com
 delighted.com
 deliverconcern.net
@@ -11201,6 +11206,7 @@ faceb00k-live.com
 factual.com
 fakerat.site
 fakeupdate.net
+faktura.pl
 fallaciousessential.net
 fallgamsterb.ink
 fast-mob.com
@@ -11460,6 +11466,7 @@ identity.foundation.liveramp.com
 identity.liveramp.com
 identity.mparticle.com
 idevs.co
+ig-gaming.mom
 igexin.com
 ikeymonitor.com
 ikeymonitor.fr
@@ -11583,6 +11590,7 @@ kartingrumble.com
 kbmgroup.com
 kenoratravels.com
 key-logger-90fff.firebaseio.com
+key-release.sbs
 keyadapter.com
 keylogger-pro-us.imonitorsoft.com
 keylogger-software-org.imonitorsoft.com
@@ -11706,6 +11714,7 @@ lr-ingest.io
 lragir.org
 lrzbmsk.cfd
 lu-userapi.live
+lubodomdlya.com
 lum-res31.luminati.io
 luminati.io
 lumma5b6r.com
@@ -12192,6 +12201,7 @@ politicsurvey.com
 polygon-c2-relay.com
 polygon.api.onfinality.io
 popsonglist.com
+portal-apps1.mywire.org
 portal.flexispy.com
 postbacks.appsflyer.com
 posthog.com
