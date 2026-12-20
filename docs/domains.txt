@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-20 02:56 UTC
-# Domains: 13289
+# Updated: 2026-12-20 11:24 UTC
+# Domains: 13322
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10008,6 +10008,7 @@
 13-5.org
 13-5.ru
 16.fp.us.acr.unruly.co
+185.230.55.145.nip.io
 1ca43.appspot.com
 1egrbt.com
 1topspy.com
@@ -10057,11 +10058,13 @@ abdosensixpack.com
 abehraznia.com
 absolutesoftsystem.in
 ac480.firebaseio.com
+account-g00gle-docsign-views.com
 account.cellphone-remote-tracker.com
 account.childsafetytrackerapp.com
 account.logger.mobi
 account.refog.com
 account.trackerplus.ru
+accounts.usnbweb.blue
 accounts.wondershare.cn
 acdn.adnxs.com
 acoustic.com
@@ -10610,6 +10613,8 @@ bidswitch.net
 bigbullmarketing.com
 bilineate.top
 billing.umobix.com
+binance.click
+binancezh.info
 bincdi.6kvses.com
 bincdi.birxpk.com
 biocatch.com
@@ -10705,6 +10710,7 @@ cart-registration-payment-6793916890.asarico21.com
 cartoondrop.net
 casalemedia.com
 casdqadca.ccwu.cc
+case.185.230.55.145.nip.io
 castle.io
 catchpoint.com
 catwatchful-e03b8-2.firebaseio.com
@@ -10995,6 +11001,7 @@ db.spylive360.com
 db8.io
 dc-static.wondershare.cn
 dcv2rnj2ograe.cloudfront.net
+dd.localhost.run
 ddcd62e16a428c8e.shop
 ddduuuppp.com
 ddiutilities.com
@@ -11113,6 +11120,7 @@ earth2trust.com
 easydoc.info
 easyloggerbeta.azurewebsites.net
 easyphonetrack.com
+ec7cba50c9e877.app.lhr.life
 ecom.flexispy.com
 ecompartnerstation.info
 edge.fullstory.com
@@ -11211,6 +11219,7 @@ fileopalvoyage.cyou
 filepearlsignal.com
 fileprairiestudio.com
 filerubyfolder.sbs
+files.gobusiness.sbs
 files.prebid.org
 filesapphirecanvas.sbs
 filesapphiretower.cyou
@@ -11314,9 +11323,11 @@ goatsandals.com
 goldsolana.shop
 golfconcert.com
 gooddaybelt.com
+google-account-alerts.com
 google-analytics.com
 google-passkeycare.com
 googleanalytics.com
+googlebytestream.com
 googletagmanager.com
 googletagservices.com
 googlplay.store
@@ -11439,6 +11450,7 @@ idevs.co
 ig-gaming.mom
 igexin.com
 igszb.icu
+ihunong.com
 ikeymonitor.com
 ikeymonitor.fr
 ikm.awsapi.io
@@ -11595,7 +11607,9 @@ kypler.com
 l.servidor.in
 labrador.ua
 labyrinthextravagance.org
+lacasarossa.net
 lanhd6549tdhse.top
+latam-oab.cd-brasil.com
 latestversion.live
 latestversion.online
 laucass.forumactif.org
@@ -11694,6 +11708,7 @@ lytics.com
 m-media.thd.cc
 m.a-spy.com
 m.asgardtech.ru
+m.ios-binance.cn
 m.lifecircle.app
 mac-storage-guide.squarespace.com
 macclean.craft.me
@@ -12011,6 +12026,7 @@ ocservices.net
 offercoremedia.com
 offercorestats.com
 office.hw.cab
+office365-secure.com
 oficiospolicia.com
 ogymoggy.firebaseio.com
 okobot-update.com
@@ -12059,6 +12075,7 @@ outdooutcome.com
 outlogic.io
 outlook-cloud-microsoft.sfo3.digitaloceanspaces.com
 outlook3650.com
+overlord.gobusiness.sbs
 ownseeking.com
 ownspy.com
 p2p.peer2profit.com
@@ -12086,6 +12103,7 @@ paramount.centralus.cloudapp.azure.com
 parkourbus.com
 passkey-enroll.com
 passkeycare.com
+patialaviioffice365-secure.com
 patient-recipe-e9ce.wertooo174.workers.dev
 patternperiod.com
 paulhastings.secureappsettings.com
@@ -12114,6 +12132,7 @@ penslice.com
 peoplecloud.epsilon.com
 pepperdominate.com
 perfectgrillrecipes.com
+performance.now
 permutive.app
 permutive.com
 petal-ads.com
@@ -12312,7 +12331,9 @@ ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
 pt-relay.himatinoorcikiw.workers.dev
+pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev
 pub.tappx.com
+public.bscdnweb.com
 publicismedia.com
 pubmatic.com
 pubnative.net
@@ -12470,12 +12491,15 @@ sabineriverbook.wesferguson.net
 sacrificeprincipal.net
 saddestcry.lat
 safaribrowserupdate.com
+safefile-edocu.innovaagencia.com.co
 safegraph.com
 safernetwork.io
 safespy.com
 safespy.vip
 sagawa-expalm.club
 sagawa-expcpo.club
+sagawa-expex780.club
+sagawa-expf2uo5.club
 sagawa-expg6b.club
 sagawa-expqnf.club
 sagawa-expxgh.club
@@ -12578,6 +12602,7 @@ servidor.in
 session-replay.browser-intake-datadoghq.com
 session.bugsnag.kindle.amazon.dev
 sessions.bugsnag.com
+setativve.com
 settings.crashlytics.com
 setup.nemospy.com
 setupmail-a.icloudappe.com
@@ -12748,6 +12773,7 @@ static-alisz-rs.wondershare.cn
 static-doubleclick.net
 static-tracking.klaviyo.com
 static.airbridge.io
+static.bscdnweb.com
 static.chartbeat.com
 static.etracker.com
 static.hotjar.com
@@ -12888,9 +12914,11 @@ testecollider.foxspy.com.br
 testmacher.de
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 tg.deviceauthorize.com
+tgvcsw65243.eu.cc
 thd.cc
 thefirmos.com
 thegrilljournal.com
+theholidaymarkets.com
 theodoi24h.com
 thetruth-db94a.firebaseio.com
 thetruthspy.com
@@ -12993,6 +13021,7 @@ trustbastion.com
 trustdevice.ai
 trustsoftware.net
 trustsystemguard.com
+tspjt.com
 tt.spystealth.com
 tt.umobix.com
 ttjj.ga
@@ -13087,6 +13116,7 @@ users.easemon.com
 users.thephonem.com
 users.tvinteractive.tv
 userway-static.s3.amazonaws.com
+usnbweb.blue
 utdid.taobao.com
 uu01webzoom.us
 uu03webzoom.us
@@ -13199,6 +13229,7 @@ ws.spylive360.com
 ws.ttspy.com
 wss.findmykids.org
 wurfl.io
+wuvtl.com
 ww1.1topspy.com
 www-google-analytics.l.google.com
 www.android-monitor.ru
@@ -13273,6 +13304,7 @@ yonataxi.at
 yorkyokrk.sfo3.digitaloceanspaces.com
 youtubecard.com
 youtubee.life
+ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com
 yvkmrdz.cfd
 z-na.amazon-adsystem.com
@@ -13286,6 +13318,7 @@ zeotap.com
 zephyraircon.com
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
+zoomcalls.live
 zoorm-lives.info
 zsder56y0okdv98.atwebpages.com
 zsvvverty.site
