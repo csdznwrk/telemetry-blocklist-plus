@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-20 11:24 UTC
-# Domains: 13322
+# Updated: 2026-12-20 16:33 UTC
+# Domains: 13338
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10684,6 +10684,7 @@ c.appjiagu.com
 c05.45-39-198-18.sslip.io
 c0cc.cc
 c1.panspy.com
+c2.0tx.bar
 c2.rcx38wltshq2gbdz.lofy.cloud
 c2.resolvify.xyz
 c85grt98sd.com
@@ -10724,6 +10725,7 @@ cdn-gmail.com
 cdn.alphonso.tv
 cdn.amplitude.com
 cdn.branch.io
+cdn.coredelivr.com
 cdn.deviceintelligence.io
 cdn.hadronid.net
 cdn.heapanalytics.com
@@ -11272,6 +11274,7 @@ fpjscdn.net
 fptls.com
 fra.saasgw.appdynamics.com
 france-24.news
+france-registre.com
 freeapzpshacks.com
 freemobilespy.net
 freespyapp.com
@@ -11608,6 +11611,7 @@ l.servidor.in
 labrador.ua
 labyrinthextravagance.org
 lacasarossa.net
+land.k8n8.shop
 lanhd6549tdhse.top
 latam-oab.cd-brasil.com
 latestversion.live
@@ -11999,6 +12003,7 @@ node3.theonespy.com
 node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
+noinomad.hu
 noomihealthstore.com
 notableexam.org
 notifications-pa.googleapis.com
@@ -12039,6 +12044,7 @@ onboardingpasskeys.com
 onceuponatime1381.com
 onclick.io
 onclicka.com
+onedrive-microsoft.1lets3.com
 onegeekworld.com
 onesignal.com
 onespy-in-196211.firebaseio.com
@@ -12209,6 +12215,7 @@ prims-facturations.com
 prmtracking.com
 pro.logger.mobi
 process.agent.datadoghq.com
+procore.so
 prod.euid.eu
 prod.uidapi.com
 profligatecensure.com
@@ -12442,6 +12449,7 @@ rlcdn.com
 rncdn1.com
 rnicrosoft--365.com
 rnicrosoftonline-auth.com
+robbyxs.duckdns.org
 rockalab.com
 roku.conviva.com
 rollbar.com
@@ -12496,13 +12504,20 @@ safegraph.com
 safernetwork.io
 safespy.com
 safespy.vip
+sagawa-exp1jj7m.club
+sagawa-exp8whpr.club
 sagawa-expalm.club
+sagawa-expaqpus.club
+sagawa-expawy99.club
 sagawa-expcpo.club
+sagawa-expe9jbh.club
 sagawa-expex780.club
+sagawa-expf2far.club
 sagawa-expf2uo5.club
 sagawa-expg6b.club
 sagawa-expqnf.club
 sagawa-expxgh.club
+sagawa-expxkbcj.club
 salarisanatate.com
 salmonpride.net
 samba.tv
@@ -12657,6 +12672,7 @@ simage2.pubmatic.com
 simpleanalytics.io
 sin3.ib.adnxs.com
 sincereaccertain.com
+singin-gogin.duckdns.org
 singular.net
 site-improve.net
 site.jiancai008.com
