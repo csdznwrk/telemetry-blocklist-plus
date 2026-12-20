@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-20 16:33 UTC
-# Domains: 13338
+# Updated: 2026-12-20 20:56 UTC
+# Domains: 13352
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10003,6 +10003,8 @@
 042gmail.com
 042vip.com
 0ps52ec8.onlinewebshop.net
+101player.com
+101reel.com
 12d60.appspot.com
 12d60.firebaseio.com
 13-5.org
@@ -10474,6 +10476,7 @@ app.link
 app.pendo.io
 app.posthog.com
 app.snoopza.com
+app.wap-bianance.cn
 app.xdspy.app
 app.xyspy.com
 app2.snoopza.com
@@ -10966,6 +10969,7 @@ d2nipadu1fr4ne.cloudfront.net
 d39619tdxn6mhj.cloudfront.net
 d3g4zswpacwtfb.cloudfront.net
 d8lmy5wyiokrq.cloudfront.net
+dabpulse.com
 dahieenloo.com
 damageconsider.com
 damoov.com
@@ -11019,6 +11023,7 @@ delighted.com
 deliverconcern.net
 delivery-js-static.com
 deltas.samsungads.com
+demizzy.com
 densefoot.com
 deploy-passkey.com
 deploy-passkey.icu
@@ -11108,6 +11113,7 @@ dumplingbell.com
 dv188.services
 dw-arabic.com
 dwn.vys.me
+dynander.com
 dynatrace.com
 dz7.wethnc067.xyz
 e-spy.app
@@ -11362,10 +11368,12 @@ h.online-metrix.net
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com
 habu.com
 hadronid.net
+haiyu2006.com
 haqerra.com
 hawaiiprize.com
 hclsdr.duckdns.org
 hdfdsi84j3h.top
+hdplay247.com
 heap.com
 heapanalytics.com
 hellospy.com
@@ -11528,6 +11536,7 @@ iovation.com
 iovation.mpsnare.com
 ip-api.gracenote.com
 iphone-ld.apple.com
+iplaybundle.com
 iproyal.com
 ipv6.reproxy.io
 iri.com
@@ -11726,6 +11735,7 @@ mads.freewheel.tv
 magaluu.com
 magicupdate.cfd
 maglook.eu
+magnetdrive.com
 mail-fbr-gov-pk.surge.sh
 mail.mobistealth.com
 mail.sabineriverbook.com
@@ -12004,6 +12014,7 @@ node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
 noinomad.hu
+nonestoptracks.com
 noomihealthstore.com
 notableexam.org
 notifications-pa.googleapis.com
@@ -12822,6 +12833,7 @@ suggestutterly.com
 summer.vpzfup.asia
 sumologic.com
 sunsetpotential.com
+sunyreel.com
 superaredu.com
 superfish.com
 support-konto-netflix.com
@@ -12941,6 +12953,7 @@ thetruthspy.com
 thiefguardbd.com
 threatmetrix.com
 thriddata.com
+thrillerstream.com
 tidalscreen.com
 timedoctor.com
 tinyurl.bz
@@ -13192,6 +13205,7 @@ walmartconnect.com
 wasm.web.mine.tf
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
+wblezhi.com
 weathercheck.digital
 weaveportlabs.com
 web-sdk.smartlook.com
