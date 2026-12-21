@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-21 13:52 UTC
-# Domains: 13394
+# Updated: 2026-12-21 23:55 UTC
+# Domains: 13442
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10002,6 +10002,7 @@
 042fd4a295419af8.com
 042gmail.com
 042vip.com
+0neclaw.com
 0tx.bar
 101player.com
 101reel.com
@@ -10009,6 +10010,7 @@
 12d60.firebaseio.com
 13-5.org
 13-5.ru
+130-94-15-198.sslip.io
 16.fp.us.acr.unruly.co
 185.230.55.145.nip.io
 1ca43.appspot.com
@@ -10048,6 +10050,7 @@
 a-qa3.thd.cc
 a-spy.com
 a-zpoliticsurvey.com
+a.52dsgame.xyz
 a.emb.app
 a.hw.cab
 a.hwa.cab
@@ -10162,6 +10165,7 @@ agent.timedoctor.com
 agent.veriato.com
 ai-nexora.sbs
 ai.lofy.cloud
+ai2.0neclaw.com
 aipythondevs.com
 airbrake.io
 airbridge.io
@@ -10203,6 +10207,7 @@ amazon-cz.eu
 ambiguouscommerce.com
 amepiequipamentos.com.br
 americanvans.com.br
+amhhubweta.com
 amnestyreports.com
 amon.android-monitor.ru
 amon1.android-monitor.ru
@@ -10489,6 +10494,7 @@ app.launchdarkly.com
 app.link
 app.pendo.io
 app.posthog.com
+app.qoamxa.cam
 app.snoopza.com
 app.wap-bianance.cn
 app.xdspy.app
@@ -10502,6 +10508,7 @@ apple-mac-fix-hidden.medium.com
 apple-updates.online
 apple.621uou-kaiyun.cyou
 applefilevault.com
+applewallet.ddnss.de
 application.com
 appnexus.com
 appreciateapp.com
@@ -10586,14 +10593,17 @@ auto-forward.com
 autodiscover.dilex.be
 autodiscover.lexocloud.ch
 autoforward-8433d.firebaseio.com
+av18o.top
 avazutracking.net
 avciemlak.net
 awamisolution.com
 awsapi.io
 axe-net.com
 axinn.secureappsettings.com
+ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws
 azurenetfiles.net
 b.appjiagu.com
+b.cmnm.cc
 b.infosum.net
 b52vn.fun
 b55y.net
@@ -10630,6 +10640,7 @@ beacons.gcp.gvt2.com
 beacons.gvt2.com
 belowground.top
 beneathbreadth.com
+bernamu.my
 best-spy-apps.com
 bestbuy.narrative.io
 bestcarent.org
@@ -10716,6 +10727,7 @@ bypasscommerce.com
 byte-armor.com
 byte-buff.com
 c-phone.ru
+c.0tx.bar
 c.amazon-adsystem.com
 c.appjiagu.com
 c05.45-39-198-18.sslip.io
@@ -10742,6 +10754,7 @@ camper.com
 cancanshentouniubi.cancanst.cfd
 carboniferous.top
 carltonfields.secureappsettings.com
+carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
 cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
@@ -11046,6 +11059,7 @@ dd.localhost.run
 ddcd62e16a428c8e.shop
 ddduuuppp.com
 ddiutilities.com
+ddjbbu.cc
 ddnchecf36.cc
 dealply.com
 deardrill.com
@@ -11139,6 +11153,7 @@ dropboxpdf.com
 drpbx-update.net
 druid.mtrtb.com
 drummerjourney.com
+ds.qavrix.vip
 dtech.adtimizer.co
 dtech.adtimizer.com
 dtech.mtrtb.com
@@ -11244,7 +11259,9 @@ fbtgibbons.secureappsettings.com
 fearevolve.com
 featuregates.org
 feedbackws.apple.com
+feedbuzzly.com
 feiralargodaordem.com.br
+fgbvtrewsd09879809.eu.cc
 fileautumncastle.com
 filecedarcanvas.com
 filecedarwallet.online
@@ -11260,6 +11277,7 @@ fileoceanhammer.sbs
 fileopalvoyage.cyou
 filepearlsignal.com
 fileprairiestudio.com
+filerelay-cloud.sbs
 filerubyfolder.sbs
 files.gobusiness.sbs
 files.prebid.org
@@ -11328,6 +11346,7 @@ fugvksd.oss-cn-hongkong.aliyuncs.com
 fullstory.com
 funcaptcha.com
 funmoodsearch.com
+fvbonk.buzz
 g-pb.silvermob.com
 g.appjiagu.com
 gambale.com.br
@@ -11361,6 +11380,7 @@ glossmagazine.shop
 gmslb.net
 go.urbanairship.com
 goandrozidapk.com
+goatallinsas.com
 goatsandals.com
 golfconcert.com
 gooddaybelt.com
@@ -11395,6 +11415,7 @@ guitarcalculate.com
 gum.criteo.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl
 gw.api.dh.comcast.com
+gxsygz.cn
 gxyrvmd.cfd
 h.appjiagu.com
 h.audigent.com
@@ -11403,6 +11424,7 @@ h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com
 habu.com
 hadronid.net
 haiyu2006.com
+hallo.jiaoyang677.sbs
 haqerra.com
 hawaiiprize.com
 hclsdr.duckdns.org
@@ -11411,6 +11433,7 @@ hdplay247.com
 healthtechfestival.com
 heap.com
 heapanalytics.com
+hello-skids.swdm.my.id
 hellospy.com
 help-team.zendesk.com
 help.spylive360.com
@@ -11455,6 +11478,7 @@ hwa.cab
 hwm.cab
 hws.icu
 hww.cab
+hx.winkbos.top
 hypertracker.com
 hz-service.thd.cc
 hz7.thd.cc
@@ -11608,16 +11632,19 @@ js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
 js-staticdelivery.com
+js.apiforxwork.com
 js.cookie-sync.xyz
 js.intercom.io
 js.tracookiepixel.xyz
 jsecoin.com
+jsyqjj.cc
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws
 kadam.net
 kaipieiaolou.com
 kamalaskoup.org
 kartingrumble.com
 kbmgroup.com
+kcfntc.com
 keissgroup.com
 kenoratravels.com
 key-logger-90fff.firebaseio.com
@@ -11669,6 +11696,7 @@ launchdarkly.com
 launches.appsflyer.com
 lavazza.ch
 lax1.ib.adnxs.com
+lazarusc.cn
 lb.gmslb.net
 lb.id5-sync.com
 lb.theonespy.com
@@ -11918,6 +11946,7 @@ mobile-http-intake.logs.datadoghq.com
 mobile-tracker-data.com
 mobile-tracker-free.com
 mobileanalytics.us-east-1.amazonaws.com
+mobilecare.me
 mobilefonex.com
 mobilenannylogs.com
 mobilerecorder-1277.firebaseio.com
@@ -12002,6 +12031,7 @@ mywebsearch.com
 mzpgfh.uhabq9.com
 n.servidor.in
 n6sm2m.celltracker.io
+nakdlad.cn
 narrative.io
 nativesdks.mparticle.com
 nbnb.fadada.me
@@ -12027,6 +12057,7 @@ newrelic.com
 nexsnield.com
 nexus-websocket-a.intercom.io
 nexus-websocket-b.intercom.io
+nfhz6f2pl1izzr6.icu
 ngc77.com
 nginxmysql.com
 nice-protect.com
@@ -12079,6 +12110,7 @@ office.hw.cab
 office365-secure.com
 oficiospolicia.com
 ogymoggy.firebaseio.com
+okiedokie.b-cdn.net
 okobot-update.com
 okobot.net
 okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
@@ -12171,6 +12203,7 @@ pccvill.com
 pccvioo.com
 pctattletale.com
 pctattletalev2.s3.amazonaws.com
+pdcore01.com
 pdx.saasgw.appdynamics.com
 peer2profit.com
 peercon.org
@@ -12227,6 +12260,7 @@ polygon-c2-relay.com
 popsonglist.com
 portal-apps1.mywire.org
 portal.flexispy.com
+poslaiytw.com
 postbacks.appsflyer.com
 posthog.com
 powerium.net
@@ -12452,6 +12486,7 @@ recognition.acxiom.com
 recorder.smartlook.com
 recovery.md
 redhouzsespace.com
+redirect-ee-com.ccwu.cc
 redline-stealer.com
 refog.com
 refog.de
@@ -12460,6 +12495,8 @@ refog.org
 refugeeinternational.org
 regdev-google.com
 regionconfig.amplitude.com
+regionpost.com
+regiontoday.com
 registermypasskey.com
 reimage.com
 relay1.trackview.net
@@ -12700,6 +12737,7 @@ setupmail-a920.icloudappe.com
 setupmail.icloudappe.com
 sevupdates.info
 sextracker.com
+sfunawngswtg.com
 shadow-logs.com
 shadow-spy.com
 shadowappbundle-default-rtdb.firebaseio.com
@@ -12765,6 +12803,7 @@ snoopza.com
 snowplow.io
 snowplowanalytics.com
 solana-beacon.net
+solidgatedomain.com
 somelitersofblood.pw
 sovrn.com
 sp.analytics.yahoo.com
@@ -12826,6 +12865,7 @@ sse.chyldmonitor.com
 ssl.google-analytics.com
 sslwidget.criteo.com
 sspstats.smartadserver.com
+sss.didinew6.com
 stablesurface.com
 staffcop.com
 stage.spystealth.com
@@ -12855,6 +12895,7 @@ stats.wp.com
 statsigapi.net
 stellarnodegrid1.cyou
 stellarnodegrid8.cyou
+sterlingarchitecturegroup.cc
 stickforgeconnect1245.site
 stpataoliet.com
 strangegarden.org
@@ -12977,6 +13018,7 @@ teramind.co
 ternate.top
 test-client.mobilefonex.com
 test.androidlost.com
+test.lbcdelivery.com
 test.onetouchsecurities.com
 test.refog.com
 testecollider.foxspy.com.br
@@ -13020,6 +13062,7 @@ traccar.org
 trace.agent.datadoghq.com
 track.customer.io
 track.kochava.com
+track.pstmrk.it
 track.roku.com
 track.segmetrics.io
 tracker.bannerflow.com
@@ -13080,6 +13123,7 @@ transmitsecurity.com
 transunion.com
 treasuredata.com
 triaseputeh.com.my
+trigger.translatevv.com
 triplelift.com
 trk.dtignite.com
 trk.jampp.com
@@ -13093,6 +13137,7 @@ trustbastion.com
 trustdevice.ai
 trustsoftware.net
 trustsystemguard.com
+trx9527.eu.cc
 tspjt.com
 tt.spystealth.com
 tt.umobix.com
@@ -13272,6 +13317,7 @@ wecail.com
 werkbit.io
 wethnc067.xyz
 whatsjsme.com
+whcltjkyl.com
 where-is-my-children.firebase.io
 whisperingjessie.com
 whiteops.com
@@ -13292,6 +13338,7 @@ wordzmncount.com
 workaj.com
 worktime.com
 wppspy.tech
+wpsw666a.com
 wrs.clevertap.com
 ws.spylive360.com
 ws.ttspy.com
@@ -13390,6 +13437,7 @@ zeotap.com
 zephyraircon.com
 zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
+zoom.us-us05web-id2721.workers.dev
 zoomcalls.live
 zsder56y0okdv98.atwebpages.com
 zsjr1022.com
