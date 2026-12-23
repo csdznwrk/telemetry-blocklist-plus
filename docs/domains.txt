@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-22 22:38 UTC
-# Domains: 13438
+# Updated: 2026-12-23 04:08 UTC
+# Domains: 13390
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10027,7 +10027,6 @@
 360gq.com
 3dforce.aiv.com.tw
 3dw.com.br
-3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion
 4-dot-all-tracker.appspot.com
 40.fp.us.acr.unruly.co
 43.163.92.32.sslip.io
@@ -10041,6 +10040,8 @@
 60.identitygym.com.au
 677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com
 69-165-75-105.sslip.io
+6j171.up73181.com
+6j213.up73181.com
 6kvses.com
 77tracking.com
 799g.net.br
@@ -10187,7 +10188,6 @@ aiwuuw.com
 ajuda.spylive360.com
 akalabar.com.br
 akedo.gg
-akingump.secureappsettings.com
 alarum.com
 alarum.io
 albertsonsmediagroup.com
@@ -10200,12 +10200,7 @@ ali.panspy.com
 all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
-allegro.kfkfkfk.sbs
 allegro.lunanews.xyz
-allegro.ofert89423.sbs
-allegrolokalnie.allegro-lokalni3843734831.sbs
-allegrolokalnie.o903221.sbs
-allegrolokalnie.o98041.sbs
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10492,7 +10487,6 @@ apk04.spytoapp.com
 apk7.biz
 apm.elastic.co
 apm.instana.io
-apollo.legal-setup.com
 apollospy.com
 app-analytics-v2.snapchat.com
 app-analytics.snapchat.com
@@ -10608,11 +10602,9 @@ auto.c3pool.org
 autoforward-8433d.firebaseio.com
 av18o.top
 avazutracking.net
-avciemlak.net
 awamisolution.com
 awsapi.io
 axe-net.com
-axinn.secureappsettings.com
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws
 azurenetfiles.net
 b.appjiagu.com
@@ -10629,7 +10621,6 @@ back.brunoespiao.com.br
 backup-a71f4.firebaseio.com
 backxercise.com
 bad-shop.net
-baincapital.legal-setup.com
 bam-cell.nr-data.net
 bam.nr-data.net
 bananafastfile.com
@@ -10689,7 +10680,6 @@ bk128.com
 bki-soft.com
 blacklivesmatters.info
 blackon.rest
-blackstone.legal-setup.com
 blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion
 blockc2.io
 blockroster.net
@@ -10731,8 +10721,6 @@ btmob.net
 bugsnag.com
 buhdoc.com
 burntout.top
-buywineonlinecanada.ca
-bx.legal-setup.com
 bypassbirch.com
 bypasscalculate.com
 bypasscommerce.com
@@ -10748,6 +10736,7 @@ c1.panspy.com
 c2.0tx.bar
 c2.portelink.net
 c2.rcx38wltshq2gbdz.lofy.cloud
+c21.xhwlkj.icu
 c85grt98sd.com
 cabinet-comptable-egin.fr
 cabinet.ecohouse-eg.com
@@ -10769,14 +10758,12 @@ camper.com
 campingenfrance.fr
 cancanshentouniubi.cancanst.cfd
 carboniferous.top
-carltonfields.secureappsettings.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
 cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
 cartoondrop.net
 casalemedia.com
-casdqadca.ccwu.cc
 case.185.230.55.145.nip.io
 castle.io
 catchpoint.com
@@ -10788,7 +10775,6 @@ cbsnews.date
 cbumshop.com
 cd.biocatch.com
 cd.signalfx.com
-cdn-gmail.com
 cdn.alphonso.tv
 cdn.amplitude.com
 cdn.branch.io
@@ -10845,7 +10831,6 @@ choclatey.org
 chondritic.top
 chrome-update-required.com
 chromeupdatenow.com
-cifrcore.com
 circana.com
 cisco-appdynamics.com
 citecivilization.com
@@ -10862,7 +10847,6 @@ click-to-continue-verify.net
 click.google-analytics.com
 clickcease.app
 clickonometrics.pl
-client.gob.rest
 client.iesnare.com
 client.mobilefonex.com
 client.spyhide.com
@@ -10984,7 +10968,6 @@ crashlog-upload.com
 crashlytics.com
 crashlyticsreports-pa.googleapis.com
 crashreporter-update.com
-cravath.secureappsettings.com
 cropcritique.com
 crossoverdue.com
 crosswise.com
@@ -11042,7 +11025,6 @@ dahieenloo.com
 damageconsider.com
 damcilarmobilya.com
 damoov.com
-darkforums.ru
 dasdasdikasjdas.click
 data-api.phonedata.me
 data-api.spyzie.com
@@ -11085,7 +11067,6 @@ ddnchecf36.cc
 dealply.com
 deardrill.com
 dearskyyler.com
-debt-concern.com
 decide.mixpanel.com
 dediccatedconsideration.com
 deducedefend.com
@@ -11156,7 +11137,6 @@ dotmetrics.net
 doubleclick.ac
 downapk.spytoapp.com
 download.webwatcherdata.com
-downloads-outlook.com
 downloads.refog.com
 drawbridge.com
 drive-surge.com
@@ -11271,7 +11251,6 @@ fast-mob.com
 fast.appcues.com
 fastlane.rubiconproject.com
 fbcdnads.live
-fbtgibbons.secureappsettings.com
 fearevolve.com
 featuregates.org
 feedbackws.apple.com
@@ -11338,7 +11317,6 @@ flushdata5.hellospy.com
 flushdbd.maxxspy.com
 foamdirection.com
 fogdatascience.com
-foley.secureappsettings.com
 fonemonitor.vip
 fonts-gstatic.net
 forecastgarden.com
@@ -11365,6 +11343,7 @@ g-pb.silvermob.com
 g.appjiagu.com
 gambale.com.br
 gamedb.shop
+gamefortresi.com
 ganeny.site
 gartex.kavilxsec.online
 gateway-ink.amazon.com
@@ -11383,7 +11362,6 @@ getspylix.io
 gfojh7pxbv33e3egmjzq.info
 gigarush.com
 ginuary.com
-githubsecure.com
 glassbox.com
 glassworm-update.com
 glassworm.net
@@ -11429,7 +11407,6 @@ gxsygz.cn
 h.appjiagu.com
 h.audigent.com
 h.online-metrix.net
-h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com
 habu.com
 hadronid.net
 haiyu2006.com
@@ -11445,7 +11422,6 @@ hello-skids.swdm.my.id
 hellospy.com
 help.spylive360.com
 herokuapp.appodeal.com
-hesenexinvest.com
 hetq.org
 highstermobi.com
 highview-partners.com
@@ -11620,15 +11596,12 @@ japan-ja.gwingspassaic.com
 japan.camwhoreslut.com
 japan.gwingspassaic.com
 jellybat.net
-jfrszvm.cfd
 jjspy.com
 jjspy.ml
 jobmarcher.com
 johnshopkin.net
 journeyjest.net
-jp.mocwyl.com
 jpgviewsgst.com
-jpjp.gwingspassaic.com
 jqchinatea.com
 js-agent.newrelic.com
 js-sec.indexww.com
@@ -11676,7 +11649,6 @@ kochava.com
 kokum.ru
 komodia.com
 konferenciya-zoom.com
-kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion
 krogerads.com
 krux.com
 kruxdigital.com
@@ -11707,7 +11679,6 @@ lb.theonespy.com
 lbk-sol.com
 leafconfuse.net
 leanplum.com
-legal-setup.com
 lemonfilewave.com
 lenovo-setup.tk
 lessonhandle.com
@@ -11724,7 +11695,6 @@ link-flux.com
 linkedin-jobs.com
 linkedinns.net
 linkmob.org
-links.githubsecure.com
 links.iterable.com
 lioiamcount.com
 liokida.com
@@ -11772,14 +11742,12 @@ loucosporculturapop.com.br
 loverman.net
 lr-ingest.io
 lragir.org
-lrzbmsk.cfd
 lubodomdlya.com
 lum-res31.luminati.io
 luminati.io
 lumma5b6r.com
 lummac2.com
 lummastealer.com
-lvdgksb.cfd
 lvl99.store
 lwaeh-iteham-alasra.com
 lytics.com
@@ -11795,7 +11763,6 @@ macos-diagnostics.net
 macos-disk-space.medium.com
 macrodrop.net
 macromint.net
-maddyseaproom.com
 mads.amazon.com
 mads.freewheel.tv
 magicupdate.cfd
@@ -11945,7 +11912,6 @@ monespacevideos.com
 monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
-morganlewis.legal-setup.com
 morkovka.cn
 mortgageandcapitalfinance.com.au
 motorolasolutions.com
@@ -12100,7 +12066,6 @@ ogymoggy.firebaseio.com
 okiedokie.b-cdn.net
 okobot-update.com
 okobot.net
-okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
 olandokiw.com
 olurdaolurdediler.shop
 onceuponatime1381.com
@@ -12170,7 +12135,6 @@ parkourbus.com
 party.hk.com
 patient-recipe-e9ce.wertooo174.workers.dev
 patternperiod.com
-paulhastings.secureappsettings.com
 pawns.app
 pb.yieldlab.net
 pc.backupsoft.eu
@@ -12193,7 +12157,6 @@ peercon.org
 peinturesprovencales.fr
 pendo.io
 penlink.com
-pennmutual.secureappsettings.com
 penslice.com
 pentest.horusoc.com
 peoplecloud.epsilon.com
@@ -12399,7 +12362,6 @@ prozhe.vip
 ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
-pt-relay.himatinoorcikiw.workers.dev
 pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev
 pub.tappx.com
@@ -12431,7 +12393,6 @@ qakbot-update.com
 qakbot.net
 qbot-c2.net
 qczpay.com
-qdyzkj.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
@@ -12514,8 +12475,6 @@ richpush.co
 rl.dc.rubiconproject.com
 rlcdn.com
 rncdn1.com
-rnicrosoft--365.com
-rnicrosoftonline-auth.com
 robbyxs.duckdns.org
 rockalab.com
 rodcdavis.com
@@ -12649,7 +12608,6 @@ searchservice.cfd
 sec.jmjc.com.au
 secondclone-2d312.firebaseio.com
 secure.adnxs.com
-secureappsettings.com
 securebackuponline.net
 securedocumentaccess.sfo3.digitaloceanspaces.com
 securemetrics.apple.com
@@ -12682,7 +12640,6 @@ sentry-product-new.bbrp.co
 sentry.io
 sentrypc.net
 seon.io
-seputaewisata.com
 servedbyopenx.com
 server.androidmonitor.com
 server.bidstack.com
@@ -12733,7 +12690,6 @@ shadow-logs.com
 shadow-spy.com
 shadowappbundle-default-rtdb.firebaseio.com
 shadowlogspanel.firebaseio.com
-shandongdongzhi.com
 shareitwork.com
 sharethere.net
 sharethrough.com
@@ -12741,9 +12697,7 @@ sherathis.com
 shinko-print-th.co
 shoeshowmega.bigbullmarketing.com
 shortlinkcut.link
-shumaker.secureappsettings.com
 shwdll.eu.cc
-sidley.secureappsettings.com
 siga.ufpso.edu.co
 signalfx.com
 signifyslight.com
@@ -12787,7 +12741,6 @@ smsandcalltracker.firebaseio.com
 smsurvey.com
 snackarcincdn.com
 snackmedia.com
-snake.hkg.bcebos.com
 snapplace.com
 sncmedia.net
 snoopza.com
@@ -12917,7 +12870,6 @@ surveymonkey.com
 surveys.medallia.com
 suvcceepdffiles.cfd
 svlogin.asia
-swatantradisha.com
 swrve.com
 swscan.apple.com
 syd.saasgw.appdynamics.com
@@ -12999,7 +12951,6 @@ telemetry.roborock.com
 telemetry.samsungsmarthome.com
 telemetry.v.dropbox.com
 telemetry.wyze.com
-tempestransom.com
 tempo-prod-04-prod-us-east-0.grafana.net
 tensorforgegrid1.lol
 tensorforgegrid3.lol
@@ -13276,6 +13227,7 @@ vstecsai.com.my
 vys.me
 w809.com
 wallet-security-check.net
+walletalert.app
 walletconnect.cxkoda.xyz
 walmartconnect.com
 wasm.web.mine.tf
@@ -13402,6 +13354,7 @@ xmode.io
 xmrig.com
 xmxdh.com
 xmyevq.birxpk.com
+xncdvoghwing.mygamesonline.org
 xnore.com
 xnspy.com
 xp.apple.com
@@ -13431,7 +13384,6 @@ zefqywfresghjkgvgtezsa.abifeedsa.com
 zendrive.com
 zeotap.com
 zephyraircon.com
-zinsmehrmorketse.net
 zion-telemetry.api.cnn.io
 zoom.us-us05web-id2721.workers.dev
 zoomcalls.live
