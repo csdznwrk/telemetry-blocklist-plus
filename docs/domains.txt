@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-23 04:08 UTC
-# Domains: 13390
+# Updated: 2026-12-23 12:54 UTC
+# Domains: 13401
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10468,6 +10468,7 @@ api.wurfl.io
 api.xmode.io
 api.xtremepush.com
 api.zendrive.com
+api.zfighterhub.com
 api007.foxspy.com.br
 api1.easydoc.info
 api2.amplitude.com
@@ -10584,6 +10585,7 @@ asyncrat.com
 atatus.com
 atomicstealer.com
 ats.rlcdn.com
+attainhealtha.com
 au-club.top
 audigent.com
 auracorp.cfd
@@ -10758,6 +10760,8 @@ camper.com
 campingenfrance.fr
 cancanshentouniubi.cancanst.cfd
 carboniferous.top
+careernet.co.kr
+careers-surveillance-jacob-grown.trycloudflare.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
 cart-registration-payment-6267786202.asarico21.com
@@ -11257,6 +11261,7 @@ feedbackws.apple.com
 feedbuzzly.com
 feiralargodaordem.com.br
 fentanylfacta.com
+ferrofazestruturas.com.br
 fgbvtrewsd09879809.eu.cc
 fileautumncastle.com
 filecedarcanvas.com
@@ -11411,6 +11416,7 @@ habu.com
 hadronid.net
 haiyu2006.com
 hallo.jiaoyang677.sbs
+hanakk.co.kr
 haqerra.com
 hawaiiprize.com
 hdfdsi84j3h.top
@@ -11561,6 +11567,7 @@ install.mspy.com
 installcore.com
 instana.io
 integ.euid.eu
+intentba.com
 intentdata.bombora.com
 intercom-clicks.com
 intercom.io
@@ -11860,6 +11867,7 @@ metrics.gfycat.com
 metrics.govexec.com
 metrics.icloud.com
 metrics.mzstatic.com
+mfa-access-vm1lfrev.marktpleinen.com
 mflx.biz
 mfx-track.mobilefuse.com
 mfx.mobilefuse.com
@@ -12620,6 +12628,7 @@ seed3.xyzandthehomebois.com
 seg.audigent.com
 segment-cdn.producthunt.com
 segmentapis.com
+sej.co.jp
 selectedpazzle.com
 selusogrowh.com
 semaphoric.top
@@ -12748,6 +12757,7 @@ snowplow.io
 snowplowanalytics.com
 solana-beacon.net
 solidgatedomain.com
+solidity-foundry-kit.surge.sh
 somelitersofblood.pw
 sovrn.com
 sp.analytics.yahoo.com
@@ -13231,6 +13241,7 @@ walletalert.app
 walletconnect.cxkoda.xyz
 walmartconnect.com
 wasm.web.mine.tf
+water26.sportsontheweb.net
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
 wblezhi.com
