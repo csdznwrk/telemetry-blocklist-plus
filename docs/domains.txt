@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-23 12:54 UTC
-# Domains: 13401
+# Updated: 2026-12-23 22:26 UTC
+# Domains: 13426
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10121,6 +10121,7 @@ admin.ayxpg.com
 admin.baijia.party
 admin.flexispy.com
 admin.mtrtb.com
+admin.secportal.cyou
 ads-game-187f4.firebaseapp.com
 ads-impressions.com
 ads-monitor.xyz
@@ -10225,6 +10226,7 @@ amp.1rx.io
 ams1.b.adnxs.com
 anakpan.tech
 analisisgov.com
+analsissecu.com
 analytics-fe.digital-cloud-prem.medallia.eu
 analytics-production.hapyak.com
 analytics.adpost.org
@@ -11204,6 +11206,7 @@ engagebaay.app
 engagebay.app
 engine.factual.com
 enjoymultiplecats.com
+ensuvfcglbzdbrhzvzyj.supabase.co
 enterprise.cerberusapp.com
 epsilon.com
 epsilonpeoplecloud.com
@@ -11344,6 +11347,7 @@ fullstory.com
 funcaptcha.com
 funmoodsearch.com
 fvbonk.buzz
+fwcms.mlvt.gov.kh
 g-pb.silvermob.com
 g.appjiagu.com
 gambale.com.br
@@ -11373,6 +11377,7 @@ glassworm.net
 global.uidapi.com
 globaldatapoints.com
 glossmagazine.shop
+glyphsrc.net
 gmslb.net
 go.urbanairship.com
 goandrozidapk.com
@@ -11427,6 +11432,7 @@ heapanalytics.com
 hello-skids.swdm.my.id
 hellospy.com
 help.spylive360.com
+helpdeskus01.com
 herokuapp.appodeal.com
 hetq.org
 highstermobi.com
@@ -11705,6 +11711,7 @@ linkmob.org
 links.iterable.com
 lioiamcount.com
 liokida.com
+liquityv2.app
 live3.eu.steerpath.net
 liveramp.com
 liveramp.net
@@ -11952,6 +11959,7 @@ mushub.cfd
 mxspy.com
 my-spy-a9c92.firebaseio.com
 my-uz-soliq.com
+my.1password-support.at
 my.a-spy.com
 my.aispyer.com
 my.copy9.com
@@ -11966,6 +11974,7 @@ my.mrec24.com
 my.mspyonline.com
 my.mtoolapp.net
 my.nexspy.com
+my.password-support.co
 my.phonsee.com
 my.securechildren.online
 my.snoopza.com
@@ -12027,6 +12036,7 @@ nielseniq.com
 ninanesrandfar.com
 ninjatech.io
 nitlebuf.com
+nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion
 nmtracking.netflix.com
 noas.adtimizer.co
 noas.impchkdsp.com
@@ -12130,6 +12140,7 @@ pagead2.googlesyndication.com
 pair-api.google.com
 pair.google.com
 panel-aura.shop
+panel.sourcekit.su
 panel.spy24.net
 panel24.org
 panorama.io
@@ -12171,6 +12182,7 @@ peoplecloud.epsilon.com
 pepperdominate.com
 perfectgrillrecipes.com
 performance.now
+performancemaleaustralia.com
 permutive.app
 permutive.com
 petal-ads.com
@@ -12532,6 +12544,7 @@ s9gxw8.com
 sa1atik.cn
 sabineriverbook.com
 sabineriverbook.wesferguson.net
+sabis.net
 sacrificeprincipal.net
 saddestcry.lat
 safaribrowserupdate.com
@@ -12615,12 +12628,14 @@ searchagent.cfd
 searchservice.cfd
 sec.jmjc.com.au
 secondclone-2d312.firebaseio.com
+secportal.cyou
 secure.adnxs.com
 securebackuponline.net
 securedocumentaccess.sfo3.digitaloceanspaces.com
 securemetrics.apple.com
 securemetrics.apple.com.cn
 securesoftkeys.com
+securitycenter.ink
 sedotracker.com
 seed1.xyzandthehomebois.com
 seed2.xyzandthehomebois.com
@@ -12722,11 +12737,14 @@ site.freezee.site
 sitei-mprove.net
 siteimproveanalytics.com
 siteimproveanalytics.io
+sitesinisertanocakci.com.tr
 sitioniemeyer.com.br
 skadnetwork.apple.com
 skegeegurll.wixstudio.io
+skjgquhjla.cn
 sklstech.com
 sky-borders.com
+skytiles.net
 sl360-7ba65.firebaseio.com
 slankom.com
 slotbid.a-mo.net
@@ -12759,6 +12777,8 @@ solana-beacon.net
 solidgatedomain.com
 solidity-foundry-kit.surge.sh
 somelitersofblood.pw
+sourcekit.su
+sourcekit.systems
 sovrn.com
 sp.analytics.yahoo.com
 sp.kuuvv.com
@@ -12979,6 +12999,7 @@ testecollider.foxspy.com.br
 testmacher.de
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 tg.deviceauthorize.com
+tgtool.vip
 tgvcsw65243.eu.cc
 thd.cc
 thefirmos.com
@@ -13231,6 +13252,7 @@ vkywndhumm.al0yoga.com
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vnwcou4.top
 volasim.com
+vonuti.com
 vscode-extension-update.net
 vsdhjjt.club
 vstecsai.com.my
@@ -13354,12 +13376,14 @@ www.ttjj.tk
 www.vys.me
 www.webwatchernow.com
 wx.weiguanai.cn
+wy.rxs8.cn
 x-mode.io
 x.pgv4.com
 x1panel.com
 xad.com
 xasmhg.com
 xauditor.tower369.com
+xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion
 xifununozerarepine.online
 xmode.io
 xmrig.com
@@ -13380,6 +13404,7 @@ yektenet.com
 yeni-safak.com
 yieldmo.com
 ymetrica1.com
+ynyihexinyong.com
 yonataxi.at
 yorkyokrk.sfo3.digitaloceanspaces.com
 youtubecard.com
