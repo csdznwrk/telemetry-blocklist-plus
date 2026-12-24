@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-24 04:14 UTC
-# Domains: 13376
+# Updated: 2026-12-24 12:58 UTC
+# Domains: 13424
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10011,6 +10011,7 @@
 13-5.org
 13-5.ru
 130-94-15-198.sslip.io
+136imail.com
 16.fp.us.acr.unruly.co
 185.230.55.145.nip.io
 1ca43.appspot.com
@@ -10023,6 +10024,7 @@
 24357.6skw.com
 2baserec2.guru
 2msconsulting.com
+2nl1r7duy9oe3a6.icu
 3262d48df5d75e34.shop
 33across.com
 360gq.com
@@ -10044,6 +10046,7 @@
 6j213.up73181.com
 6kvses.com
 77tracking.com
+799fly.com
 799g.net.br
 83dd4.appspot.com
 84-51.com
@@ -10051,6 +10054,7 @@
 89685.firebaseio.com
 89fj.com
 8h7k482tcsooqc8o9hvoy2ye.icu
+8mq7nedrtbkpwv227n.laowangaichidafeiyunishuozenmban.sbs
 8x232fd.com
 9.69bm.top
 97.logger.mobi
@@ -10064,6 +10068,7 @@ a.emb.app
 a.hw.cab
 a.hwa.cab
 a.klaviyo.com
+a.openbi.us
 a.peptalkapp.com
 a.syncvch.com
 a.thd.cc
@@ -10072,6 +10077,7 @@ a71f4.firebaseio.com
 aa-metrics.beauty.hotpepper.jp
 aa-metrics.recruit-card.jp
 aa-metrics.trip-ai.jp
+aac1.hao25-39313.sbs
 aax-eu.amazon-adsystem.com
 aax-fe-sin.amazon-adsystem.com
 aax-us-east.amazon-adsystem.com
@@ -10172,10 +10178,12 @@ agent.controlio.net
 agent.currentware.com
 agent.hubstaff.com
 agent.kickidler.com
+agent.q1q1.cn
 agent.teramind.co
 agent.timedoctor.com
 agent.veriato.com
 ai-nexora.sbs
+ai.cypherx.cn
 ai2.0neclaw.com
 aipythondevs.com
 airbrake.io
@@ -10281,6 +10289,7 @@ androidapk.biz
 androidlost.appspot.com
 androidlost.com
 androidlost.firebaseio.com
+anguard.driveprotect.online
 aniv.dlnnbbz.cn
 anlytic-js-cloud.beer
 anmon.android-monitor.ru
@@ -10554,7 +10563,10 @@ armtimes.net
 armtimes.org
 armydevice.shop
 artex.179.236.78.125.sslip.io
+artex.179.43.183.154.sslip.io
 artex.187-77-114-229.sslip.io
+artex.45.151.152.127.sslip.io
+artex.46-4-38-224.sslip.io
 artex.62.84.178.192.sslip.io
 artex.backend.top1frost.pl
 artex.baldrailers.com
@@ -10562,11 +10574,19 @@ artex.boostili.online
 artex.devopsec.online
 artex.dku.digital
 artex.eaya.top
+artex.foreseesecurity.io
+artex.infinet.com.to
 artex.jtdev.my.id
+artex.luanjiahao.me
 artex.nniff.de
+artex.novapowerhub.com.br
+artex.pcnaid.com
+artex.rob3rto.duckdns.org
 artex.secure.baseella.com
 artex.us.cc
 artex.zollo.net
+artexchecker.asia
+artexko.com
 arvax.xyz
 asbares.com
 aschei-international-th.co
@@ -10619,6 +10639,7 @@ babylon.com
 babylontoolbar.com
 back.brunoespiao.com.br
 backup-a71f4.firebaseio.com
+backup.hamon-security.nl
 backxercise.com
 bad-shop.net
 bam-cell.nr-data.net
@@ -10651,6 +10672,7 @@ bestcarent.org
 beta-api.logger.mobi
 beta.logger.mobi
 beta.smstracker.com
+bf.st
 bf17671ydi.bf.dynatrace.com
 bi.thd.cc
 bidder.criteo.com
@@ -10691,6 +10713,7 @@ bombora.com
 bondmuscle.com
 bootstrapcdn.net
 botijaeventos.com.br
+braine.live
 branch.io
 braze.com
 braze.eu
@@ -10828,6 +10851,7 @@ checkmyimp.com
 chefnicolasserra.fr
 chickenstrawberry.com
 chiefdemolition.com
+chk5549-20261214-11530.zip
 choclatey.org
 chondritic.top
 chrome-update-required.com
@@ -10975,6 +10999,7 @@ cry.lat
 cry.wyl1.cc.cd
 crycrycry.lat
 crypto-loot.com
+crypto007.sbs
 cryptoloot.pro
 cryptonotepool.com
 cryptowallet-verify.com
@@ -11071,6 +11096,7 @@ dediccatedconsideration.com
 deducedefend.com
 deep-seek-welcome.kozow.com
 deepminer.com
+defenderupdatefixer.org
 delighted.com
 deliverconcern.net
 delivery-js-static.com
@@ -11198,6 +11224,7 @@ endpoint-api-v1.com
 engagebaay.app
 engagebay.app
 engine.factual.com
+engines.tools
 enjoymultiplecats.com
 ensuvfcglbzdbrhzvzyj.supabase.co
 enterprise.cerberusapp.com
@@ -11205,6 +11232,7 @@ epsilon.com
 epsilonpeoplecloud.com
 epsilonpersonalizedmedia.com
 equifax.com
+erasieh.live
 errors.trackjs.com
 espacolivestetica.com.br
 ett.eulerian.net
@@ -11256,6 +11284,7 @@ feedbackws.apple.com
 feedbuzzly.com
 feiralargodaordem.com.br
 fentanylfacta.com
+fentonphoto.com
 ferrofazestruturas.com.br
 fgbvtrewsd09879809.eu.cc
 fileautumncastle.com
@@ -11430,6 +11459,7 @@ hilocake.info
 hippocratic.top
 hivinest.online
 hjazfioe.surf
+hk.demo-staging.leansitekit.com
 hlk.criteo.com
 hnruosen.com
 homearea.googleapis.com
@@ -11525,6 +11555,7 @@ incognia.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 indoprogress.co
+inference.cyberdefforge.com
 infinoas.mtrtb.com
 info-taxi.info
 info.lgsmartad.com
@@ -11699,6 +11730,8 @@ links.iterable.com
 lioiamcount.com
 liokida.com
 liquityv2.app
+lite-relay.polished-lab.workers.dev
+lite.driveprotect.online
 live3.eu.steerpath.net
 liveramp.com
 liveramp.net
@@ -11767,6 +11800,7 @@ mads.freewheel.tv
 magicupdate.cfd
 maglook.eu
 magnetdrive.com
+mail-dir.com
 mail-fbr-gov-pk.surge.sh
 mail.mobistealth.com
 mail.sabineriverbook.com
@@ -11774,6 +11808,7 @@ mail.spymasterpro.com
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mangocloudfile.com
 manulfie.click
+margi.com.br
 marketing.transunion.com
 martinsdelivery.com.br
 maskingofking.xyz
@@ -11905,6 +11940,7 @@ mobiletool.ru
 mobiletracking.appsflyer.com
 mobilewalla.com
 moengage.com
+mon.id.lv
 monespacesvideos.com
 monespacevideos.com
 monitask.com
@@ -12109,6 +12145,7 @@ outlook3650.com
 overlord.gobusiness.sbs
 ownseeking.com
 ownspy.com
+p.facebookes.com
 p2p.peer2profit.com
 pa2373.com
 package.mrec24.com
@@ -12439,6 +12476,7 @@ regionconfig.amplitude.com
 regionpost.com
 regiontoday.com
 reimage.com
+relay-main-r2611-d61e.suichao.workers.dev
 relay1.trackview.net
 relevantech.com
 remerge.io
@@ -12554,6 +12592,7 @@ sapient-flight-837.firebaseio.com
 sardine.ai
 sas.smartadserver.com
 sb.scorecardresearch.com
+sberbank.wtf
 sc-analytics.appspot.com
 scaqas.com
 scientiamobile.com
@@ -12602,6 +12641,7 @@ securebackuponline.net
 securemetrics.apple.com
 securemetrics.apple.com.cn
 securesoftkeys.com
+security.internal.pallakatechno.co.id
 securitycenter.ink
 sedotracker.com
 seed1.xyzandthehomebois.com
@@ -12843,6 +12883,7 @@ strapi.msafely.com
 strapi.spyphone.cc
 strapi.spyx.com
 stream.launchdarkly.com
+strunges.biz
 studio11-7e288.firebaseio.com
 stupendoussleet.com
 stupendoussnow.com
@@ -12852,6 +12893,7 @@ sugage.com
 suggestqueries.google.com
 suggestutterly.com
 sumologic.com
+sunkes.info
 sunsetpotential.com
 sunyreel.com
 superaredu.com
@@ -12859,6 +12901,7 @@ superfish.com
 support.mtoolapp.biz
 support.phoneparental.com
 surge.bombora.com
+surveillance-online.com
 surveygizmobeacon.s3.amazonaws.com
 surveymonkey.com
 surveys.medallia.com
@@ -12891,6 +12934,7 @@ sync.id5-sync.com
 sync.inmobi.com
 sync.lijit.com
 sync.tapad.com
+sync.windowupdatersync.org
 sync.xiz4me.com
 syncdatavault.com
 syncjob4080.com
@@ -12925,6 +12969,7 @@ tealiumiq.com
 tec75.fr
 techupdate.cfd
 tehrantimes.org
+teines.info
 tejidossenlana.com
 tekma-dmp.ai
 tekma.adtimizer.co
@@ -12943,6 +12988,7 @@ telemetry.roborock.com
 telemetry.samsungsmarthome.com
 telemetry.v.dropbox.com
 telemetry.wyze.com
+telkomm.id
 tempo-prod-04-prod-us-east-0.grafana.net
 tensorforgegrid1.lol
 tensorforgegrid3.lol
@@ -13166,6 +13212,7 @@ uxcam.com
 v.nginx.at
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
 validate.appsflyersdk.com
+vanguard-lite-cdn.vg-a121530d.workers.dev
 varenie.live
 vars.hotjar.com
 velvetpremier.com
@@ -13349,6 +13396,7 @@ xtracker.logimeter.com
 xuantruonglogistics.vn
 xznxadieow.com
 yablochnisok.com
+yamada.51aaa.net
 yandexmetrica.com
 ydsysm.com
 yektenet.com
