@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-25 12:51 UTC
-# Domains: 13518
+# Updated: 2026-12-25 22:19 UTC
+# Domains: 13537
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10011,6 +10011,7 @@
 101reel.com
 102015.37appdh.de
 10wu75x8.wangzhizxk6.sbs
+12-25.zip
 124094_ejxgv4sknak7xe0tzq2q.908hnjb3.top
 12d60.appspot.com
 12d60.firebaseio.com
@@ -10710,6 +10711,7 @@ bidder.sharethrough.com
 bidmachine.io
 bidswitch.net
 bijingzhilu.com
+bikes-slightly-audio-median.trycloudflare.com
 bilineate.top
 billing.umobix.com
 binance.click
@@ -10724,6 +10726,7 @@ bitly.bz
 bitly.tel
 bitly.tw
 bitly.zone
+bito.li
 bitter-snowflake-5d40.ptcl-gov-pk.workers.dev
 bizarreclassify.com
 bizmonit.com
@@ -10830,6 +10833,8 @@ cbsnews.date
 cbumshop.com
 cd.biocatch.com
 cd.signalfx.com
+cdn-gitserver.cc
+cdn-giuwin.net
 cdn.alphonso.tv
 cdn.amplitude.com
 cdn.branch.io
@@ -11260,6 +11265,7 @@ embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
+empresariialklarmx.com
 endpoint-api-v1.com
 engagebaay.app
 engagebay.app
@@ -11372,6 +11378,7 @@ flexible-networks.com
 flexibleelevator.com
 flexispy.com
 flibbertigibbet.top
+florida-yes.com
 flower.snoopza.com
 fls.amazon.com
 flurry.com
@@ -11474,6 +11481,7 @@ grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
 guestspy.com
+gufitu.com
 guitarcalculate.com
 gum.criteo.com
 gw.api.dh.comcast.com
@@ -11500,6 +11508,7 @@ help.spylive360.com
 helpdeskus01.com
 herokuapp.appodeal.com
 hetq.org
+hgnklghtu.top
 highstermobi.com
 hilocake.info
 hippocratic.top
@@ -11675,8 +11684,10 @@ ixhtb.s9gxw8.com
 izapk.xyz
 izspy-1313.firebaseio.com
 jailbreak-gateway.thd.cc
+jakeve.com
 jampp.com
 japan-ja.gwingspassaic.com
+japangov.japanese.biz.id
 jardinmarket.fr
 javediqbal788.nayatel.net
 jellybat.net
@@ -11687,6 +11698,7 @@ jobmarcher.com
 johnshopkin.net
 journeyjest.net
 jpgviewsgst.com
+jqzwex.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11725,6 +11737,7 @@ kiriosyka.com
 kissmetrics.com
 kjnhhh.fthbkj.cn
 kkeyyou.cc
+kkjhdasld.com
 kkyc-jp.co
 klaviyo.com
 klg.a-spy.com
@@ -12008,6 +12021,7 @@ mobiletracking.appsflyer.com
 mobilewalla.com
 moengage.com
 mon.id.lv
+moneta365.sbs
 monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
@@ -12095,6 +12109,7 @@ near.co
 near.com
 nearintelligence.com
 neatspy.vip
+needle.483rm5yr.cyou
 neihite.cc
 nemospy.com
 neswnsssn.click
@@ -12584,6 +12599,7 @@ rncdn1.com
 robbyxs.duckdns.org
 rockalab.com
 rodcdavis.com
+rojuso.com
 roku.conviva.com
 rollbar.com
 rollstrech.com
@@ -12920,6 +12936,7 @@ spyzie-a.firebaseio.com
 spyzie.com
 sqhd1kytsqd32h735vu02.site
 sqlserver-sqlite.com
+sqwas.shapelie.com
 srv4-imonitor365-space.imonitorsoft.com
 ssc-cms.33across.com
 ssc.33across.com
@@ -13202,6 +13219,7 @@ trustbastion.com
 trustdevice.ai
 trustsoftware.net
 trustsystemguard.com
+trx1.lol
 trx9527.eu.cc
 tspjt.com
 tt.spystealth.com
@@ -13514,6 +13532,7 @@ zendrive.com
 zeotap.com
 zephyraircon.com
 zion-telemetry.api.cnn.io
+zjxqav.com
 zoom.us-us05web-id2721.workers.dev
 zoomcalls.live
 zsjr1022.com
