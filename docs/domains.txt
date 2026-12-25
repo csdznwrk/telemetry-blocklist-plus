@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-25 03:56 UTC
-# Domains: 13517
+# Updated: 2026-12-25 12:51 UTC
+# Domains: 13518
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -11040,7 +11040,6 @@ cs-repl.com
 cs.cobaltstrike.com
 cuebiq.com
 currentware.com
-cushiondrum.com
 customer.io
 cuturl.app
 cuturl.space
@@ -11297,6 +11296,7 @@ events.platc-tester.com
 events.segment.io
 events.split.io
 evt17.com
+ex0tqccmfg2qwv8.icu
 exapi-apac.rubiconproject.com
 exapi-eu.rubiconproject.com
 exapi-us-east.rubiconproject.com
@@ -13295,6 +13295,7 @@ utdid.taobao.com
 uu01webzoom.us
 uu03webzoom.us
 uxcam.com
+uyuiu.icu
 v.nginx.at
 v342.cc
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
