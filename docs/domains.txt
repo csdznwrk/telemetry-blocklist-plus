@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-26 12:09 UTC
-# Domains: 13493
+# Updated: 2026-12-26 21:14 UTC
+# Domains: 13507
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10045,6 +10045,7 @@
 45.145.12.163.sslip.io
 455558.loan
 4info.com
+504e1aea.host.njalla.net
 5111111.xyz
 51degrees.com
 54165.360p3.cn
@@ -10792,6 +10793,7 @@ cabinet.vegosm.ru
 cabinet.vkur.se
 cabinet.vkur1.se
 cabs.thomsonreuters.com
+cache.nikkelauncher.com
 cakesdrum.com
 calibrated.cfd
 calmbase.org
@@ -11348,6 +11350,7 @@ filesapphiretower.cyou
 filesilverharbor.com
 fileswaper.com
 filevelvettractor.sbs
+finals-nelson-eval-rounds.trycloudflare.com
 finalsalami.com
 find-my-phone-prod.herokuapp.com
 findmyphone.mangobird.com
@@ -11395,6 +11398,7 @@ fptls.com
 fra.saasgw.appdynamics.com
 france-24.news
 france-registre.com
+freeassange.tech
 freebiebingo.com
 freemobilespy.net
 freespyapp.com
@@ -11480,6 +11484,7 @@ hadronid.net
 haiyu2006.com
 hallo.jiaoyang677.sbs
 hanakk.co.kr
+hans-beaver-bars-mariah.trycloudflare.com
 haqerra.com
 harder-smoke-transparent-index.trycloudflare.com
 hdfdsi84j3h.top
@@ -11676,6 +11681,7 @@ japangov.japanese.biz.id
 jardinmarket.fr
 javediqbal788.nayatel.net
 jellybat.net
+jihiha.com
 jjspy.com
 jjspy.ml
 jkom.jushihui.net
@@ -12087,6 +12093,7 @@ near.co
 near.com
 nearintelligence.com
 neatspy.vip
+necessarily-starts-descending-black.trycloudflare.com
 needle.483rm5yr.cyou
 neihite.cc
 nemospy.com
@@ -12110,6 +12117,7 @@ ngc77.com
 nginxmysql.com
 nice-protect.com
 nielseniq.com
+nikkelauncher.com
 ninanesrandfar.com
 ninjatech.io
 nitlebuf.com
@@ -12134,6 +12142,7 @@ notableexam.org
 notifications-pa.googleapis.com
 notify.bugsnag.com
 notifyme.network
+notimundo.press
 notionnowadays.com
 noujx.s9gxw8.com
 novoservidor2026.com
@@ -12303,6 +12312,7 @@ polygon-c2-relay.com
 popsonglist.com
 portal.flexispy.com
 portal.xhtd816a.cc
+portalbillingonline.com
 poslaivtw.com
 poslaiytw.com
 postbacks.appsflyer.com
@@ -12455,6 +12465,7 @@ prozhe.vip
 ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
+pub-38c23020e9a6408d9621b63410ce4736.r2.dev
 pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev
 pub.tappx.com
@@ -12566,6 +12577,7 @@ rewkzc.com
 rhp.wmcrhk.asia
 rhythmone.com
 richpush.co
+ripe-finals-elliott-quantum.trycloudflare.com
 rl.dc.rubiconproject.com
 rlcdn.com
 rncdn1.com
@@ -12586,6 +12598,7 @@ rp.sharethrough.com
 rrspy.com
 rs.fullstory.com
 rs.rudderstack.com
+rt-english.com
 rtax.criteo.com
 rtb.openx.net
 rtc.ttspy.com
@@ -13387,6 +13400,7 @@ wss.findmykids.org
 wsymetals.com
 wurfl.io
 wuvtl.com
+wvvw-cliente.asesoriaenlinea-web.click
 ww.4551495684540239975514956845402399.djdhd.cn
 ww1.1topspy.com
 ww2.hallmanlindsay.com
