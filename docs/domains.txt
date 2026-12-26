@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-26 03:55 UTC
-# Domains: 13491
+# Updated: 2026-12-26 12:09 UTC
+# Domains: 13493
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10057,6 +10057,7 @@
 60.identitygym.com.au
 62522.3553sf.com
 638558422416662.hupai007.cn
+643.cc
 69-165-75-105.sslip.io
 6j171.up73181.com
 6j213.up73181.com
@@ -11536,6 +11537,7 @@ hypertracker.com
 hz-service.thd.cc
 hz7.thd.cc
 hzdy.birxpk.com
+hzzdqc.com
 i.189190.cfd
 i.cocospy.com
 i.fonemonitor.co
