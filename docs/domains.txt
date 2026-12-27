@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-27 03:35 UTC
-# Domains: 13460
+# Updated: 2026-12-27 12:23 UTC
+# Domains: 13500
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10109,6 +10109,7 @@ aax-eu.amazon-adsystem.com
 aax-fe-sin.amazon-adsystem.com
 aax-us-east.amazon-adsystem.com
 aax.amazon-adsystem.com
+abehraznia.com
 abloadies.com
 abod.freeboxos.fr
 absolutesoftsystem.in
@@ -10128,6 +10129,7 @@ acr.unruly.co
 action.metaffiliation.com
 actioniq.com
 activtrak.com
+actuarylife.com
 ad.ad-stir.com
 ad.centrum.cz
 ad.crwdcntrl.net
@@ -10708,6 +10710,7 @@ bincdi.birxpk.com
 biocatch.com
 birxpk.com
 bit-ly.site
+bitacoradealquimia.com
 bitly.bz
 bitly.tel
 bitly.tw
@@ -10724,18 +10727,22 @@ blndl4kr.wuaixkw2.sbs
 blockc2.io
 blockroster.net
 blog.ikeymonitor.com
+bluebeam.us.com
 bluecatswebapistage.apphb.com
 blueconic.com
 blurspy.com
+bnbcpa.com
 bombora.com
 bondmuscle.com
 bootstrapcdn.net
 botijaeventos.com.br
+bounce-zem.centrallms.com
 braine.live
 branch.io
 braze.com
 braze.eu
 breadgroomer.com
+brightandswift.com
 brightdata.com
 brightmountainmedia.com
 brilliant-flame-585.firebaseio.com
@@ -10812,6 +10819,7 @@ catwatchful-e03b8-2.firebaseio.com
 catwatchful-e03b8.firebaseio.com
 catwatchful.com
 cazar.cc
+cbumshop.com
 ccbjodhpur.bank.in
 cd.biocatch.com
 cd.signalfx.com
@@ -10854,6 +10862,7 @@ cellphoneservices.info
 celltracker.mobi
 celltrackernew.firebaseio.com
 celular007.s3.amazonaws.com
+centrallms.com
 centralwildcats.com
 cerberus-app.com
 cerberusapp.com
@@ -10875,6 +10884,7 @@ chromeupdatenow.com
 circana.com
 cisco-appdynamics.com
 citecivilization.com
+citifiedsports.com
 clarityws.org
 claudecodedoc.squarespace.com
 cleanmymacos.org
@@ -11398,6 +11408,7 @@ freewheel.tv
 fruit9.wiki
 fsbrf.org
 ftp.info-taxi.info
+fucccckkkthisshitisagain.com
 fuchou.app
 fullstory.com
 funcaptcha.com
@@ -11420,6 +11431,7 @@ gcdsdk.appsflyer.com
 gelora.org
 genderconference.org
 generator-qrcode.online
+gentle-dew-e922.avsecurity.workers.dev
 get.snoopza.com
 getfeedback.com
 getmspy.net
@@ -11452,11 +11464,14 @@ googlplay.store
 gormandize.top
 gotenpublishing.com
 gotruemotion.com
+gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
 gracenote.com
 grafana.net
 gravy.ai
 gravyanalytics.com
 grayhornet.com
+green-hill-f815.litle1750.workers.dev
+green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 greyfeatherfarm.com
 grid-push.com
 grillmasterchef.com
@@ -11554,6 +11569,7 @@ i7.clientreport.info
 i8.clientreport.info
 i9.clientreport.info
 iad.saasgw.appdynamics.com
+ianttlselcteeo.com
 ib.adnxs-simple.com
 ib.adnxs.com
 icecreamtester.com
@@ -11673,6 +11689,7 @@ jihiha.com
 jjspy.com
 jjspy.ml
 jkom.jushihui.net
+jmtarrio.com.br
 jobmarcher.com
 johnshopkin.net
 journeyjest.net
@@ -11816,6 +11833,7 @@ logs.roborock.com
 logs.starbolt.io
 logx.optimizely.com
 longlake.com.au
+loomvibez.com
 lotame.com
 loucosporculturapop.com.br
 loverman.net
@@ -11854,6 +11872,7 @@ magicupdate.cfd
 maglook.eu
 mail-dir.com
 mail.mobistealth.com
+mail.sabineriverbook.com
 mail.spymasterpro.com
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mangocloudfile.com
@@ -11948,6 +11967,7 @@ mflx.biz
 mfx-track.mobilefuse.com
 mfx.mobilefuse.com
 mg-spyzie.oss-us-west-1.aliyuncs.com
+mgajajw7zqj-14f.11dortooll22-a30.workers.dev
 mi.thd.cc
 miao.wondershare.cn
 microsoft-pakistan.ptcl-gov-pk.workers.dev
@@ -11996,6 +12016,7 @@ monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
 morkovka.cn
+mortgageandcapitalfinance.com.au
 motorola.com.br
 motorolasolutions.com
 mouvementfrancelibre.fr
@@ -12062,6 +12083,7 @@ mydwnd.com
 myios.com.cn
 myipinfo.io
 mylead-tracking.tracknow.info
+mymobilephysio.com.au
 myweb3id.io
 mywebsearch.com
 mzpgfh.uhabq9.com
@@ -12120,6 +12142,7 @@ node3.theonespy.com
 node4.theonespy.com
 node5.theonespy.com
 nodejs.spyhuman.com
+noomihealthstore.com
 notableexam.org
 notifications-pa.googleapis.com
 notify.bugsnag.com
@@ -12154,6 +12177,7 @@ okobot.net
 okpay05.com
 ol475.com
 olurdaolurdediler.shop
+onceuponatime1381.com
 onclick.io
 onclicka.com
 onegeekworld.com
@@ -12218,6 +12242,7 @@ panspy.me
 paradise-automobile.fr
 parkourbus.com
 party.hk.com
+patient-recipe-e9ce.wertooo174.workers.dev
 patternperiod.com
 pawns.app
 pb.yieldlab.net
@@ -12335,6 +12360,7 @@ project-323448153542050953.firebaseio.com
 project-7991479181228723357.firebaseio.com
 propellerads.com
 prospybubble.com
+prostartfinancialconsulting.com
 protocol-a.copy9.com
 protocol-a.exactspy.com
 protocol-a.fonetracker.com
@@ -12608,6 +12634,8 @@ s686.cc
 s9gxw8.com
 sa.mornlaser.com
 sa1atik.cn
+sabineriverbook.com
+sabineriverbook.wesferguson.net
 sabis.net
 sacrificeprincipal.net
 safaribrowserupdate.com
@@ -12650,6 +12678,8 @@ scorecardresearch.com
 scoreparade.com
 screentimelabs.appspot.com
 scribe.logs.roku.com
+sdccomps.co.uk
+sdfbgfdsiuyter6345.eu.cc
 sdk-b.apptornado.com
 sdk.51.la
 sdk.appbrain.com
@@ -12695,6 +12725,7 @@ sej.co.jp
 selectedpazzle.com
 selusogrowh.com
 semaphoric.top
+sender6-26.zohomail360.com
 senior-safety-189010.firebaseio.com
 sense360.com
 senseye.spymasterpro.com
@@ -12755,6 +12786,7 @@ setupmail-a915.icloudappe.com
 setupmail-a920.icloudappe.com
 setupmail.icloudappe.com
 sextracker.com
+sfo3.digitaloceanspaces.com
 sfunawngswtg.com
 shadow-logs.com
 shadow-spy.com
@@ -13043,8 +13075,10 @@ test.lbcdelivery.com
 test.onetouchsecurities.com
 test.refog.com
 testecollider.foxspy.com.br
+testmacher.de
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 tgtool.vip
+tharakawomen.org
 thd.cc
 thefirmos.com
 thegrilljournal.com
@@ -13170,6 +13204,7 @@ tun-cos-1258344701.file.myqcloud.com
 turn.com
 tuticketmundo.com
 twitt-live.com
+twomanracewear.com
 typeform.com
 u1.panspy.com
 u1kcb.0658.top
@@ -13179,6 +13214,7 @@ ua.tispy.net
 ub.evaspy.com
 uc.evaspy.com
 ud.evaspy.com
+udupafoundation.com
 ue.brunoespiao.com.br
 ue.evaspy.com
 ue.maglook.eu
@@ -13262,6 +13298,7 @@ verve.com
 vervegroup.com
 vesteldefnce.io
 via.intercom.io
+viasmonline.com
 viccp.top
 vidar-panel.shop
 vidar2.cfd
@@ -13284,6 +13321,7 @@ viverpddf.cfd
 vizio.com
 vkur.se
 vkur1.se
+vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vnwcou4.top
 voegol.com.br
 volasim.com
@@ -13440,6 +13478,7 @@ yieldmo.com
 yjyjt.net
 ymetrica1.com
 ynyihexinyong.com
+yoicinema.shop
 yongde.zhchz.com
 youtubecard.com
 youtubee.life
@@ -13455,6 +13494,7 @@ zdumc49zs.1500dl-ltzy.xyz
 zefqywfresghjkgvgtezsa.abifeedsa.com
 zendrive.com
 zeotap.com
+zephyraircon.com
 zion-telemetry.api.cnn.io
 zjxqav.com
 zoom.us-us05web-id2721.workers.dev
