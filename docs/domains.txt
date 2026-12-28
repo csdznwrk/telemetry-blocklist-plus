@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-28 03:58 UTC
-# Domains: 13388
+# Updated: 2026-12-28 15:11 UTC
+# Domains: 13449
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10078,6 +10078,7 @@
 8h7k482tcsooqc8o9hvoy2ye.icu
 8mq7nedrtbkpwv227n.laowangaichidafeiyunishuozenmban.sbs
 94.fnylw.com
+955klos.com
 9659cca39.vip
 97.logger.mobi
 98828.co
@@ -10221,6 +10222,7 @@ ali.panspy.com
 all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
+allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allownotification.net
 allowpush.net
 allstatics.wondershare.cn
@@ -10228,6 +10230,7 @@ alltracker.org
 alog.umeng.com
 alphabitcapital.info
 alphonso.tv
+altadevelopment.de
 alter757.info
 altzserberin.info
 alukit.fr
@@ -10557,6 +10560,7 @@ aquagib-piscines.fr
 archer.westeurope.cloudapp.azure.com
 argo.mjweb89.xyz
 argusinformation.com
+aridolandscapings.com
 arity.com
 arkoselabs.com
 armenpress.net
@@ -10863,6 +10867,7 @@ clientconnect.com
 clientmetrics-pa.googleapis.com
 clientreport.info
 clientsdk.launchdarkly.com
+clip-forge.info
 clocktok.cfd
 closetmeat.com
 cloud-api.sensoro.com
@@ -10982,9 +10987,11 @@ crypto007.sbs
 cryptoloot.pro
 cryptonotepool.com
 cryptowallet-verify.com
+crystal.talk4fun.net
 crystalfilehaven.com
 cs-repl.com
 cs.cobaltstrike.com
+cubasitrep.com
 cuebiq.com
 currentware.com
 customer.io
@@ -11182,6 +11189,7 @@ edge.permutive.app
 edgecdnstatic.com
 edigitalresearch.com
 edlnc255s2q.s3.amazonaws.com
+edoc.treasury.gov.kh
 edvdafc.prozhe.vip
 eeresofeuae.com
 eight.zendesk.com
@@ -11411,9 +11419,41 @@ gmslb.net
 gna.91wenwen.net
 go.urbanairship.com
 goatsandals.com
+gogin.ainativebrain.com
+gogin.bluray4kstore.com
+gogin.cdpengda.com
+gogin.chebutie.com
+gogin.cmwood123.com
+gogin.d0845.com
+gogin.erduoo.com
+gogin.flpiou.com
+gogin.fmrxy.com
+gogin.gantsmode.com
+gogin.hexinshuke.com
+gogin.hnclsp.com
+gogin.hndsz.com
+gogin.hvactoolpro.com
+gogin.idratanticorpo.com
+gogin.izclaw.com
+gogin.jkdexx.com
+gogin.jmsonic.com
+gogin.kmsanjing.com
+gogin.kznce.com
+gogin.ladecoetlobjet.com
+gogin.ldroo.com
+gogin.lizhimusic.com
+gogin.lvyou199.com
+gogin.meirifeizi.com
+gogin.mhwvy.com
+gogin.mkpkw.com
+gogin.npqrw.com
+gogin.sz1975.com
+gogin.w6e627.com
+gogin.ytlsc.com
 golfconcert.com
 google-analytics.com
 googleanalytics.com
+googlefonts.cc
 googletagmanager.com
 googletagservices.com
 googlplay.store
@@ -11633,6 +11673,7 @@ japan-ja.gwingspassaic.com
 japangov.japanese.biz.id
 jardinmarket.fr
 javediqbal788.nayatel.net
+jcs-wbt.com.au
 jellybat.net
 jihiha.com
 jjspy.com
@@ -11653,6 +11694,7 @@ js.tracookiepixel.xyz
 jsecoin.com
 junipercrank.com
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws
+kabc.com
 kadam.net
 kagu.czss.com
 kaidaolifting.com
@@ -11816,6 +11858,7 @@ mangocloudfile.com
 manulfie.click
 margi.com.br
 marketing.transunion.com
+marklevinshow.com
 maskingofking.xyz
 massgravel.net
 matheranalytics.com
@@ -11949,6 +11992,7 @@ moneta365.sbs
 monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
+monrenouvellement-assurances.com
 morkovka.cn
 motorola.com.br
 motorolasolutions.com
@@ -12154,6 +12198,7 @@ pahjl.uu51a.xyz
 pair-api.google.com
 pair.google.com
 panel-aura.shop
+panel.185-163-204-98.sslip.io
 panel.251875.cc
 panel.sourcekit.su
 panel.spy24.net
@@ -12183,6 +12228,8 @@ pccvioo.com
 pctattletale.com
 pctattletalev2.s3.amazonaws.com
 pdcore01.com
+pdf_invoice_for_financemanager_review_inv-2026-a001_20261228-03.zip
+pdf_invoice_for_financemanager_review_inv-2026-p001_20261228-05.zip
 pdx.saasgw.appdynamics.com
 peer2profit.com
 peercon.org
@@ -12245,6 +12292,7 @@ poslaivtw.com
 poslaiytw.com
 postbacks.appsflyer.com
 posthog.com
+power106.com
 powerium.net
 pp98.cc
 ppv2.mtrtb.com
@@ -12426,6 +12474,7 @@ qczpay.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
+qqqtan.com
 quanly24h.net
 quantcount.com
 quantserve.com
@@ -12634,6 +12683,7 @@ sedotracker.com
 seg.audigent.com
 segment-cdn.producthunt.com
 segmentapis.com
+seizesie.com
 sej.co.jp
 selectedpazzle.com
 semaphoric.top
@@ -12877,6 +12927,7 @@ support.mtoolapp.biz
 support.phoneparental.com
 surge.bombora.com
 surveillance-online.com
+survey.treasury.gov.kh
 surveygizmobeacon.s3.amazonaws.com
 surveymonkey.com
 surveys.medallia.com
@@ -13067,6 +13118,7 @@ trackpro.vip
 tracksp-7743c.firebaseio.com
 tracksp.in
 trackview.net
+tracnghiem.chilang.langson.gov.vn
 tracookiepixel.xyz
 traffic.iproyal.com
 traffictds.com
@@ -13144,6 +13196,7 @@ uo.evaspy.com
 up.evaspy.com
 update-browser-now.com
 update-service-7e59f.firebaseio.com
+update-zoom.com
 update.dealply.com
 updatebrowser.net
 upload.weiguanai.cn
@@ -13171,6 +13224,7 @@ users.easemon.com
 users.thephonem.com
 users.tvinteractive.tv
 utdid.taobao.com
+utopiaaa.top
 uu01webzoom.us
 uu03webzoom.us
 uxcam.com
@@ -13188,6 +13242,7 @@ venntel.com
 veraset.com
 veriato.com
 verify-captcha-human.com
+verify-mail.cc.cd
 verisk.com
 veriskmarketing.com
 verve.com
@@ -13229,6 +13284,9 @@ wasm.web.mine.tf
 water26.sportsontheweb.net
 waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com
 waws-prod-blu-247.sip.azurewebsites.windows.net
+wbap.com
+wbt.com.au
+wbtools.com.au
 weathercheck.digital
 web-sdk.smartlook.com
 web.chyldmonitor.com
@@ -13252,6 +13310,7 @@ webwatcher-child-app.firebaseio.com
 webwatcherdata.com
 webwatchernow.com
 werkbit.io
+westwoodonesports.com
 wethnc067.xyz
 where-is-my-children.firebase.io
 whiteops.com
@@ -13265,6 +13324,8 @@ winoo.lol
 winupdate.live
 winzipdriverupdater.com
 wkxppshj-qx.global.ssl.fastly.net
+wlsam.com
+wmal.com
 wmdcommander.appspot.com
 wmt.com
 womanstudies.co
