@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-30 13:26 UTC
-# Domains: 13572
+# Updated: 2026-12-30 23:06 UTC
+# Domains: 13601
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10674,6 +10674,7 @@ babybon.cfd
 babylon.com
 babylontoolbar.com
 back.brunoespiao.com.br
+backend-asdjfasdfhadshf.com
 backgrounddownload.com
 backup-a71f4.firebaseio.com
 backup.hamon-security.nl
@@ -10820,6 +10821,7 @@ cakesdrum.com
 calibrated.cfd
 calmbase.org
 cambridgemobiletelematicsdata.com
+canvases.ink
 carboniferous.top
 cart-registration-payment-1645396614.asarico21.com
 cart-registration-payment-7123009692.asarico21.com
@@ -10900,6 +10902,7 @@ choclatey.org
 chondritic.top
 chrome-update-required.com
 chromeupdatenow.com
+chuzhou.me
 chzcgj.com
 circana.com
 cisco-appdynamics.com
@@ -10982,6 +10985,7 @@ collider.foxspy.com.br
 colorpallatess.com
 comicstar.lat
 commonclever.com
+company-sendgrld.com
 complementics.com
 concretebottle.com
 conduit.com
@@ -11020,6 +11024,7 @@ core.mqtt.iot-prod.xfinity.com
 core.uidapi.com
 coremetrics.com
 corn-cob.com
+corp-sendgrld.com
 cortana.cloud
 cortanaupdates.com
 cottonbread.com
@@ -11134,6 +11139,7 @@ db.spylive360.com
 db8.io
 dc-static.wondershare.cn
 dcv2rnj2ograe.cloudfront.net
+ddaengshop.com
 ddcd62e16a428c8e.shop
 ddduuuppp.com
 ddiutilities.com
@@ -11207,6 +11213,7 @@ dnetk.com
 dobeqnesmot.cc
 docs.chenghuan.com
 doih6hyc.maxxkxk2.sbs
+domain-sendgrld.com
 domenpozh.net
 donau.my
 dotmetrics.net
@@ -11344,6 +11351,7 @@ fcleysnqza.help
 fcleysnqza.sbs
 fcleysnqza.top
 fcleysnqza.wiki
+fczst.com
 fdctik.autos
 fdctik.click
 fdctik.hair
@@ -11559,6 +11567,7 @@ heap.com
 heapanalytics.com
 heaucts.click
 hellospy.com
+help-sgportallogin.com
 help.spylive360.com
 herokuapp.appodeal.com
 hetq.org
@@ -11815,7 +11824,10 @@ klaviyo.com
 klg.a-spy.com
 kmiye.top
 kochava.com
+kodot75oc47rngrtmv3ogty4ry2o27qtd26htegm2lraci3szfjdxeyd.onion
 kodotu64qla5kva3f4z7t4scpyqxbvhslffrp5ogzjsn74ytwwui43ad.onion
+kodotvnmhreb2idxb44mbtgbeydyccsumw4ri63avahrtqhriryufhyd.onion
+kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion
 kokum.ru
 komodia.com
 konferenciya-zoom.com
@@ -11860,6 +11872,7 @@ letempsetlepain.fr
 letmespy.com
 lever-analytics.com
 lg.conviva.com
+lib.so
 library-update.com
 licrafta.com
 lifecircle-223805.firebaseio.com
@@ -11876,6 +11889,7 @@ lioiamcount.com
 liokida.com
 lite-relay.polished-lab.workers.dev
 lite.driveprotect.online
+live-for-life.co
 live3.eu.steerpath.net
 liveramp.com
 liveramp.net
@@ -11905,6 +11919,7 @@ logger.quantummetric.com
 login.8800a.cc
 login.quanly24h.net
 login.webwatcher.com
+logins-sendgrld.com
 logrocket.com
 logs-prod-eu-west-0.grafana.net
 logs-prod-us-central1.grafana.net
@@ -11932,6 +11947,7 @@ m-media.thd.cc
 m.a-spy.com
 m.asgardtech.ru
 m.ccmpay.com
+m.huludao.me
 m.io-binance.cn
 m.jsyaolan.com
 m.lifecircle.app
@@ -11954,6 +11970,7 @@ mail-modp-gov-pk-view.netlify.app
 mail-verify-center.com
 mail.mobistealth.com
 mail.spymasterpro.com
+main-sendgrld.com
 mangocloudfile.com
 manulfie.click
 maps-gstatic.com
@@ -12052,7 +12069,9 @@ mg-spyzie.oss-us-west-1.aliyuncs.com
 mi.thd.cc
 miao.wondershare.cn
 microsoft.a.pinggy.link
+microsoftonlinesecurity.com
 microtracker-1ca43.firebaseio.com
+migratelogin-sendgrid.com
 milystatue.com
 mindspark.com
 minergates.com
@@ -12172,6 +12191,7 @@ n3b1a769bec.ygw6.cn
 n6sm2m.celltracker.io
 narrative.io
 nativesdks.mparticle.com
+navigate-sendgrld.com
 ncsolutions.com
 ndqyglzx.b2b.trueland.net
 near.co
@@ -12243,6 +12263,7 @@ nr-data.net
 ns1.virsis.net
 ns2.virsis.net
 nt171.js333.me
+nullsetmdwgetgxikfpxxqz63hxqdr6w5hf6ggkzdt2qalsacikmlxqd.onion
 nusantaraqurban.com
 nutralove.co
 o1.ingest.sentry.io
@@ -12262,6 +12283,7 @@ ogymoggy.firebaseio.com
 okobot-update.com
 okobot.net
 okpay05.com
+oktshippinq.online
 ol475.com
 olurdaolurdediler.shop
 onclick.io
@@ -12682,7 +12704,9 @@ ripe-finals-elliott-quantum.trycloudflare.com
 rl.dc.rubiconproject.com
 rlcdn.com
 rncdn1.com
+roboard.net
 rockalab.com
+rojotoolss.lol
 rojuso.com
 roku.conviva.com
 rollbar.com
@@ -13012,6 +13036,7 @@ static.chartbeat.com
 static.etracker.com
 static.hotjar.com
 static.klaviyo.com
+staticpkg-cdn.net
 stats.clevertap.com
 stats.conviva.com
 stats.ecobee.com
@@ -13314,6 +13339,7 @@ unacast.com
 unagi.amazon.com
 unidentifiedanalytics.web.app
 unifiedcollector.pyze.com
+unionfootballo.com
 unisafe-a342f.firebaseio.com
 unknowntool.shop
 unrulymedia.com
@@ -13521,11 +13547,13 @@ www.ttjj.tk
 www.vys.me
 www.webwatchernow.com
 wx.weiguanai.cn
+wyfilingnotices.com
 x-mode.io
 x.pgv4.com
 x14884.82.158.202.8.sslip.io
 x1emfaoqjzfcyyu8mhg3ln5.site
 x1panel.com
+x3u.eu
 xad.com
 xfofzq.url89.com
 xgsx04ybegycq5ykth18.cfd
@@ -13550,6 +13578,7 @@ ybssha2bsu5xbiizu2j1pz6.live
 yektenet.com
 yeni-safak.com
 yieldmo.com
+yintak.cam
 yjyjt.net
 ymetrica1.com
 yoicinema.shop
