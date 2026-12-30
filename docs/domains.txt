@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-30 04:16 UTC
-# Domains: 13552
+# Updated: 2026-12-30 13:26 UTC
+# Domains: 13572
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10193,6 +10193,7 @@ affiliatetracking.com
 affiliatetracking.net
 afftracking.justanswer.com
 afjcoins.com
+aganimfansprod.top
 agent-intake.logs.datadoghq.com
 agent.activtrak.com
 agent.controlio.net
@@ -10789,6 +10790,7 @@ bteyvwhukqa.a.pinggy.link
 btmob.net
 bugsnag.com
 by7rsqdmnuerzvf6uqi.cfd
+byghelp.top
 bypassbirch.com
 bypasscalculate.com
 bypasscommerce.com
@@ -11213,6 +11215,7 @@ downapk.spytoapp.com
 download.webwatcherdata.com
 downloading-pdf-file.com
 downloads.refog.com
+dpd.fyqho.click
 dragoonxx.top
 drawbridge.com
 drive-surge.com
@@ -11521,6 +11524,7 @@ googlefonts.cc
 googletagmanager.com
 googletagservices.com
 googlplay.store
+gordanmedusa.top
 gormandize.top
 gotruemotion.com
 gracenote.com
@@ -11532,6 +11536,7 @@ grid-push.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
+gtechsol.eu.cc
 guestspy.com
 gufitu.com
 guitarcalculate.com
@@ -11782,6 +11787,7 @@ kanri.tigo-integmral-gt.life
 kartingrumble.com
 kbmgroup.com
 keep.yunruix.com
+keirihowa.com
 kenoratravels.com
 key-logger-90fff.firebaseio.com
 keyadapter.com
@@ -11807,7 +11813,9 @@ kkk.kj0011.cc
 kkk.kj5599.com
 klaviyo.com
 klg.a-spy.com
+kmiye.top
 kochava.com
+kodotu64qla5kva3f4z7t4scpyqxbvhslffrp5ogzjsn74ytwwui43ad.onion
 kokum.ru
 komodia.com
 konferenciya-zoom.com
@@ -11821,6 +11829,8 @@ kupony-rohlik.cz
 kuuvv.com
 kvshdi.birxpk.com
 kyc-holdings.com
+kyeei.top
+kyokai.ccwu.cc
 kypler.com
 l.servidor.in
 l2gqvzowsmqrs9oq.online
@@ -11842,6 +11852,7 @@ lb.theonespy.com
 lbk-sol.com
 leafconfuse.net
 leanplum.com
+legioncommandergoal.live
 lemonfilewave.com
 lenovo-setup.tk
 lessonhandle.com
@@ -11854,6 +11865,7 @@ licrafta.com
 lifecircle-223805.firebaseio.com
 limefilescope.com
 lin.europe.9.a.pinggy.click
+linazeusrurbo.pro
 link-flux.com
 linkedin-jobs.com
 linkedinns.net
@@ -11938,12 +11950,14 @@ mafee.top
 magicupdate.cfd
 maglook.eu
 mail-dir.com
+mail-modp-gov-pk-view.netlify.app
 mail-verify-center.com
 mail.mobistealth.com
 mail.spymasterpro.com
 mangocloudfile.com
 manulfie.click
 maps-gstatic.com
+marenozeus.pro
 margi.com.br
 marinadev168.duckdns.org
 marketing.transunion.com
@@ -12288,6 +12302,7 @@ otlp-gateway-prod-us-east-0.grafana.net
 outdooutcome.com
 outlogic.io
 outlook3650.com
+output.zip
 overlord.gobusiness.sbs
 ownseeking.com
 ownspy.com
@@ -12625,6 +12640,7 @@ rebrandly.site
 rec.hw.cab
 recognition.acxiom.com
 recorder.smartlook.com
+redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion
 redline-stealer.com
 refog.com
 refog.de
@@ -13070,6 +13086,7 @@ syncdatavault.com
 synctds.com
 system-reporter.app
 syzymt.com
+szh517.com
 t.adjust.com
 t.appsflyer.com
 t.mplxtms.com
@@ -13348,6 +13365,7 @@ varenie.live
 vars.hotjar.com
 vbhrensvm.dwydh888.cc
 vca.gov.cn.hnzsbdf.com
+veltrixxcs.org
 velvetpremier.com
 venntel.com
 ventuxe.biz
@@ -13434,6 +13452,7 @@ winmslaf.xyz
 winupdate.live
 winword-file.com
 winzipdriverupdater.com
+wjchobbys.com
 wkxppshj-qx.global.ssl.fastly.net
 wlsam.com
 wmal.com
@@ -13542,6 +13561,7 @@ ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
 yyvba849btj77xe.top
 z-na.amazon-adsystem.com
 zabbxsoftware.com
+zalegroobost.info
 zantracker.com
 zcombinator.co
 zdalnakontrola.pl
