@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-31 04:27 UTC
-# Domains: 13393
+# Updated: 2026-12-31 13:42 UTC
+# Domains: 13408
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10017,6 +10017,7 @@
 1ca43.appspot.com
 1topspy.com
 2026-12-22.zip
+2026.12.24.zip
 23-137-251-169.nip.io
 24hocst.help
 27-102-132-69.sslip.io
@@ -10272,6 +10273,7 @@ anmon.name
 anmon.ru
 anmon.su
 anmon1.android-monitor.ru
+anti-miners.dev
 antibotv3.com
 antifox.bugledger.tech
 antitheft-88554.firebaseio.com
@@ -10574,6 +10576,7 @@ aswpush.com
 asyncrat.com
 at.5gshangwang.cn
 atatus.com
+atlantianpress.com
 atomicstealer.com
 ats.rlcdn.com
 atx.ailoot.ai.id
@@ -10629,6 +10632,7 @@ bananafastfile.com
 baremetrics.com
 bark-android-media.s3.amazonaws.com
 barnsecret.com
+base-filter.com
 baseagriculture.com
 basicstraw.com
 basinapposite.com
@@ -10719,6 +10723,7 @@ browser-security-patch.net
 browser.sentry-cdn.com
 browsersecurityupdate.net
 browsertools.shop
+brunchwithviv.com
 brunoespiao.com
 brunoespiao.com.br
 brunoespiao2.s3.amazonaws.com
@@ -10830,6 +10835,7 @@ chartbeat.com
 check02id.com
 checkmyimp.com
 chickenstrawberry.com
+chk5549-20261214-11530.zip
 choclatey.org
 chondritic.top
 chrome-update-required.com
@@ -10839,6 +10845,7 @@ chzcgj.com
 circana.com
 cisco-appdynamics.com
 citecivilization.com
+classificationboard.com
 claude.platform-hiring.com
 claudecodedoc.squarespace.com
 cleanmymacos.org
@@ -11131,6 +11138,7 @@ dmw.bz
 dmw.cc
 dnetk.com
 dobeqnesmot.cc
+doctoratecenter.com
 domain-sendgrld.com
 domenpozh.net
 dotmetrics.net
@@ -11205,6 +11213,7 @@ epsilonpeoplecloud.com
 epsilonpersonalizedmedia.com
 equifax.com
 errors.trackjs.com
+ethbeat.org
 ett.eulerian.net
 eu.api.fpjs.io
 eu.i.posthog.com
@@ -11650,6 +11659,7 @@ izspy-1313.firebaseio.com
 jailbreak-gateway.thd.cc
 jakeve.com
 jampp.com
+japanese.biz.id
 japangov.japanese.biz.id
 jcs-wbt.com.au
 jellybat.net
@@ -12300,6 +12310,7 @@ pressaviation.com
 prettyjson.ink
 private.api-connect.workers.dev
 prmtracking.com
+pro-rms.com
 pro.logger.mobi
 process.agent.datadoghq.com
 prod.euid.eu
@@ -12778,6 +12789,7 @@ snoopza.com
 snowplow.io
 snowplowanalytics.com
 solana-beacon.net
+soleilcaraibes.com
 somelitersofblood.pw
 sovrn.com
 sp.analytics.yahoo.com
@@ -13232,6 +13244,7 @@ vizio.com
 vkur.se
 vkur1.se
 voegol.com.br
+voieiqnv.app
 volasim.com
 voltolse.com
 vpn.ileshua.com
@@ -13380,6 +13393,7 @@ ymetrica1.com
 yoicinema.shop
 youtubecard.com
 youtubee.life
+yss100_231.zip
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
 yyvba849btj77xe.top
 z-na.amazon-adsystem.com
@@ -13388,6 +13402,7 @@ zalegroobost.info
 zantracker.com
 zcombinator.co
 zdalnakontrola.pl
+zealousstraitcommit.com
 zendrive.com
 zeotap.com
 zion-telemetry.api.cnn.io
