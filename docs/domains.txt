@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-31 13:42 UTC
-# Domains: 13408
+# Updated: 2026-12-31 22:58 UTC
+# Domains: 13425
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10069,6 +10069,7 @@ aa-metrics.beauty.hotpepper.jp
 aa-metrics.recruit-card.jp
 aa-metrics.trip-ai.jp
 aa.3mt0a.com
+aaassssss9999999884472.tos-cn-shanghai.volces.com
 aakss.org.uk
 aax-eu.amazon-adsystem.com
 aax-fe-sin.amazon-adsystem.com
@@ -10187,6 +10188,7 @@ ali.panspy.com
 all-imager-hst.click
 all-tracker.appspot.com
 all-tracker.firebaseio.com
+allegro-lokalnie.611912.cc
 allegro.7586743.lat
 allegrolokalnie.8785342.lat
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
@@ -10278,6 +10280,7 @@ antibotv3.com
 antifox.bugledger.tech
 antitheft-88554.firebaseio.com
 antperspective.com
+ants.gouv.fr
 aovivo.foxspy.com.br
 ap.api.fpjs.io
 ap.ask.com
@@ -10698,6 +10701,7 @@ bluebeam.us.com
 bluecatswebapistage.apphb.com
 blueconic.com
 blurspy.com
+bncric.top
 boklcwfoafl456qqe.cfd
 bombora.com
 bondmuscle.com
@@ -11144,6 +11148,7 @@ domenpozh.net
 dotmetrics.net
 doubleclick.ac
 downapk.spytoapp.com
+download-docs.net
 download.webwatcherdata.com
 downloads.refog.com
 dpd.fyqho.click
@@ -11188,6 +11193,7 @@ edlnc255s2q.s3.amazonaws.com
 edoc.treasury.gov.kh
 edvdafc.prozhe.vip
 eeresofeuae.com
+ehay.item.dis-labs.com
 eight.zendesk.com
 eigobooks.com
 einformatiks.com
@@ -11239,6 +11245,7 @@ exapi-apac.rubiconproject.com
 exapi-eu.rubiconproject.com
 exapi-us-east.rubiconproject.com
 exapi-us-west.rubiconproject.com
+exciting-phrase-insertion-increasing.trycloudflare.com
 exhibitexpanse.com
 expertglobal.org
 extremetracking.com
@@ -11600,6 +11607,7 @@ infoevent.startappservice.com
 infores.com
 infosum.com
 infosum.net
+infrwin.cc
 infrwin.ink
 ingest.cuebiq.com
 ingest.de.sentry.io
@@ -11634,6 +11642,7 @@ intentdata.bombora.com
 intercom-clicks.com
 intercom.io
 interguard.com
+interior-gov-pk.download-docs.net
 internalservices.icu
 inv-nets-eu.admixer.net
 inv.logger.mobi
@@ -11703,6 +11712,7 @@ kidsguard.pro
 kidsshield.net
 kill.jdshopvs.vip
 killi.io
+kilokwgorle14.shop
 kinesis.us-east-1.amazonaws.com
 kiriosyka.com
 kissmetrics.com
@@ -11720,6 +11730,7 @@ kodotu64qla5kva3f4z7t4scpyqxbvhslffrp5ogzjsn74ytwwui43ad.onion
 kodotvnmhreb2idxb44mbtgbeydyccsumw4ri63avahrtqhriryufhyd.onion
 kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion
 kokum.ru
+kolbicr.cc
 komodia.com
 konferenciya-zoom.com
 korasocial.org
@@ -12239,6 +12250,7 @@ perfetto.dev
 permutive.app
 permutive.com
 petal-ads.com
+pfeeaa.com
 pgv4.com
 phone-backup-service.firebaseio.com
 phonecontrolapp-e2c64.firebaseio.com
@@ -12663,6 +12675,7 @@ secure.afilio.com.br
 securebackuponline.net
 securemetrics.apple.com
 securemetrics.apple.com.cn
+security-chu.com
 securitycenter.ink
 sedotracker.com
 seg.audigent.com
@@ -12788,6 +12801,7 @@ sncmedia.net
 snoopza.com
 snowplow.io
 snowplowanalytics.com
+software-expert.cv
 solana-beacon.net
 soleilcaraibes.com
 somelitersofblood.pw
@@ -12954,6 +12968,7 @@ tags.tiqcdn.com
 talkingdata.com
 talklog.tools
 tamoco.com
+tangible-drink.surge.sh
 tapad.com
 target.demdex.net
 targeting.foursquare.com
@@ -13273,6 +13288,7 @@ webffx.bz
 webfx.bz
 webloc.com
 webmail.spymasterpro.com
+webmails.priceindustreis.com
 webminepool.com
 webrtc.thd.cc
 webs-update.com
@@ -13361,6 +13377,7 @@ www.trackmyphones.com
 www.ttjj.tk
 www.vys.me
 www.webwatchernow.com
+www01.blob.core.windows.net
 wx.weiguanai.cn
 wyfilingnotices.com
 x-mode.io
