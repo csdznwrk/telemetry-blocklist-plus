@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-31 22:58 UTC
-# Domains: 13425
+# Updated: 2027-01-01 04:44 UTC
+# Domains: 13399
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10005,7 +10005,6 @@
 0bppplzk12k0ahbjx3zh.store
 0f72fe.f999.website
 0yoeaay8rb-vcgq3xz1.info
-12-25.zip
 12d60.appspot.com
 12d60.firebaseio.com
 13-5.org
@@ -10016,7 +10015,6 @@
 193.23.209.47.sslip.io
 1ca43.appspot.com
 1topspy.com
-2026-12-22.zip
 2026.12.24.zip
 23-137-251-169.nip.io
 24hocst.help
@@ -10104,8 +10102,6 @@ adbrix.io
 additionalver.com
 addthis.events
 adetracking.com
-adfgfad432.eu.cc
-adfgfad432z.eu.cc
 adikteev.com
 adjust.com
 adjustnetwork.com
@@ -10191,6 +10187,7 @@ all-tracker.firebaseio.com
 allegro-lokalnie.611912.cc
 allegro.7586743.lat
 allegrolokalnie.8785342.lat
+allegrolokalnie.pl-oferta914896.cfd
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allownotification.net
 allowpush.net
@@ -10666,7 +10663,6 @@ bidder.criteo.com
 bidder.sharethrough.com
 bidmachine.io
 bidswitch.net
-bikes-slightly-audio-median.trycloudflare.com
 bilineate.top
 billing.umobix.com
 bincdi.6kvses.com
@@ -10687,7 +10683,6 @@ bitly.bz
 bitly.tel
 bitly.tw
 bitly.zone
-bito.li
 bizarreclassify.com
 bk128.com
 bl4ckyhills.com
@@ -10733,7 +10728,6 @@ brunoespiao.com.br
 brunoespiao2.s3.amazonaws.com
 bt.myweb3id.io
 bt.platc-tester.com
-bteyvwhukqa.a.pinggy.link
 btmob.net
 bugsnag.com
 by7rsqdmnuerzvf6uqi.cfd
@@ -10810,7 +10804,6 @@ cdn.segment.io
 cdn.signalfx.com
 cdn.silverpush.co
 cdn2.gracenote.com
-cdnjsver.com
 cdnmobile.io
 cdp.mixpanel.com
 cell-phones-tracker.net
@@ -11087,6 +11080,7 @@ decide.mixpanel.com
 dediccatedconsideration.com
 deducedefend.com
 deepminer.com
+defacd.eu.cc
 delighted.com
 deliverconcern.net
 deltas.samsungads.com
@@ -11207,7 +11201,6 @@ embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
-empresariialklarmx.com
 endpoint-api-v1.com
 engagebaay.app
 engagebay.app
@@ -11240,7 +11233,6 @@ events.platc-tester.com
 events.segment.io
 events.split.io
 evt17.com
-ex0tqccmfg2qwv8.icu
 exapi-apac.rubiconproject.com
 exapi-eu.rubiconproject.com
 exapi-us-east.rubiconproject.com
@@ -11343,7 +11335,6 @@ flexible-networks.com
 flexibleelevator.com
 flexispy.com
 flibbertigibbet.top
-florida-yes.com
 flower.snoopza.com
 fls.amazon.com
 flurry.com
@@ -11359,7 +11350,6 @@ foamdirection.com
 fogdatascience.com
 fonemonitor.vip
 fonts-gstatic.net
-for.get-main.link
 forecastgarden.com
 foreverspy.com
 forum.reptilicus.net
@@ -11458,7 +11448,6 @@ groundbreakinginitative.com
 groundtruth.com
 gtechsol.eu.cc
 guestspy.com
-gufitu.com
 guitarcalculate.com
 gum.criteo.com
 gw.api.dh.comcast.com
@@ -11471,7 +11460,6 @@ hadronid.net
 hans-beaver-bars-mariah.trycloudflare.com
 haoyunlai.pw
 haqerra.com
-harder-smoke-transparent-index.trycloudflare.com
 hasanjamali.ir
 hcsysy.com
 hdfdsi84j3h.top
@@ -11483,7 +11471,6 @@ help-sgportallogin.com
 help.spylive360.com
 herokuapp.appodeal.com
 hetq.org
-hgnklghtu.top
 hiddencryptogem.cc
 hiddencryptogem.club
 hiddencryptogem.co
@@ -11666,10 +11653,8 @@ ixhtb.s9gxw8.com
 izapk.xyz
 izspy-1313.firebaseio.com
 jailbreak-gateway.thd.cc
-jakeve.com
 jampp.com
 japanese.biz.id
-japangov.japanese.biz.id
 jcs-wbt.com.au
 jellybat.net
 jhuwhka.zhanhong.xyz
@@ -11681,7 +11666,6 @@ jmtarrio.com.br
 jobmarcher.com
 johnshopkin.net
 journeyjest.net
-jqzwex.com
 js-agent.newrelic.com
 js-sec.indexww.com
 js-static.cfd
@@ -11689,7 +11673,6 @@ js.cookie-sync.xyz
 js.intercom.io
 js.tracookiepixel.xyz
 jsecoin.com
-junipercrank.com
 kabc.com
 kadam.net
 kali.tail0d87b4.ts.net
@@ -11718,7 +11701,6 @@ kiriosyka.com
 kissmetrics.com
 kjhgdfsr4342zz.eu.cc
 kkeyyou.cc
-kkjhdasld.com
 kkk.kj0011.cc
 kkk.kj5599.com
 klaviyo.com
@@ -11994,7 +11976,6 @@ mobiletool.ru
 mobiletracking.appsflyer.com
 mobilewalla.com
 moengage.com
-moneta365.sbs
 monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
@@ -12074,7 +12055,6 @@ near.com
 nearintelligence.com
 neatspy.vip
 necessarily-starts-descending-black.trycloudflare.com
-needle.483rm5yr.cyou
 neihite.cc
 nemospy.com
 nenadic.net
@@ -12320,7 +12300,6 @@ preprodapptrk.a4.tl
 press-f12-continue.com
 pressaviation.com
 prettyjson.ink
-private.api-connect.workers.dev
 prmtracking.com
 pro-rms.com
 pro.logger.mobi
@@ -12563,7 +12542,6 @@ rncdn1.com
 roboard.net
 rockalab.com
 rojotoolss.lol
-rojuso.com
 roku.conviva.com
 rollbar.com
 rollstrech.com
@@ -12643,7 +12621,6 @@ scudoappwebas.com
 sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion
 sdfbgfdsiuyter6345.eu.cc
 sdk-b.apptornado.com
-sdk.51.la
 sdk.appbrain.com
 sdk.applause.com
 sdk.embrace.io
@@ -12856,7 +12833,6 @@ spyzee.com
 spyzie-a.firebaseio.com
 spyzie.com
 sqlserver-sqlite.com
-sqwas.shapelie.com
 srv1497481.hstgr.cloud
 srv4-imonitor365-space.imonitorsoft.com
 ssc-cms.33across.com
@@ -13125,7 +13101,6 @@ trustbastion.com
 trustdevice.ai
 trustsoftware.net
 trustsystemguard.com
-trx1.lol
 tt.spystealth.com
 tt.umobix.com
 ttjj.ga
@@ -13161,6 +13136,7 @@ ug.evaspy.com
 ug1c5v.birxpk.com
 uh.evaspy.com
 ui.evaspy.com
+uiasu.eu.cc
 uid2.prebid.org
 uj.evaspy.com
 uk.evaspy.com
@@ -13216,7 +13192,6 @@ utopiaaa.top
 uu01webzoom.us
 uu03webzoom.us
 uxcam.com
-uyuiu.icu
 v4vw4ytvo4.execute-api.us-east-2.amazonaws.com
 validate.appsflyersdk.com
 vaptc.com
@@ -13423,7 +13398,6 @@ zealousstraitcommit.com
 zendrive.com
 zeotap.com
 zion-telemetry.api.cnn.io
-zjxqav.com
 zk2rhwtyjrpkhwur65q0.info
 zsvvvverty.work
 zsxocjarsate.com
