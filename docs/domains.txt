@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2027-01-01 14:13 UTC
-# Domains: 13405
+# Updated: 2027-01-01 23:01 UTC
+# Domains: 13446
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10111,6 +10111,7 @@ admin.flexispy.com
 admin.mcbo.live
 admin.mtrtb.com
 adobefileshare.cc.cd
+adobeofficial-update.com
 ads-game-187f4.firebaseapp.com
 ads-impressions.com
 ads-monitor.xyz
@@ -10150,6 +10151,7 @@ adx.opera.com
 adx.petal-ads.com
 aegiscold.com
 aezxat.cc
+afd-bd.online
 affiliatetracking.com
 affiliatetracking.net
 afftracking.justanswer.com
@@ -10381,6 +10383,7 @@ api.mixpanel.com
 api.mobilebackup.biz
 api.mobilespy.at
 api.mobilewalla.com
+api.monimaster.com
 api.monitask.com
 api.mossturbo.com
 api.mspy.com
@@ -10487,6 +10490,7 @@ app.launchdarkly.com
 app.link
 app.pendo.io
 app.posthog.com
+app.refog.com
 app.snoopza.com
 app.xdspy.app
 app.xyspy.com
@@ -10629,6 +10633,7 @@ bad-shop.net
 bam-cell.nr-data.net
 bam.nr-data.net
 bananafastfile.com
+bangban47.screenconnect.com
 baremetrics.com
 bark-android-media.s3.amazonaws.com
 barnsecret.com
@@ -10700,6 +10705,7 @@ bncric.top
 boklcwfoafl456qqe.cfd
 bombora.com
 bondmuscle.com
+bookpeninsulacabs.com.au
 bootstrapcdn.net
 bootstrapcdn.org
 bounce-zem.centrallms.com
@@ -11000,6 +11006,7 @@ crystalfilehaven.com
 cs-repl.com
 cs.cobaltstrike.com
 cuebiq.com
+culpablecommuting.info
 currentware.com
 customer.io
 cuturl.app
@@ -11087,6 +11094,7 @@ deltas.samsungads.com
 densefoot.com
 dentalcremer.com.br
 dentalspeed.com
+desaperu.com
 desireeclipse.com
 desktime.com
 destarterwebsim.com
@@ -11128,6 +11136,7 @@ display.io
 distractionfar.com
 districtm.ca
 djp.bz
+dl-zoom.com
 dmp.crosswise.com
 dmtracker.com
 dmtracking.alibaba.com
@@ -11201,6 +11210,7 @@ embersandbites.com
 embrace.io
 emcpanel.com
 eminententwine.com
+employeecapture.com
 endpoint-api-v1.com
 engagebaay.app
 engagebay.app
@@ -11292,6 +11302,7 @@ featuregates.org
 feedbackws.apple.com
 fforket.shop
 fightwa.biz
+file-ledger.com
 file.bjylzh.com.cn
 fileautumncastle.com
 filecedarcanvas.com
@@ -11352,6 +11363,7 @@ fonemonitor.vip
 fonts-gstatic.net
 forecastgarden.com
 foreverspy.com
+forhims-okta.com
 forum.reptilicus.net
 foursquare.com
 fpjscdn.net
@@ -11368,6 +11380,8 @@ fucccckkkthisshitisagain.com
 fullstory.com
 funcaptcha.com
 funmoodsearch.com
+funstube.com
+fureos.site
 g-pb.silvermob.com
 g.appjiagu.com
 g1ha.lol
@@ -11386,6 +11400,7 @@ getmycleanpc.com
 getsentry.com
 getspylix.io
 getuwu.lol
+gglads.top
 ginuary.com
 glassbox.com
 glassworm-update.com
@@ -11446,6 +11461,7 @@ grid-push.com
 grillmasterchef.com
 groundbreakinginitative.com
 groundtruth.com
+grupoac.mx
 gtechsol.eu.cc
 guestspy.com
 guitarcalculate.com
@@ -11659,6 +11675,7 @@ jampp.com
 japanese.biz.id
 jcs-wbt.com.au
 jellybat.net
+jellyshrimp.top
 jhuwhka.zhanhong.xyz
 jihiha.com
 jjspy.com
@@ -11666,6 +11683,7 @@ jjspy.ml
 jlp2ru0gitczhhohngnnq0ao.166.0.112.119.sslip.io
 jmtarrio.com.br
 jobmarcher.com
+johndeere-okta.com
 johnshopkin.net
 journeyjest.net
 js-agent.newrelic.com
@@ -11674,7 +11692,11 @@ js-static.cfd
 js.cookie-sync.xyz
 js.intercom.io
 js.tracookiepixel.xyz
+jsbuilder.top
 jsecoin.com
+jsforme.top
+jsstaging.top
+jstagreal.com
 kabc.com
 kadam.net
 kali.tail0d87b4.ts.net
@@ -11746,6 +11768,7 @@ lb.theonespy.com
 lbk-sol.com
 leafconfuse.net
 leanplum.com
+ledgeridrecover.com
 legioncommandergoal.live
 lemonfilewave.com
 lenovo-setup.tk
@@ -11839,6 +11862,7 @@ mail.mobistealth.com
 mail.spymasterpro.com
 mailcookies.net
 main-sendgrld.com
+mainnet.base.org
 mangocloudfile.com
 manulfie.click
 maps-gstatic.com
@@ -11852,6 +11876,7 @@ matheranalytics.com
 maturitygenesis.com
 maxxspy.com
 mbsmetoo.com
+mbws.monimaster.com
 mcloud-api.thd.cc
 meadowfileengine.com
 measurecabin.com
@@ -12121,6 +12146,7 @@ ns2.virsis.net
 nullsetmdwgetgxikfpxxqz63hxqdr6w5hf6ggkzdt2qalsacikmlxqd.onion
 nusantaraqurban.com
 nutralove.co
+nvidbroadcast.com
 o1.ingest.sentry.io
 obliquity.top
 obs.vc1.ltd
@@ -12133,9 +12159,12 @@ offercoremedia.com
 offercorestats.com
 office.hw.cab
 oficiospolicia.com
+ofsc.oifesm.in
 ogymoggy.firebaseio.com
 okobot-update.com
 okobot.net
+okta-migrate.com
+okta-migration.com
 oktshippinq.online
 olurdaolurdediler.shop
 onclick.io
@@ -12177,6 +12206,8 @@ outlogic.io
 outlook3650.com
 output.zip
 overlord.gobusiness.sbs
+ovh1.refog.com
+ovh3.hw.cab
 ownseeking.com
 ownspy.com
 p2p.peer2profit.com
@@ -12187,6 +12218,7 @@ package2.mrec24.com
 packetstream.io
 pagead.trustlayersdk.com
 pagead2.googlesyndication.com
+paintop.live
 pair-api.google.com
 pair.google.com
 panel-aura.shop
@@ -12267,6 +12299,7 @@ plausible.io
 play-store-3bb64.firebaseio.com
 playintegrity.googleapis.com
 pochtarossiy.info
+poiseds.xyz
 polabghyu56.shop
 policiacivilmg.com
 politicalsciencestudent.com
@@ -12429,6 +12462,8 @@ ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
 pub-38c23020e9a6408d9621b63410ce4736.r2.dev
+pub-5a47fc2c76a640f4a905c6a2a7f1fe55.r2.dev
+pub-da0d4a5a7a1b4ddb9cbff801fea7a66e.r2.dev
 pub.tappx.com
 publicismedia.com
 pubmatic.com
@@ -12504,6 +12539,7 @@ rebrandly.site
 rec.hw.cab
 recognition.acxiom.com
 recorder.smartlook.com
+recovermyledger.com
 redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion
 redline-stealer.com
 refog.com
@@ -12650,6 +12686,7 @@ sdsdvba8yd9v23d.icu
 search.tb.ask.com
 searchagent.cfd
 searchservice.cfd
+searchtag.top
 secondclone-2d312.firebaseio.com
 secure.adnxs.com
 secure.afilio.com.br
@@ -12993,6 +13030,7 @@ test.androidlost.com
 test.onetouchsecurities.com
 test.refog.com
 testecollider.foxspy.com.br
+testiftest.com
 tfk7r22klf8vtd8g90jq8qno1tpqhmpe.apps.googleusercontent.com
 tharakawomen.org
 thd.cc
@@ -13116,6 +13154,7 @@ ttspy.top
 tubeshape.com
 tun-cos-1258344701.file.myqcloud.com
 tunnel.theomnipotent.org
+turfchokehold.info
 turn.com
 tvk4aujur8pdxbfpei.lol
 twitt-live.com
@@ -13191,6 +13230,7 @@ users.awosoft.com
 users.easemon.com
 users.thephonem.com
 users.tvinteractive.tv
+ustaxhistorymuseum.com
 utdid.taobao.com
 utopiaaa.top
 uu01webzoom.us
@@ -13246,6 +13286,7 @@ vpn.ileshua.com
 vps-14191583.vps.ovh.ca
 vps-d3b68c66.vps.ovh.net
 vscode-extension-update.net
+vt48px3.z1p.lol
 vys.me
 wallet-security-check.net
 walmartconnect.com
