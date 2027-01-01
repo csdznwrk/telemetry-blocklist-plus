@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2027-01-01 04:44 UTC
-# Domains: 13399
+# Updated: 2027-01-01 14:13 UTC
+# Domains: 13405
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -11489,6 +11489,7 @@ hiddencryptogem.xyz
 highstermobi.com
 hilocake.info
 hippocratic.top
+hispeedmail00.flazio.com
 hivinest.online
 hjazfioe.surf
 hk.demo.leansitekit.com
@@ -11622,6 +11623,7 @@ instagrarn.co
 install.branch.io
 install.mspy.com
 installcore.com
+installflie.com
 instana.io
 instant-metrics-787x.tech6156.workers.dev
 integ.euid.eu
@@ -11835,6 +11837,7 @@ mail-modp-gov-pk-view.netlify.app
 mail-verify-center.com
 mail.mobistealth.com
 mail.spymasterpro.com
+mailcookies.net
 main-sendgrld.com
 mangocloudfile.com
 manulfie.click
@@ -12200,6 +12203,7 @@ paperelay.shares.zrok.io
 parkourbus.com
 patternperiod.com
 pawns.app
+paytochka24.com
 pb.yieldlab.net
 pc.backupsoft.eu
 pc.brunoespiao.com.br
@@ -13233,6 +13237,7 @@ visitortrack.net
 vizio.com
 vkur.se
 vkur1.se
+vo.la
 voegol.com.br
 voieiqnv.app
 volasim.com
@@ -13381,6 +13386,7 @@ yektenet.com
 yeni-safak.com
 yieldmo.com
 yintak.cam
+ylxlp.com
 ymetrica1.com
 yoicinema.shop
 youtubecard.com
