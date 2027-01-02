@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2027-01-01 23:01 UTC
-# Domains: 13446
+# Updated: 2027-01-02 04:10 UTC
+# Domains: 13404
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10023,7 +10023,6 @@
 3262d48df5d75e34.shop
 33across.com
 39-109-56-126.sslip.io
-3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion
 3us1oxqexdc1fh9p41lxp.app
 4-dot-all-tracker.appspot.com
 40.fp.us.acr.unruly.co
@@ -10034,7 +10033,6 @@
 52-76-179-103.sslip.io
 578w5.com
 6-dot-all-tracker.appspot.com
-643.cc
 6kvses.com
 7535777.shop
 77tracking.com
@@ -10134,7 +10132,6 @@ adsmartracker.com
 adsmetadata.startappservice.com
 adsquare.com
 adsterra.com
-adtargett.com
 adtimizer.co
 adtrack.link
 adtracker.link
@@ -10759,7 +10756,6 @@ cabinet.vegosm.ru
 cabinet.vkur.se
 cabinet.vkur1.se
 cabs.thomsonreuters.com
-cache.nikkelauncher.com
 cafevulcan.icu
 cakesdrum.com
 calibrated.cfd
@@ -10772,14 +10768,12 @@ cart-registration-payment-7123009692.asarico21.com
 cart-registration-payment-7324872436.asarico21.com
 cartoondrop.net
 casalemedia.com
-cassol.com.br
 castle.io
 catchpoint.com
 catwatchful-e03b8-2.firebaseio.com
 catwatchful-e03b8.firebaseio.com
 catwatchful.com
 cbeaneaan.com
-ccbjodhpur.bank.in
 cd.biocatch.com
 cd.signalfx.com
 cdn-gitserver.cc
@@ -10984,7 +10978,6 @@ crashlog-upload.com
 crashlytics.com
 crashlyticsreports-pa.googleapis.com
 crashreporter-update.com
-crocs.com.br
 cropcritique.com
 crossoverdue.com
 crosswise.com
@@ -11042,7 +11035,6 @@ d8lmy5wyiokrq.cloudfront.net
 d9o4hx5jfb5leynsqt63g.cfd
 dahieenloo.com
 damageconsider.com
-damasio.com.br
 damoov.com
 dasdasdikasjdas.click
 data-api.phonedata.me
@@ -11092,8 +11084,6 @@ delighted.com
 deliverconcern.net
 deltas.samsungads.com
 densefoot.com
-dentalcremer.com.br
-dentalspeed.com
 desaperu.com
 desireeclipse.com
 desktime.com
@@ -11162,6 +11152,7 @@ drivertuner.com
 driverupdate.net
 drivesplash.com
 drivesurge.net
+drkjyl.com
 droimon20.ru
 drpbx-update.net
 druid.mtrtb.com
@@ -11197,11 +11188,9 @@ edoc.treasury.gov.kh
 edvdafc.prozhe.vip
 eeresofeuae.com
 ehay.item.dis-labs.com
-eight.zendesk.com
 eigobooks.com
 einformatiks.com
 el662ez353zjlys34q4bexmqmflu2j67cpucwh523ghap6am6jwfdxad.onion
-elausa.com.br
 elcore-api.azurewebsites.net
 electric-prime.com
 elifluousscintillam.com
@@ -11280,26 +11269,15 @@ fdctik.hair
 fdctik.help
 fdctik.sbs
 fdctik.top
-fdctiokogroup.click
-fdctiokogroup.help
-fdctiokogroup.wiki
-fdctiokoonline.click
-fdctiokoonline.sbs
 fdctsoka.autos
 fdctsoka.click
 fdctsoka.hair
 fdctsoka.help
 fdctsoka.top
-fdxtkgroup.hair
-fdxtkgroup.sbs
-fdxtkgroup.top
-fdxtkonline.autos
-fdxtkonline.hair
-fdxtkonline.icu
-fdxtkonline.top
 fearevolve.com
 featuregates.org
 feedbackws.apple.com
+fengshuimirror.com
 fforket.shop
 fightwa.biz
 file-ledger.com
@@ -11326,7 +11304,6 @@ filesapphiretower.cyou
 filesilverharbor.com
 fileswaper.com
 filevelvettractor.sbs
-finals-nelson-eval-rounds.trycloudflare.com
 finalsalami.com
 find-my-phone-prod.herokuapp.com
 findmyphone.mangobird.com
@@ -11368,7 +11345,6 @@ forum.reptilicus.net
 foursquare.com
 fpjscdn.net
 fptls.com
-fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion
 fra.saasgw.appdynamics.com
 france-24.news
 freemobilespy.net
@@ -11384,10 +11360,8 @@ funstube.com
 fureos.site
 g-pb.silvermob.com
 g.appjiagu.com
-g1ha.lol
 gamedb.shop
 gateway-ink.amazon.com
-gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion
 gcdsdk.appsflyer.com
 geekcare.top
 gelora.org
@@ -11473,7 +11447,6 @@ h.audigent.com
 h.online-metrix.net
 habu.com
 hadronid.net
-hans-beaver-bars-mariah.trycloudflare.com
 haoyunlai.pw
 haqerra.com
 hasanjamali.ir
@@ -11524,6 +11497,7 @@ hoverwatch.com
 hpapp.mywebsearch.com
 hraparak.org
 hs-analytics.net
+hsehgsd53sdsh.eu.cc
 hubstaff.com
 human.security
 humanab.com
@@ -11539,7 +11513,6 @@ hypertracker.com
 hz-service.thd.cc
 hz7.thd.cc
 hzdy.birxpk.com
-hzzdqc.com
 i.cocospy.com
 i.fonemonitor.co
 i.hoverwatch.com
@@ -11600,7 +11573,6 @@ inapps.appsflyersdk.com
 incognia.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
-indexanetwork.com.br
 indoprogress.co
 infinoas.mtrtb.com
 info-taxi.info
@@ -11677,7 +11649,6 @@ jcs-wbt.com.au
 jellybat.net
 jellyshrimp.top
 jhuwhka.zhanhong.xyz
-jihiha.com
 jjspy.com
 jjspy.ml
 jlp2ru0gitczhhohngnnq0ao.166.0.112.119.sslip.io
@@ -12008,7 +11979,7 @@ monitask.com
 monitor-android.android-monitor.ru
 monitor-ultra.com
 monrenouvellement-assurances.com
-motorola.com.br
+moreheadpools.app
 motorolasolutions.com
 mparticle.com
 mpmetrics.kochava.com
@@ -12082,7 +12053,6 @@ near.co
 near.com
 nearintelligence.com
 neatspy.vip
-necessarily-starts-descending-black.trycloudflare.com
 neihite.cc
 nemospy.com
 nenadic.net
@@ -12113,7 +12083,6 @@ nigeriacryptonews.online
 nigeriacryptonews.pro
 nigeriacryptonews.site
 nigeriacryptonews.xyz
-nikkelauncher.com
 ninjatech.io
 nitlebuf.com
 nmtracking.netflix.com
@@ -12304,11 +12273,9 @@ polabghyu56.shop
 policiacivilmg.com
 politicalsciencestudent.com
 polygon-c2-relay.com
-pontodaporcelana.com.br
 pop3.jajaaj.com
 popsonglist.com
 portal.flexispy.com
-portalbillingonline.com
 postbacks.appsflyer.com
 posthog.com
 power106.com
@@ -12461,7 +12428,6 @@ prozhe.vip
 ps97mailer.logger.mobi
 psd.markets
 psznaoehteeh.com
-pub-38c23020e9a6408d9621b63410ce4736.r2.dev
 pub-5a47fc2c76a640f4a905c6a2a7f1fe55.r2.dev
 pub-da0d4a5a7a1b4ddb9cbff801fea7a66e.r2.dev
 pub.tappx.com
@@ -12493,7 +12459,6 @@ qa-noas.powerium.net
 qakbot-update.com
 qakbot.net
 qbot-c2.net
-qconcursos.com
 qqqtan.com
 quanly24h.net
 quantcount.com
@@ -12511,7 +12476,6 @@ rampid.com
 rank1cdn.com
 rapid.thomsonreuters.com
 rapidfilevault4.sbs
-rapsodia.com.ar
 rasef22.com
 ratescope.biz
 ratescope.club
@@ -12575,7 +12539,6 @@ revealmobile.com
 revenuecat.com
 rhythmone.com
 richpush.co
-ripe-finals-elliott-quantum.trycloudflare.com
 rl.dc.rubiconproject.com
 rlcdn.com
 rncdn1.com
@@ -12634,7 +12597,6 @@ salmonpride.net
 samba.tv
 sambaanalytics.com
 samsung.conviva.com
-samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion
 sanalytics.disneyplus.com
 sandbox97.childsafetytrackerapp.com
 sandbox97.logger.mobi
@@ -12995,7 +12957,6 @@ tdos.io
 tdpqjriyep.com
 tealiumiq.com
 teams.microsinfos.com
-technos.com.br
 techupdate.cfd
 tefhvibe.com
 tehrantimes.org
@@ -13278,7 +13239,6 @@ vizio.com
 vkur.se
 vkur1.se
 vo.la
-voegol.com.br
 voieiqnv.app
 volasim.com
 voltolse.com
@@ -13349,7 +13309,6 @@ ws.ttspy.com
 wss.findmykids.org
 wstgfbzz.com
 wurfl.io
-wvvw-cliente.asesoriaenlinea-web.click
 ww1.1topspy.com
 www-google-analytics.l.google.com
 www.android-monitor.ru
@@ -13433,7 +13392,6 @@ yoicinema.shop
 youtubecard.com
 youtubee.life
 yss100_231.zip
-ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
 yyvba849btj77xe.top
 z-na.amazon-adsystem.com
 zabbxsoftware.com
