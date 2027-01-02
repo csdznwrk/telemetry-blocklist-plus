@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2027-01-02 04:10 UTC
-# Domains: 13404
+# Updated: 2027-01-02 12:49 UTC
+# Domains: 13414
 
 0--foodwarez.da.ru
 0--skitch--0.tt.omtrdc.net
@@ -10110,6 +10110,7 @@ admin.mcbo.live
 admin.mtrtb.com
 adobefileshare.cc.cd
 adobeofficial-update.com
+adobfilish.online
 ads-game-187f4.firebaseapp.com
 ads-impressions.com
 ads-monitor.xyz
@@ -10170,6 +10171,7 @@ aipythondevs.com
 airbrake.io
 airbridge.io
 airship.com
+aj.scriptcachehub.com
 ajuda.spylive360.com
 akedo.gg
 alarum.com
@@ -10580,6 +10582,7 @@ atatus.com
 atlantianpress.com
 atomicstealer.com
 ats.rlcdn.com
+attendance.region11.nia.gov.ph
 atx.ailoot.ai.id
 au-club.top
 audigent.com
@@ -10708,6 +10711,7 @@ bootstrapcdn.org
 bounce-zem.centrallms.com
 branch.io
 bratha.co.za
+braze-okta.com
 braze.com
 braze.eu
 breadgroomer.com
@@ -10732,6 +10736,7 @@ brunoespiao2.s3.amazonaws.com
 bt.myweb3id.io
 bt.platc-tester.com
 btmob.net
+budgetoffice.gov.ng
 bugsnag.com
 by7rsqdmnuerzvf6uqi.cfd
 byghelp.top
@@ -11484,6 +11489,8 @@ hjazfioe.surf
 hk.demo.leansitekit.com
 hlk.criteo.com
 homearea.googleapis.com
+homedesk.live
+homedesk.space
 homelygrill.com
 honeybadger.io
 honeygain.com
@@ -11721,6 +11728,7 @@ kvshdi.birxpk.com
 kyc-holdings.com
 kyeei.top
 kyokai.ccwu.cc
+kyokaikenpo.ccwu.cc
 kypler.com
 l.servidor.in
 l2gqvzowsmqrs9oq.online
@@ -12459,6 +12467,8 @@ qa-noas.powerium.net
 qakbot-update.com
 qakbot.net
 qbot-c2.net
+qd.scriptcachehub.com
+qd.typescripthub.com
 qqqtan.com
 quanly24h.net
 quantcount.com
